@@ -2,21 +2,25 @@
 {
   "layout": "guide",
   "id": "part-time-cafe",
-  "title": "Cafe Alba Jobs in Korea: Work Permits, Wages, Phrases & Hiring Tips for International Students 2026",
+  "title": "Korean Cafe Alba Jobs for International Students: ₩10K–15K/hour, No Korean Required, Legal Work Permits 2026",
   "category": "Part-time",
   "tags": [
     "Part-time"
   ],
-  "description": "Part-time cafe jobs (alba) for international students in Korea—work permits, wages, legal requirements, Korean phrases.",
+  "description": "Cafe alba jobs: typical wages ₩10K–15K/hour, D-2/D-4 visa work permits, Korean phrases for getting hired in Korea.",
   "thumbnail": "https://images.unsplash.com/photo-1556740758-90de374c12ad?w=500",
   "date": "2026-08-20",
-  "seo_title": "Cafe Alba Jobs in Korea: Work Permits, Wages, Phrases & Hiring Tips for International Students 2026",
-  "seo_description": "Part-time cafe jobs (alba) for international students in Korea—work permits, wages, legal requirements, Korean phrases."
+  "seo_title": "Korean Cafe Alba Jobs for International Students: ₩10K–15K/hour, No Korean Required, Legal Work Permits 2026",
+  "seo_description": "Cafe alba jobs: typical wages ₩10K–15K/hour, D-2/D-4 visa work permits, Korean phrases for getting hired in Korea."
 }
 ---
+## Why Cafe Alba Jobs? Wages, Hours & What You Need to Know
 
+- **Typical wage:** ₩10,000–15,000/hour (experienced workers up to ₩18,000 in popular areas)
+- **Legal hours:** 15–30 hours/week maximum during semester for D-2 visa holders
+- **Why cafes?** Flexible scheduling, no advanced Korean required, and the highest reliable wage for survival jobs
 
-
+This guide covers everything: work permits, Korean survival phrases, and how to get hired on your first try.
 
 Part-Time Jobs in Cafes and Stores
 

@@ -2,18 +2,19 @@
 {
   "layout": "guide",
   "id": "top-10-english-taught-universities",
-  "title": "Study in English in Korea (No TOPIK Needed): Top 10 Universities, QS Ranked, Full Tuition Guide",
+  "title": "Top 10 English-Taught Universities in Korea (No TOPIK): KAIST, SNU, Yonsei & More—Admission & Cost 2026",
   "category": "Selection",
   "tags": [
     "Selection"
   ],
-  "description": "No TOPIK required. QS-ranked English universities in Korea: KAIST, Yonsei, SNU, POSTECH. Compare tuition, deadlines, visa sponsorship.",
+  "description": "KAIST, SNU, Yonsei: English degree programs with no TOPIK required. Full tuition costs, admission deadlines, visa sponsorship explained.",
   "thumbnail": "https://krcampus.net/static/images/guide_top-10-english-taught-universities.jpg",
   "date": "2026-11-03",
-  "seo_title": "Study in English in Korea (No TOPIK Needed): Top 10 Universities, QS Ranked, Full Tuition Guide",
-  "seo_description": "No TOPIK required. QS-ranked English universities in Korea: KAIST, Yonsei, SNU, POSTECH. Compare tuition, deadlines, visa sponsorship."
+  "seo_title": "Top 10 English-Taught Universities in Korea (No TOPIK): KAIST, SNU, Yonsei & More—Admission & Cost 2026",
+  "seo_description": "KAIST, SNU, Yonsei: English degree programs with no TOPIK required. Full tuition costs, admission deadlines, visa sponsorship explained."
 }
 ---
+
 
 
 
