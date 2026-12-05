@@ -107,7 +107,7 @@ Start broad across two or three platforms, but focus real effort on your univers
 
 **D-10 (Job-Seeking) Visa:** 6 months to find employment with employer sponsorship. Available to recent graduates. Renewable once for an additional 6 months.
 
-**E-1 (English Teaching):** Dedicated teaching visa; fastest path if you speak fluent English for hagwon or corporate roles.
+**E-2 (English Teaching):** Dedicated teaching visa; fastest path if you speak fluent English for hagwon or corporate roles.
 
 **E-7 (Specific Occupations/Professional):** Reserved for engineers, designers, R&D specialists. Requires job offer and company sponsorship.
 
@@ -130,4 +130,4 @@ Saramin and JobKorea dominate Korea's market but rarely advertise visa sponsorsh
 
 ## Platform Comparison by Job Type & Visa
 
-Different platforms suit different visa paths. **Saramin and JobKorea** post the highest volume but require Korean language skills and manual filtering for "외국인 채용" (foreigner hiring). **Wanted**, **Rocket Punch**, and **LinkedIn Korea** attract startups and tech companies with international hiring experience, valuable for E-1 (English teaching) and E-7 (professional) visas. **GWanJi** and **Workation Korea** specialize in English speaker roles. D-2 (student visa) holders often find university job portals more transparent on part-time sponsorship. E-7 applicants should check company careers pages directly—multinational firms often post visa-sponsorship explicitly there but not on domestic portals.
+Different platforms suit different visa paths. **Saramin and JobKorea** post the highest volume but require Korean language skills and manual filtering for "외국인 채용" (foreigner hiring). **Wanted**, **Rocket Punch**, and **LinkedIn Korea** attract startups and tech companies with international hiring experience, valuable for E-2 (English teaching) and E-7 (professional) visas. **Workation Korea** specializes in English speaker roles. D-2 (student visa) holders often find university job portals more transparent on part-time sponsorship. E-7 applicants should check company careers pages directly—multinational firms often post visa-sponsorship explicitly there but not on domestic portals.
