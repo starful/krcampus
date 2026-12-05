@@ -2,18 +2,19 @@
 {
   "layout": "guide",
   "id": "korean-universities-english-bachelor-programs",
-  "title": "English Bachelor's Degrees in Korea 2026: Top 10 Universities, Exact Tuition + Scholarship Breakdown",
+  "title": "Top 10 Korean Universities for English-Taught Undergraduate Programs 2026",
   "category": "Selection",
   "tags": [
     "Selection"
   ],
-  "description": "10 Korean universities with full 4-year English bachelor's degrees. Compare tuition, scholarships, and admission requirements for 2026 intake.",
+  "description": "Compare 10 Korean universities with full 4-year English bachelor programs. See exact tuition, scholarships, and admission requirements.",
   "thumbnail": "https://images.unsplash.com/photo-1528164344705-47542687000d?w=500",
   "date": "2026-11-07",
-  "seo_title": "English Bachelor's Degrees in Korea 2026: Top 10 Universities, Exact Tuition + Scholarship Breakdown",
-  "seo_description": "10 Korean universities with full 4-year English bachelor's degrees. Compare tuition, scholarships, and admission requirements for 2026 intake."
+  "seo_title": "English Bachelor's Degrees in Korea 2026: 10 Universities + Complete Tuition Guide",
+  "seo_description": "Top 10 Korean universities with full 4-year English bachelor degrees. Compare tuition, scholarships & admission requirements for 2026 intake."
 }
 ---
+
 
 
 
