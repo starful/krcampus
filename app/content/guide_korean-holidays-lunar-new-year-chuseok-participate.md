@@ -7,7 +7,7 @@
   "tags": [
     "Culture"
   ],
-  "description": "Learn Korean holiday customs during Lunar New Year and Chuseok, the most important holidays in Korea. Discover traditions, celebrations, and practical ways to experience these festivals as an internat",
+  "description": "Learn Korean holiday customs during Lunar New Year and Chuseok, the most important holidays in Korea. Discover traditions, celebrations, and practical ways to experience these festivals as an international student.",
   "thumbnail": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=500",
   "date": "2026-12-06"
 }
@@ -15,7 +15,7 @@
 
 ## Why These Two Holidays Define the Korean Calendar
 
-Korea effectively pauses twice a year. **Seollal (설날)**, Lunar New Year, and **Chuseok (추석)**, the autumn harvest festival, are Korea's two biggest holidays — bigger than Christmas or any national day. Both follow the lunar calendar, so dates shift yearly: Seollal 2027 falls February 6–8, Chuseok 2027 falls September 15–17, each officially three days but often extended by weekends into 4–6 days. For international students, these holidays affect housing, meals, banking, and travel, since roughly 30 million people relocate nationwide during each one.
+Korea effectively pauses twice a year. **Seollal (설날)**, Lunar New Year, and **Chuseok (추석)**, the autumn harvest festival, are Korea's two biggest holidays — bigger than Christmas or any national day. Both follow the lunar calendar, so dates shift yearly: Seollal 2027 falls February 5–7, Chuseok 2027 falls September 14–16, each officially three days but often extended by weekends into 4–6 days. For international students, these holidays affect housing, meals, banking, and travel, since roughly 30 million people relocate nationwide during each one.
 
 ## What Actually Happens During the Holidays
 

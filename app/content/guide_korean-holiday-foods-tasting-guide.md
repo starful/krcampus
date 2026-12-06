@@ -19,7 +19,7 @@ If you're studying in South Korea during Seollal (Lunar New Year) or Chuseok (Ko
 
 ## Why Food Is the Centerpiece of Seollal and Chuseok
 
-Both holidays revolve around *charye* (차례), ancestral memorial rites where food is arranged on a table to honor ancestors before the family eats together. This isn't a casual potluck — dishes are placed in specific positions, and the meal that follows is considered a shared blessing. Seollal falls on the first day of the lunar calendar (late January to mid-February), while Chuseok lands around the autumn full moon (September–October). In 2027, Seollal falls on February 6–8, and Chuseok runs September 14–16 as a three-day public holiday. Universities typically pause for 3–5 days around both dates, and dorms often empty out as Korean students travel home — which is exactly why this is the moment to seek out food traditions deliberately rather than by accident.
+Both holidays revolve around *charye* (차례), ancestral memorial rites where food is arranged on a table to honor ancestors before the family eats together. This isn't a casual potluck — dishes are placed in specific positions, and the meal that follows is considered a shared blessing. Seollal falls on the first day of the lunar calendar (late January to mid-February), while Chuseok lands around the autumn full moon (September–October). In 2027, Seollal falls on February 5–8, and Chuseok runs September 14–16 as a three-day public holiday. Universities typically pause for 3–5 days around both dates, and dorms often empty out as Korean students travel home — which is exactly why this is the moment to seek out food traditions deliberately rather than by accident.
 
 ## Must-Try Dishes and What They Symbolize
 
