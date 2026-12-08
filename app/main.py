@@ -11,7 +11,7 @@ from app.middleware import (
 )
 from app.paths import CONTENT_DIR, STATIC_DIR
 from app.reactions import router as reactions_router
-from app.routes import assets, pages, seo_routes
+from app.routes import assets, pages, seo_routes, tools
 from app.settings import DOMAIN, GCS_IMAGE_BASE  # re-exported for scripts/tests
 from app.waitlist import router as waitlist_router
 
@@ -31,6 +31,7 @@ app.include_router(waitlist_router, prefix="/api")
 app.include_router(assets.router)
 app.include_router(seo_routes.router)
 app.include_router(pages.router)
+app.include_router(tools.router)
 
 app.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")
 

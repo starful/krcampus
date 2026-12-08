@@ -1,0 +1,13 @@
+{# Entry links to the university finder and English-taught hub (home + list pages). #}
+{% set ja = current_lang == 'ja' %}
+<link rel="stylesheet" href="/static/css/tools.css?v=1">
+<nav class="tools-strip tools-strip--two" aria-label="{{ '留学ツール' if ja else 'Study tools' }}">
+    <a href="/tools/university-finder?lang={{ current_lang }}" data-track="tools_strip" data-track-label="finder_{{ tools_strip_from }}">
+        <strong>{{ '大学・語学堂を探す' if ja else 'University finder' }}</strong>
+        <span>{{ '年間学費・地域・寮で絞り込み' if ja else 'Filter by yearly tuition, region and dorms' }}</span>
+    </a>
+    <a href="/english-taught?lang={{ current_lang }}" data-track="tools_strip" data-track-label="english_{{ tools_strip_from }}">
+        <strong>{{ '英語で学べる韓国の大学' if ja else 'English-taught degrees in Korea' }}</strong>
+        <span>{{ 'ガイドの読む順番と主要大学の学費' if ja else 'Which guide to read, and what universities charge' }}</span>
+    </a>
+</nav>

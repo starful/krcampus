@@ -1,0 +1,97 @@
+{% extends "base.html" %}
+
+{% block title %}{{ meta_title }}{% endblock %}
+
+{% block head_extra %}
+<link rel="stylesheet" href="/static/css/tools.css?v=1">
+<script type="application/ld+json">{{ faq_json_ld|safe }}</script>
+{% endblock %}
+
+{% block content %}
+<div class="content-wrapper tool-page">
+    <nav class="tool-crumbs" aria-label="breadcrumb">
+        <a href="/?lang={{ current_lang }}">KR Campus</a> /
+        <a href="/guide?lang={{ current_lang }}">{{ ui.essential_guides }}</a> /
+        <span>{{ '英語プログラム' if lk == 'ja' else 'English-taught degrees' }}</span>
+    </nav>
+
+    <header class="tool-head">
+        <h1>{{ page_title }}</h1>
+        <p class="tool-lede">
+            {% if lk == 'ja' %}
+            韓国の大学には、授業をすべて英語で受けて学位を取れるプログラムがあります。ただ「英語プログラム」といっても、学部の4年間すべてが英語のもの、一部の授業だけが英語のもの、大学院だけが英語のものがあり、出願に必要なものも違います。このページでは、KR Campusのガイド3本をどの順番で読めばいいか、主要大学の学費がいくらかをまとめました。
+            {% else %}
+            Korean universities do offer degrees you can complete entirely in English. But "English-taught" covers very different things: a full four-year bachelor's in English, a degree where only some courses are in English, or English programs at graduate level only, and each asks for different things when you apply. This page tells you which of our three guides to read for what, and what the main universities actually charge.
+            {% endif %}
+        </p>
+    </header>
+
+    <section class="tool-section" aria-labelledby="hub-guides-title">
+        <h2 id="hub-guides-title">{{ '読む順番' if lk == 'ja' else 'Read in this order' }}</h2>
+        <ol class="hub-guides">
+            {% for g in guides %}
+            <li>
+                <a href="{{ g.link }}" data-track="english_hub_guide" data-track-label="{{ g.slug }}">
+                    <span class="hub-step">{{ loop.index }}</span>
+                    <strong>{{ g.title }}</strong>
+                    <span>{{ g.blurb }}</span>
+                    {% if g.english_only %}<em>英語のページです</em>{% endif %}
+                </a>
+            </li>
+            {% endfor %}
+        </ol>
+    </section>
+
+    <section class="tool-section" aria-labelledby="hub-cost-title">
+        <h2 id="hub-cost-title">{{ '主要大学の年間学費' if lk == 'ja' else 'Yearly tuition at the universities people ask about most' }}</h2>
+        {% set u = stats.universities %}
+        <p>
+            {% if lk == 'ja' %}
+            KR Campusに掲載している大学{{ u.n }}校の年間学費は{{ won(u.min) }}〜{{ won(u.max) }}、中央値は{{ won(u.median) }}です。国立大学は私立より安い傾向があります。初年度は入学金を足した金額です。
+            {% else %}
+            Across the {{ u.n }} universities on KR Campus, yearly tuition runs from {{ won(u.min) }} to {{ won(u.max) }}, with a median of {{ won(u.median) }}. National universities tend to cost less than private ones. The first-year total adds the entrance fee.
+            {% endif %}
+        </p>
+        <div class="tool-table-wrap">
+            <table class="tool-table">
+                <thead><tr>
+                    <th>{{ '大学' if lk == 'ja' else 'University' }}</th>
+                    <th>{{ '年間学費' if lk == 'ja' else 'Yearly tuition' }}</th>
+                    <th>{{ '初年度' if lk == 'ja' else 'First year' }}</th>
+                </tr></thead>
+                <tbody>
+                    {% for i in flagships %}
+                    <tr>
+                        <td><a href="{{ i.link }}?lang={{ current_lang }}" data-track="english_hub_school" data-track-label="{{ i.id }}">{{ i.name }}</a></td>
+                        <td>{{ won(i.yearly) }}</td>
+                        <td>{{ won(i.first_year) }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        <h3>{{ '学費が安い大学' if lk == 'ja' else 'Lowest tuition on KR Campus' }}</h3>
+        <ul class="tool-list">
+            {% for i in cheapest %}
+            <li><a href="{{ i.link }}?lang={{ current_lang }}" data-track="english_hub_school" data-track-label="{{ i.id }}">{{ i.name }}</a>: {{ won(i.yearly) }}{{ '/年' if lk == 'ja' else ' a year' }}</li>
+            {% endfor %}
+        </ul>
+        <p class="tool-source">
+            {% if lk == 'ja' %}学費は各大学ページの代表的な金額です。学部によって変わり、年度ごとに改定されるので、出願前に公式の募集要項を確認してください。{% else %}Fees are the representative figures on each university page. They vary by major and change every year, so check the official admission guide before you apply.{% endif %}
+        </p>
+        <ul class="tool-links">
+            <li><a href="/tools/university-finder?lang={{ current_lang }}" data-track="tool_link" data-track-label="english_to_finder">{{ '学費・地域・寮で大学を探す' if lk == 'ja' else 'Filter all universities by tuition, region and dorms' }}</a></li>
+        </ul>
+    </section>
+
+    <section class="tool-section">
+        <h2>FAQ</h2>
+        {% for q, a in faq %}
+        <details class="tool-faq"{% if loop.first %} open{% endif %}>
+            <summary>{{ q }}</summary>
+            <p>{{ a }}</p>
+        </details>
+        {% endfor %}
+    </section>
+</div>
+{% endblock %}

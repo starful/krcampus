@@ -1,0 +1,105 @@
+{% extends "base.html" %}
+
+{% block title %}{{ meta_title }}{% endblock %}
+
+{% block head_extra %}
+<link rel="stylesheet" href="/static/css/tools.css?v=1">
+{% endblock %}
+
+{% block content %}
+<div class="content-wrapper tool-page">
+    <nav class="tool-crumbs" aria-label="breadcrumb">
+        <a href="/?lang={{ current_lang }}">KR Campus</a> /
+        <a href="/universities?lang={{ current_lang }}">{{ '大学一覧' if lk == 'ja' else 'Universities' }}</a> /
+        <span>{{ '大学を探す' if lk == 'ja' else 'University finder' }}</span>
+    </nav>
+
+    <header class="tool-head">
+        <h1>{{ page_title }}</h1>
+        {% set u = stats.universities %}{% set s = stats.institutes %}
+        <p class="tool-lede">
+            {% if lk == 'ja' %}
+            韓国の大学{{ n_unis }}校と語学堂{{ n_schools }}校を、年間学費・地域・寮で絞り込めます。キャンパス型の大学の年間学費は{{ won(u.min) }}〜{{ won(u.max) }}（中央値{{ won(u.median) }}）、語学堂は1学期（約10週）{{ won(s.min) }}〜{{ won(s.max) }}です。
+            英語で学べる大学を探している方は<a href="/english-taught?lang=ja" data-track="tool_link" data-track-label="finder_lede_english">英語プログラムのまとめ</a>もどうぞ。
+            {% else %}
+            Narrow down {{ n_unis }} Korean universities and {{ n_schools }} language institutes by yearly tuition, region and dormitory. Campus university tuition runs {{ won(u.min) }}–{{ won(u.max) }} a year (median {{ won(u.median) }}); a language-institute term of about 10 weeks costs {{ won(s.min) }}–{{ won(s.max) }}.
+            Looking for degrees taught in English? See <a href="/english-taught?lang=en" data-track="tool_link" data-track-label="finder_lede_english">English-taught degrees in Korea</a>.
+            {% endif %}
+        </p>
+    </header>
+
+    <section class="finder" data-finder>
+        <form class="finder-filters" onsubmit="return false">
+            <fieldset class="calc-field">
+                <legend>{{ '種類' if lk == 'ja' else 'Type' }}</legend>
+                <div class="calc-choices">
+                    <label class="calc-choice"><input type="radio" name="type" value="university" checked><span>{{ '大学' if lk == 'ja' else 'University' }}</span></label>
+                    <label class="calc-choice"><input type="radio" name="type" value="school"><span>{{ '語学堂' if lk == 'ja' else 'Language institute' }}</span></label>
+                    <label class="calc-choice"><input type="radio" name="type" value="all"><span>{{ 'すべて' if lk == 'ja' else 'Both' }}</span></label>
+                </div>
+            </fieldset>
+            <label class="calc-field">
+                <span>{{ '地域' if lk == 'ja' else 'Region' }}</span>
+                <select name="region">
+                    <option value="">{{ '全国' if lk == 'ja' else 'All of Korea' }}</option>
+                    {% for r in regions %}<option value="{{ r.key }}">{{ r.label }}</option>{% endfor %}
+                </select>
+            </label>
+            <label class="calc-field">
+                <span>{{ '年間学費の上限' if lk == 'ja' else 'Max yearly tuition' }} <output data-budget-out></output></span>
+                <input type="range" name="budget" min="2000000" max="10000000" step="500000" value="10000000">
+            </label>
+            <label class="calc-check">
+                <input type="checkbox" name="dorm">
+                <span>{{ '寮の案内がある学校のみ' if lk == 'ja' else 'Only schools that mention a dormitory' }}</span>
+            </label>
+            <label class="calc-field">
+                <span>{{ '並び順' if lk == 'ja' else 'Sort by' }}</span>
+                <select name="sort">
+                    <option value="cheap">{{ '学費が安い順' if lk == 'ja' else 'Lowest tuition' }}</option>
+                    <option value="name">{{ '名前順' if lk == 'ja' else 'Name' }}</option>
+                </select>
+            </label>
+        </form>
+
+        <div class="finder-results">
+            <p class="finder-count" aria-live="polite" data-count></p>
+            <ol class="finder-list" data-list>
+                {% for i in initial_items %}
+                <li class="finder-item">
+                    <a href="{{ i.link }}?lang={{ current_lang }}">
+                        <strong>{{ i.name }}</strong>
+                        {% if i.name_ko %}<span class="finder-ja">{{ i.name_ko }}</span>{% endif %}
+                        <span class="finder-meta">{{ '大学' if lk == 'ja' else 'University' }} · {{ i.region_label }}{% if i.distance %} · {{ '通信制' if lk == 'ja' else 'Distance learning' }}{% endif %}{% if i.dorm %} · {{ '寮あり' if lk == 'ja' else 'Dorm info' }}{% endif %}</span>
+                    </a>
+                    <span class="finder-fee"><b>{{ won(i.yearly) }}{{ '/年' if lk == 'ja' else '/yr' }}</b><small>{{ '初年度' if lk == 'ja' else 'First year' }} {{ won(i.first_year) }}</small></span>
+                </li>
+                {% endfor %}
+            </ol>
+            <button type="button" class="finder-more" data-more hidden>{{ 'もっと見る' if lk == 'ja' else 'Show more' }}</button>
+        </div>
+    </section>
+
+    <section class="tool-section">
+        <h2>{{ '学費の見方' if lk == 'ja' else 'How the fees are shown' }}</h2>
+        {% if lk == 'ja' %}
+        <p>大学は各大学ページに掲載している年間授業料で、初年度はそれに入学金を足した金額です。授業料は学部（人文・理工・芸術・医学など）で変わるため、ここでは代表的な金額を使っています。</p>
+        <p>語学堂は1学期（約10週）の授業料で、年間は4学期分に登録料を足した目安です。教材費は含みません。</p>
+        <p>「寮の案内がある学校」は、学校紹介に寮や学生寮の記載がある学校です。空き状況と費用は各学校に確認してください。学費は年度ごとに改定されるので、出願前に必ず公式の募集要項を確認してください。</p>
+        {% else %}
+        <p>For universities the figure is the yearly tuition on each university page; the first-year total adds the entrance fee. Tuition differs by field (humanities, engineering, arts, medicine), so this is a representative figure.</p>
+        <p>For language institutes it is the fee for one term of about 10 weeks; the yearly figure is four terms plus the registration fee, without textbooks.</p>
+        <p>The dormitory filter keeps schools whose profile mentions a dormitory. Ask the school about availability and price, and check the official admission guide before you apply, because fees change every year.</p>
+        {% endif %}
+        <ul class="tool-links">
+            <li><a href="/english-taught?lang={{ current_lang }}" data-track="tool_link" data-track-label="finder_to_english">{{ '英語で学べる韓国の大学' if lk == 'ja' else 'English-taught degrees in Korea' }}</a></li>
+            <li><a href="/compare?lang={{ current_lang }}" data-track="tool_link" data-track-label="finder_to_compare">{{ '学校を並べて比較' if lk == 'ja' else 'Compare schools side by side' }}</a></li>
+            <li><a href="/universities?lang={{ current_lang }}">{{ '大学一覧' if lk == 'ja' else 'All universities' }}</a> · <a href="/schools?lang={{ current_lang }}">{{ '語学堂一覧' if lk == 'ja' else 'All language institutes' }}</a></li>
+        </ul>
+    </section>
+</div>
+
+<script type="application/json" id="finder-data">{{ items_json|safe }}</script>
+<script>window.KRC_TOOL_LANG = "{{ lk }}"; window.KRC_REGIONS = {{ regions|tojson }};</script>
+<script src="/static/js/university_finder.js?v=1" defer></script>
+{% endblock %}

@@ -79,6 +79,10 @@
         </a>
     </div>
 
+    {% with tools_strip_from = 'home' %}
+    {% include 'partials/tools_strip.html' %}
+    {% endwith %}
+
     <div class="section-header" style="margin-bottom: 20px;">
         <h2 class="section-title" style="color: var(--accent); display: flex; align-items: center; gap: 10px;">
             <i class="fa-solid fa-star"></i> {{ ui.featured_title }}

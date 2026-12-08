@@ -42,6 +42,7 @@ from app.settings import (
     SITE_NAME,
 )
 from app.social_share import share_context
+from app.student_tools import tools_cta_kind
 from app.thumbnails import assign_thumbnails, diversify_guide_thumbnails, resolve_guide_detail_thumbnail
 
 router = APIRouter()
@@ -140,6 +141,9 @@ async def read_school_detail(request: Request, school_id: str, lang: str = Query
         "faq_json_ld": None,
         "cross_site_links": detail_cross_links(lang, item),
         "internal_boost_links": pick_internal_boost_links(school_id, lang),
+        "tools_cta_kind": "finder",
+        "tools_cta_slug": school_id,
+        "tools_cta_type": "university" if item_type == "university" else "school",
         **inject_family_context(FAMILY_SITE_ID, lang),
         **affiliate_context(school_id, lang=lang, item_type=item_type),
         **a8_banners_context(slug=school_id, lang=lang, item_type=item_type),
@@ -179,6 +183,8 @@ async def guide_detail(request: Request, slug: str, lang: str = Query("en")):
         "faq_json_ld": guide_faq_json_ld(slug, lang),
         "cross_site_links": detail_cross_links(lang, item),
         "internal_boost_links": pick_internal_boost_links(f"guide:{slug}", lang),
+        "tools_cta_kind": tools_cta_kind(slug),
+        "tools_cta_slug": slug,
         **affiliate_context(slug, lang=lang),
         **a8_banners_context(slug=slug, lang=lang, item_type="guide"),
         **amazon_context(kind=amazon_kind_for(slug, "guide"), lang=lang),

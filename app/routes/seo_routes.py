@@ -36,7 +36,10 @@ async def sitemap():
 
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     add_entry("/", today, "daily", "1.0")
-    static_pages = ["/about", "/guide", "/schools", "/universities", "/contact", "/policy", "/compare"]
+    static_pages = [
+        "/about", "/guide", "/schools", "/universities", "/contact", "/policy", "/compare",
+        "/tools/university-finder", "/english-taught",
+    ]
     if SHOW_STAYS_UI:
         static_pages.append("/stays")
     for page in static_pages:

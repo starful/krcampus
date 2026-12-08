@@ -27,6 +27,28 @@ _GUIDE_SERP_OVERRIDES: dict[tuple[str, str], dict[str, str]] = {
             "韓国留学・大学進学に合わせたTOPIK目標レベルと学習順序、おすすめリソースを整理します。"
         ),
     },
+    # 2026-12-08: high impressions, near-zero clicks. Short enough to fit build_meta_title's 68 chars.
+    ("top-womens-universities-korea", "en"): {
+        "title": "Women's Universities in Korea: Ewha vs Sookmyung",
+        "description": (
+            "Compare Ewha, Sookmyung and Duksung women's universities for international students: "
+            "tuition, admission steps and what each campus is known for."
+        ),
+    },
+    ("engineering-universities-korea", "en"): {
+        "title": "KAIST vs POSTECH vs SNU: Engineering in Korea",
+        "description": (
+            "Compare KAIST, POSTECH, SNU and other top engineering universities in Korea: tuition, "
+            "English-taught programs, admission timeline and visa steps."
+        ),
+    },
+    ("convenience-store-korea", "en"): {
+        "title": "CU vs GS25 vs Emart24: Korean Convenience Stores",
+        "description": (
+            "Which Korean convenience store saves students the most? CU, GS25 and Emart24 compared on "
+            "1+1 and 2+1 deals, apps, cheap meals and late-night services."
+        ),
+    },
 }
 
 

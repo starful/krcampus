@@ -1,0 +1,20 @@
+{# Below-article box linking to the university finder / English-taught hub. Expects tools_cta_kind. #}
+{% if tools_cta_kind %}
+{% set ja = current_lang == 'ja' %}
+<link rel="stylesheet" href="/static/css/tools.css?v=1">
+<aside class="tools-cta" aria-label="{{ '関連ツール' if ja else 'Related tools' }}">
+    {% if tools_cta_kind == 'english' %}
+    <p>{{ '英語プログラムのガイドは3本あります。どれを読めばいいか、主要大学の学費とあわせてまとめました。' if ja else 'We have three guides on English-taught programs. See which one answers your question, plus yearly tuition at the main universities.' }}</p>
+    <div class="tools-cta__links">
+        <a href="/english-taught?lang={{ current_lang }}" data-track="tools_cta" data-track-label="english_from_{{ tools_cta_slug }}">{{ '英語プログラムまとめ' if ja else 'English-taught degrees in Korea' }}</a>
+        <a href="/tools/university-finder?lang={{ current_lang }}" data-track="tools_cta" data-track-label="finder_from_{{ tools_cta_slug }}">{{ '学費で大学を探す' if ja else 'Find a university by tuition' }}</a>
+    </div>
+    {% else %}
+    <p>{{ '学費・地域・寮で韓国の大学と語学堂を絞り込めます。' if ja else 'Filter Korean universities and language institutes by tuition, region and dorms.' }}</p>
+    <div class="tools-cta__links">
+        <a href="/tools/university-finder?lang={{ current_lang }}{% if tools_cta_type %}&type={{ tools_cta_type }}{% endif %}" data-track="tools_cta" data-track-label="finder_from_{{ tools_cta_slug }}">{{ '大学・語学堂を探す' if ja else 'University finder' }}</a>
+        <a href="/english-taught?lang={{ current_lang }}" data-track="tools_cta" data-track-label="english_from_{{ tools_cta_slug }}">{{ '英語で学べる大学' if ja else 'English-taught degrees' }}</a>
+    </div>
+    {% endif %}
+</aside>
+{% endif %}
