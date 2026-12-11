@@ -32,7 +32,8 @@ from app.related import (
 )
 from app.seo.faq_schema import guide_faq_json_ld
 from app.seo.meta import build_canonical_url, build_hreflang_urls, build_meta_description, build_meta_title
-from app.seo.serp_overrides import apply_guide_serp_overrides
+from app.seo.serp_overrides import apply_guide_serp_overrides, guide_serp_override
+from app.seo.title_rollout import detail_meta
 from app.settings import (
     DOMAIN,
     FAMILY_SITE_ID,
@@ -125,6 +126,12 @@ async def read_school_detail(request: Request, school_id: str, lang: str = Query
         or "School Guide"
     )
     ctx = share_context(DOMAIN, "school", school_id, share_title, lang)
+    meta_title, meta_description = detail_meta(
+        "school", school_id, lang, item,
+        legacy_title=share_title,
+        legacy_desc=item.get("description", ""),
+        fallback_desc="Compare school details, tuition clues, and student-ready preparation tips.",
+    )
 
     return templates.TemplateResponse(request, "detail.html", {
         "item": item, "item_type": item_type,
@@ -133,11 +140,8 @@ async def read_school_detail(request: Request, school_id: str, lang: str = Query
         "hreflang_urls": build_hreflang_urls(f"/school/{school_id}"),
         "updated_at": default_updated_at(),
         "related_guides": pick_related_guides(item, item_type, lang),
-        "meta_title": build_meta_title(share_title, lang),
-        "meta_description": build_meta_description(
-            item.get("description", ""),
-            "Compare school details, tuition clues, and student-ready preparation tips.",
-        ),
+        "meta_title": meta_title,
+        "meta_description": meta_description,
         "faq_json_ld": None,
         "cross_site_links": detail_cross_links(lang, item),
         "internal_boost_links": pick_internal_boost_links(school_id, lang),
@@ -166,6 +170,13 @@ async def guide_detail(request: Request, slug: str, lang: str = Query("en")):
     title_raw, desc_raw = apply_guide_serp_overrides(slug, lang, item)
     share_title = title_raw or item.get("title", "Study in Korea Guide")
     ctx = share_context(DOMAIN, "guide", slug, share_title, lang)
+    meta_title, meta_description = detail_meta(
+        "guide", slug, lang, item,
+        legacy_title=share_title,
+        legacy_desc=desc_raw,
+        fallback_desc="Actionable study-in-Korea guide with practical decisions and student checklists.",
+        override=guide_serp_override(slug, lang),
+    )
 
     return templates.TemplateResponse(request, "detail.html", {
         "item": item, "item_type": "guide",
@@ -175,11 +186,8 @@ async def guide_detail(request: Request, slug: str, lang: str = Query("en")):
         "updated_at": default_updated_at(),
         "related_schools": pick_related_schools(item, lang),
         "related_guides": pick_related_guides(item, "guide", lang),
-        "meta_title": build_meta_title(share_title, lang),
-        "meta_description": build_meta_description(
-            desc_raw,
-            "Actionable study-in-Korea guide with practical decisions and student checklists.",
-        ),
+        "meta_title": meta_title,
+        "meta_description": meta_description,
         "faq_json_ld": guide_faq_json_ld(slug, lang),
         "cross_site_links": detail_cross_links(lang, item),
         "internal_boost_links": pick_internal_boost_links(f"guide:{slug}", lang),
@@ -212,6 +220,12 @@ async def stay_detail(request: Request, stay_id: str, lang: str = Query("en")):
     stay_type = item.get("stay_type", "guesthouse")
     ui = get_ui_text(lang)
     stay_type_label = ui.get(f"stay_type_{stay_type}", stay_type)
+    meta_title, meta_description = detail_meta(
+        "stay", stay_id, lang, item,
+        legacy_title=item.get("seo_title") or share_title,
+        legacy_desc=item.get("seo_description") or item.get("description", ""),
+        fallback_desc="Foreigner-friendly student housing near Korean language schools and universities.",
+    )
 
     return templates.TemplateResponse(request, "detail.html", {
         "item": item, "item_type": "stay",
@@ -223,11 +237,8 @@ async def stay_detail(request: Request, stay_id: str, lang: str = Query("en")):
         "updated_at": default_updated_at(),
         "related_schools": pick_related_schools(item, lang),
         "related_guides": pick_related_guides(item, "stay", lang),
-        "meta_title": build_meta_title(item.get("seo_title") or share_title, lang),
-        "meta_description": build_meta_description(
-            item.get("seo_description") or item.get("description", ""),
-            "Foreigner-friendly student housing near Korean language schools and universities.",
-        ),
+        "meta_title": meta_title,
+        "meta_description": meta_description,
         "faq_json_ld": None,
         "cross_site_links": detail_cross_links(lang, item),
         "internal_boost_links": pick_internal_boost_links(f"stay:{stay_id}", lang),

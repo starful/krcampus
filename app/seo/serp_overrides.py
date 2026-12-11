@@ -62,3 +62,7 @@ def apply_guide_serp_overrides(slug: str, lang: str, item: dict) -> tuple[str, s
     if not ov:
         return item.get("title", "Study in Korea Guide"), item.get("description", "")
     return ov.get("title", item.get("title", "")), ov.get("description", item.get("description", ""))
+
+
+def guide_serp_override(slug: str, lang: str) -> dict[str, str]:
+    return dict(_GUIDE_SERP_OVERRIDES.get((slug, guide_lang_key(lang))) or {})
