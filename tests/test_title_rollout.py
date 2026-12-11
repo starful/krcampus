@@ -33,3 +33,14 @@ def test_pages_outside_rollout_keep_legacy_output():
     )
     assert title == build_meta_title("Old Title", "en")
     assert desc == "old desc"
+
+
+def test_format_only_keeps_text_and_description(monkeypatch):
+    monkeypatch.setattr(title_rollout, "TITLE_FORMAT_ONLY", frozenset({"guide:x:en"}))
+    item = {"seo_title": "Different SEO Title", "seo_description": "new desc"}
+    title, desc = title_rollout.detail_meta(
+        "guide", "x", "en", item,
+        legacy_title="[2026] Old Title | KR Campus", legacy_desc="old desc", fallback_desc="fb",
+    )
+    assert title == "[2026] Old Title | KR Campus"
+    assert desc == "old desc"
