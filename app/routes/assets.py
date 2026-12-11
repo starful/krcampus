@@ -94,6 +94,12 @@ async def social_image(image_key: str, lang: str = Query("en")):
     return _render_social_image("school", image_key, lang)
 
 
+def _noindex(resp):
+    """Share cards are only for social previews; keep them out of search results."""
+    resp.headers["X-Robots-Tag"] = "noindex, follow"
+    return resp
+
+
 @router.api_route("/card/school/{school_id}", methods=["GET", "HEAD"], response_class=HTMLResponse)
 async def school_social_card(request: Request, school_id: str, lang: str = Query("en")):
     item, item_type = load_school_item(school_id, lang)
@@ -107,7 +113,7 @@ async def school_social_card(request: Request, school_id: str, lang: str = Query
     ctx = share_context(DOMAIN, "school", school_id, title, lang)
     page = f"{DOMAIN}{detail_page_path('school', school_id, lang)}"
     card = f"{DOMAIN}{card_page_path('school', school_id, lang)}"
-    return templates.TemplateResponse(request, "social_card.html", {
+    return _noindex(templates.TemplateResponse(request, "social_card.html", {
         "lang": lang,
         "title": title,
         "seo_title": build_meta_title(title, lang),
@@ -118,7 +124,7 @@ async def school_social_card(request: Request, school_id: str, lang: str = Query
         "page_url": page,
         "card_url": card,
         **ctx,
-    })
+    }))
 
 
 @router.api_route("/card/guide/{slug}", methods=["GET", "HEAD"], response_class=HTMLResponse)
@@ -129,7 +135,7 @@ async def guide_social_card(request: Request, slug: str, lang: str = Query("en")
     ctx = share_context(DOMAIN, "guide", slug, title, lang)
     page = f"{DOMAIN}{detail_page_path('guide', slug, lang)}"
     card = f"{DOMAIN}{card_page_path('guide', slug, lang)}"
-    return templates.TemplateResponse(request, "social_card.html", {
+    return _noindex(templates.TemplateResponse(request, "social_card.html", {
         "lang": lang,
         "title": title,
         "seo_title": build_meta_title(title, lang),
@@ -140,7 +146,7 @@ async def guide_social_card(request: Request, slug: str, lang: str = Query("en")
         "page_url": page,
         "card_url": card,
         **ctx,
-    })
+    }))
 
 
 @router.api_route("/card/stay/{stay_id}", methods=["GET", "HEAD"], response_class=HTMLResponse)
@@ -151,7 +157,7 @@ async def stay_social_card(request: Request, stay_id: str, lang: str = Query("en
     ctx = share_context(DOMAIN, "stay", stay_id, title, lang)
     page = f"{DOMAIN}{detail_page_path('stay', stay_id, lang)}"
     card = f"{DOMAIN}{card_page_path('stay', stay_id, lang)}"
-    return templates.TemplateResponse(request, "social_card.html", {
+    return _noindex(templates.TemplateResponse(request, "social_card.html", {
         "lang": lang,
         "title": title,
         "seo_title": build_meta_title(title, lang),
@@ -162,7 +168,7 @@ async def stay_social_card(request: Request, stay_id: str, lang: str = Query("en
         "page_url": page,
         "card_url": card,
         **ctx,
-    })
+    }))
 
 
 @router.get("/static/images/{filename:path}")
