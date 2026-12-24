@@ -74,7 +74,7 @@ FOOTER_GROUPS: dict[str, list[str]] = {
     "okonsen": ["okramen", "okcaddie"],
     "okcaddie": ["okramen", "okonsen"],
     "jpcampus": ["krcampus"],
-    "krcampus": ["jpcampus", "krcare"],
+    "krcampus": ["jpcampus"],
     "krcare": ["krcampus"],
 }
 
@@ -389,7 +389,7 @@ def cross_links_for(
         ]
     elif current_id == "krcampus":
         links = []
-        for pid in ("jpcampus", "krcare"):
+        for pid in ("jpcampus",):
             partner = _SITES_BY_ID[pid]
             links.append(
                 {
