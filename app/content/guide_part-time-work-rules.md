@@ -15,84 +15,90 @@
 
 # Part-Time Work Rules for International Students in Korea
 
-If you're in Korea on a **D-2 (degree-seeking)** or **D-4 (language/non-degree)** visa, part-time work is legal only with proper permission from immigration. Skipping this is a common, costly mistake that can lead to visa cancellation or deportation. Here's what's allowed, how to apply, and how D-2 and D-4 differ.
+Get the job offer first, then your school's confirmation, then immigration approval, and only then start work. The approval is for one specific workplace, so a new job needs a new application. You can apply online through HiKorea or at your local immigration office.
 
-## Why You Can't Just "Get a Part-Time Job"
+This page walks through the application and the mistakes that cause trouble. For the full table of weekly limits, allowed jobs and pay, see [part-time work rules for students in Korea](/guide/part-time). The rules below were checked on December 30, 2026.
 
-D-2 and D-4 holders need **Permission for Activities Outside Status of Sojourn (체류자격외활동허가)** before starting any paid work, even a few hours a week. It's issued by the Korea Immigration Service (KIS), often applied for via HiKorea through your university's international office. Working without it, or beyond approved hours, violates the Immigration Control Act and can bring fines, forced departure, or a re-entry ban.
+## Are you ready to apply?
 
-Rules differ between D-2 and D-4 because immigration treats degree students and language-track students as different risk categories — D-4 students face tighter restrictions since language programs aren't degree-bound and have seen higher rates of visa misuse for labor.
+Check these four points before you look for a job.
 
-## D-2 vs. D-4: Weekly Hour Limits
+| Check | D-2 degree student | D-4 language student |
+|---|---|---|
+| Waiting period | None | 6 months after entry or change of status |
+| Study record | Usually an average of C (2.0) or higher last semester | Usually 90% average attendance or higher |
+| Korean level for the higher limit | TOPIK 3 (years 1–2), TOPIK 4 (years 3–4 and graduate school) | TOPIK 2 |
+| Weekly limit at that level | 25 weekday hours, or 30 for graduate students | 20 hours, weekends and vacations included |
 
-| Visa Type | Program Level | Weekdays (hrs/week) | Weekends/Holidays | TOPIK Requirement |
-|---|---|---|---|---|
-| D-2 (Bachelor's) | 1st–2nd semester | Not eligible | Not eligible | N/A |
-| D-2 (Bachelor's) | 3rd semester+, GPA ≥ 2.0 | Up to 25 hrs/week | Unlimited | TOPIK 2+ recommended |
-| D-2 (Master's) | Graduate coursework | Up to 30 hrs/week | Unlimited | TOPIK 3+ recommended |
-| D-2 (PhD) | Doctoral coursework | Up to 30–35 hrs/week | Unlimited | TOPIK 3+ recommended |
-| D-4 (Language program) | Levels 1–2 | Not eligible | Not eligible | N/A |
-| D-4 (Language program) | Levels 3–4 | Up to 20 hrs/week | Unlimited | TOPIK 3+ |
-| D-4 (Language program) | Levels 5–6 | Up to 25 hrs/week | Unlimited | TOPIK 4+ |
+You do not have to complete a semester before applying as a D-2 student. You can also apply without the Korean level, but the limit drops to 10 hours a week, or 15 for graduate students. Grade and attendance conditions come from the schools, so confirm yours with the international office.
 
-Caps are adjusted periodically by the Ministry of Justice and may vary by region. Always confirm current limits with your school's international office.
+Visiting students (D-2-8) follow the same 6-month wait as language students.
 
-New D-2 students in their first two semesters and D-4 students in Levels 1–2 cannot work at all, so they prioritize academic and language adjustment first.
+## How do you apply, step by step?
 
-## The Permission Process, Step by Step
+1. **Find a job and sign a contract.** Use a standard employment contract (표준근로계약서) that states the hourly wage, duties and working hours.
+2. **Fill in the confirmation form.** This is the Part-Time Employment Confirmation Form (시간제취업 확인서). Your employer completes their part.
+3. **Get your school's signature.** Take the form to the staff member in charge of international students. They check your grades or attendance.
+4. **Submit the application.** Apply online at [HiKorea](https://www.hikorea.go.kr/) or visit the immigration office for your address.
+5. **Wait for the result.** You receive a sticker, or you print the permit online. Do not start work, including training shifts, before this.
 
-1. **Enroll and attend classes for the required period.** D-2 students typically need one to two completed semesters; D-4 students need TOPIK Level 3 or equivalent coursework.
-2. **Get a letter of recommendation from your university**, confirming academic standing and attendance (below 90% often disqualifies you).
-3. **Secure a job offer first.** Immigration requires the employer, job type, and hours in your application — there's no "blanket" permit for job-hunting.
-4. **Submit via HiKorea or your local immigration office**, with your ARC, passport, enrollment certificate, transcript, and the employer's business registration copy.
-5. **Wait for approval before starting work.** Processing takes about 3–7 business days, up to two weeks during peak periods (March, September).
-6. **Carry proof of permission at work** — some employers or inspectors check the approval sticker/document in your passport or ARC.
+Tell the employer at the interview that you need this permit. They have to share business documents with you, and some will not want to.
 
-## Where Students Can Legally Work (and Where They Can't)
+Processing times vary by office and season, so do not promise a start date until you are approved.
 
-Not all jobs are open to student visa holders, regardless of hours. Korea restricts certain industries to protect labor markets and prevent visa abuse.
+## Which documents do you need?
 
-| Allowed Work | Restricted / Prohibited Work |
+| Document | Who provides it |
 |---|---|
-| Convenience stores, cafés, restaurants (non-owner) | Entertainment establishments (bars, clubs, adult venues) |
-| Tutoring in your certified major field (with extra approval) | General private tutoring without certification |
-| Translation/interpretation gigs | Manufacturing/factory labor (generally restricted) |
-| Campus jobs (library, admin assistant, TA roles) | Massage parlors, gambling establishments |
-| Retail and delivery (some apps require extra checks) | Jobs requiring a separate E-series work visa |
+| Passport and [residence card (ARC)](/guide/arc-registration) | You |
+| Application form | Immigration office or HiKorea |
+| Part-Time Employment Confirmation Form | You, your employer and your school |
+| Academic transcript or attendance certificate | Your school |
+| Korean test result, if you have one | You |
+| Standard employment contract | You and your employer |
+| Copy of the business registration certificate | Your employer |
 
-Private tutoring is a frequent gray area: D-2/D-4 holders generally can't tutor privately the way E-2 visa holders sometimes can, unless specifically authorized. Check with immigration or your school before accepting these gigs.
+Schools may ask for more. [Sungshin Women's University](https://www.sungshin.ac.kr/bbs/main_eng/4941/153101/artclView.do), for example, also asks for a certificate of enrollment and a copy of the employer's ID. Get your school's list before you visit.
 
-## Costs, Wages, and What to Expect Financially
+## How long does the permit last?
 
-As of 2026, Korea's minimum wage is about **10,030 KRW/hour** (~USD 7.30). At the maximum 25–30 hours/week, a student could earn roughly **1,000,000–1,300,000 KRW/month** before tax — meaningful against average Seoul student expenses of 800,000–1,200,000 KRW/month (housing, meals, transit).
+It depends on your status and your school's guidance. Sungshin tells its D-2 students that a permit lasts up to 1 year within their period of stay, for no more than 2 workplaces at once. Its [language institute](https://sungshin.ac.kr/siie/13626/subview.do) tells D-4 students that they can work for up to 6 months within their period of stay.
 
-Employers must withhold basic taxes and often enroll part-time workers in partial social insurance depending on contract hours. Ask for a written contract (근로계약서) before starting — Korean labor law entitles you to this regardless of visa status. Unpaid wages or contract violations can be reported to the Ministry of Employment and Labor; your visa status doesn't affect your right to file a complaint.
+Your weekly limit covers all your jobs together. Two jobs of 15 hours each are 30 hours, which is over the 25-hour weekday limit for most undergraduates if all the shifts are on weekdays.
 
-## Common Mistakes That Put Your Visa at Risk
+## Which mistakes put your visa at risk?
 
-- **Working before permission is granted**, even mid-application. Only approved status counts.
-- **Exceeding weekly hour caps**, even during D-4 vacation (unlike D-2, whose limits may relax during official breaks — confirm with your office).
-- **Changing employers without updating your permit**, since approval is typically tied to a specific workplace.
-- **Letting GPA or attendance drop below threshold**, which can cause denial at your next semester review.
-- **Working in a prohibited industry**, even for one shift — treated the same as unauthorized employment.
+- **Starting before approval.** A pending application is not permission. Working without a permit can bring up to 3 years in prison or a fine of up to 30 million KRW, and you can be deported.
+- **Changing workplaces without a new permit.** The approval names the workplace. Moving to another branch or shop needs a new application.
+- **Counting vacations wrongly.** Only degree students who meet the Korean level have no limit on weekends and in vacations. Language students keep the same weekly limit all year.
+- **Taking a restricted job.** Delivery riding, courier work, construction and teaching languages to minors are not allowed. Factory work is only possible with TOPIK 4 or an equivalent level.
+- **Working through an agency.** Dispatch and subcontracted jobs are restricted, even when the work itself looks ordinary.
+
+## What should your contract say about pay?
+
+From January 1, 2027, the minimum wage is **10,700 KRW an hour**, up from 10,320 KRW in 2026. A lower rate in the contract is not valid. If you signed in 2026 at the old minimum, check that your January pay uses the new rate.
+
+Keep a copy of the signed contract, your payslips and your own record of hours. They help if your pay is wrong, and they show that you stayed within your limit.
 
 ## Frequently Asked Questions
 
-**Can I work part-time in my first semester on a D-2 visa?**
-No. Most schools and immigration offices require at least one completed semester first, so you settle academically before working.
+**Can I work in my first semester on a D-2 visa?**
+Yes, if immigration approves it. There is no waiting period for degree students, but you need your residence card first. Ask your school what it needs in place of a transcript.
 
-**Does part-time work income affect my visa renewal?**
-Not directly, but violating work-hour limits or working without permission can — these are checked at your annual ARC/visa extension review.
+**Can D-4 students work without a limit during vacations?**
+No. The limit is 20 hours a week with TOPIK 2, or 10 hours without it, and vacations are included. Students at an accredited university, or with excellent grades or Korean, may get 25 hours.
 
-**Can D-4 students work during school vacation without restriction?**
-Some programs allow slightly relaxed hours during official vacation, but it's not automatic — you still need updated permission reflecting the vacation schedule.
+**Is TOPIK the only accepted proof of Korean?**
+No. Completed levels of the Social Integration Program (KIIP), its pre-evaluation score and King Sejong Institute courses also count.
 
-**What happens if I'm caught working illegally?**
-Penalties range from fines and shortened visa validity to deportation and multi-year re-entry bans, depending on severity and repeat status.
+**Who can answer questions about my case?**
+Start with your school's international office. For immigration rules, call the Immigration Contact Center on 1345.
 
-**Do I need a separate bank account to receive wages?**
-Not legally required, but most employers ask for a Korean bank account (openable with your ARC) for direct deposit — worth setting up early.
+## Sources & how to verify
 
----
+Checked on December 30, 2026. Rules can change, so confirm them before you apply.
 
-Understanding these rules early helps you budget realistically and avoid immigration trouble. When in doubt, confirm current hour limits and eligible industries with your university's international office or the nearest immigration office, since caps are subject to periodic revision.
+* [Study in Korea: part-time work for international students](https://studyinkorea.go.kr/en/life/residenceAndStayInfo.do?tab=part-time-job) — process, documents and hours
+* [Easy Law, Ministry of Government Legislation](https://www.easylaw.go.kr/CSA/template/hwp/csm/2853/3-6-1-6/parsed/content.view.html) — restricted jobs and penalties, in Korean
+* [Minimum Wage Commission](https://www.minimumwage.go.kr/minWage/policy/decisionMain.do) — hourly rates by year, in Korean
+* [Sungshin Women's University notice](https://www.sungshin.ac.kr/bbs/main_eng/4941/153101/artclView.do) — an example of a school's documents and permit period
