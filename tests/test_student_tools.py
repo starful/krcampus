@@ -79,8 +79,8 @@ def test_tool_boxes_on_guides_and_schools():
     assert tools_cta_kind("university-english-tracks") == "english"
     assert tools_cta_kind("transfer-university-korea") == "finder"
     assert tools_cta_kind("bicycle-korea") is None
-    assert 'href="/english-taught?lang=en"' in client.get("/guide/university-english-tracks").text
-    assert "/tools/university-finder?lang=en&type=university" in client.get("/school/univ_seoul-national-university").text
+    assert 'href="/english-taught"' in client.get("/guide/university-english-tracks").text
+    assert "/tools/university-finder?type=university" in client.get("/school/univ_seoul-national-university").text
 
 
 def test_short_serp_titles_are_not_cut():

@@ -10,8 +10,8 @@
 {% block content %}
 <div class="content-wrapper tool-page">
     <nav class="tool-crumbs" aria-label="breadcrumb">
-        <a href="/?lang={{ current_lang }}">KR Campus</a> /
-        <a href="/guide?lang={{ current_lang }}">{{ ui.essential_guides }}</a> /
+        <a href="/{{ lang_query(current_lang) }}">KR Campus</a> /
+        <a href="/guide{{ lang_query(current_lang) }}">{{ ui.essential_guides }}</a> /
         <span>{{ '英語プログラム' if lk == 'ja' else 'English-taught degrees' }}</span>
     </nav>
 
@@ -62,7 +62,7 @@
                 <tbody>
                     {% for i in flagships %}
                     <tr>
-                        <td><a href="{{ i.link }}?lang={{ current_lang }}" data-track="english_hub_school" data-track-label="{{ i.id }}">{{ i.name }}</a></td>
+                        <td><a href="{{ i.link }}{{ lang_query(current_lang) }}" data-track="english_hub_school" data-track-label="{{ i.id }}">{{ i.name }}</a></td>
                         <td>{{ won(i.yearly) }}</td>
                         <td>{{ won(i.first_year) }}</td>
                     </tr>
@@ -73,14 +73,14 @@
         <h3>{{ '学費が安い大学' if lk == 'ja' else 'Lowest tuition on KR Campus' }}</h3>
         <ul class="tool-list">
             {% for i in cheapest %}
-            <li><a href="{{ i.link }}?lang={{ current_lang }}" data-track="english_hub_school" data-track-label="{{ i.id }}">{{ i.name }}</a>: {{ won(i.yearly) }}{{ '/年' if lk == 'ja' else ' a year' }}</li>
+            <li><a href="{{ i.link }}{{ lang_query(current_lang) }}" data-track="english_hub_school" data-track-label="{{ i.id }}">{{ i.name }}</a>: {{ won(i.yearly) }}{{ '/年' if lk == 'ja' else ' a year' }}</li>
             {% endfor %}
         </ul>
         <p class="tool-source">
             {% if lk == 'ja' %}学費は各大学ページの代表的な金額です。学部によって変わり、年度ごとに改定されるので、出願前に公式の募集要項を確認してください。{% else %}Fees are the representative figures on each university page. They vary by major and change every year, so check the official admission guide before you apply.{% endif %}
         </p>
         <ul class="tool-links">
-            <li><a href="/tools/university-finder?lang={{ current_lang }}" data-track="tool_link" data-track-label="english_to_finder">{{ '学費・地域・寮で大学を探す' if lk == 'ja' else 'Filter all universities by tuition, region and dorms' }}</a></li>
+            <li><a href="/tools/university-finder{{ lang_query(current_lang) }}" data-track="tool_link" data-track-label="english_to_finder">{{ '学費・地域・寮で大学を探す' if lk == 'ja' else 'Filter all universities by tuition, region and dorms' }}</a></li>
         </ul>
     </section>
 

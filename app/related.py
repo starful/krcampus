@@ -1,5 +1,6 @@
 """Related content pickers — Korea region keywords."""
 
+from app.language_urls import lang_query
 from app.content_loader import load_guides, load_school_data
 from app.thumbnails import assign_thumbnails
 
@@ -89,7 +90,7 @@ def pick_internal_boost_links(current_id: str, lang: str, limit: int = 3) -> lis
         label = basic.get("name_display") or basic.get("name_en") or basic.get("name_ko") or school["id"]
         links.append({
             "id": school["id"],
-            "url": f"/school/{school['id']}?lang={lang}",
+            "url": f"/school/{school['id']}{lang_query(lang)}",
             "emoji": "🎓" if school.get("category") == "university" else "🏫",
             "label": label,
         })

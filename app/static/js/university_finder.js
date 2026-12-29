@@ -7,7 +7,7 @@
 
     const items = JSON.parse(dataEl.textContent);
     const ja = window.KRC_TOOL_LANG === "ja";
-    const langQ = ja ? "?lang=ja" : "?lang=en";
+    const langQ = ja ? "?lang=ja" : "";
     const regionLabel = Object.fromEntries((window.KRC_REGIONS || []).map((r) => [r.key, r.label]));
     const form = root.querySelector("form");
     const listEl = root.querySelector("[data-list]");

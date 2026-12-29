@@ -49,9 +49,9 @@
 
     function compareUrl(ids) {
         const lang = getLang();
-        const base = `/compare?lang=${encodeURIComponent(lang)}`;
+        const base = lang === "en" ? "/compare" : `/compare?lang=${encodeURIComponent(lang)}`;
         if (!ids || !ids.length) return base;
-        return `${base}&ids=${encodeURIComponent(ids.join(","))}`;
+        return `${base}${lang === "en" ? "?" : "&"}ids=${encodeURIComponent(ids.join(","))}`;
     }
 
     function showToast(message) {

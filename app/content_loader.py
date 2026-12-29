@@ -3,6 +3,7 @@ import json
 import os
 from functools import lru_cache
 
+from app.language_urls import lang_query
 from app.content_service import load_post
 from app.content_new import enrich_item
 from app.paths import CONTENT_DIR, STATIC_DIR
@@ -18,7 +19,7 @@ def _read_schools_json(file_path):
 def _apply_lang_to_schools(schools, lang):
     for school in schools:
         sid = school.get("id", "")
-        school["link"] = f"/school/{sid}?lang={lang}"
+        school["link"] = f"/school/{sid}{lang_query(lang)}"
     return schools
 
 
@@ -31,7 +32,7 @@ def _read_stays_json(file_path):
 def _apply_lang_to_stays(stays, lang):
     for stay in stays:
         sid = stay.get("id", "")
-        stay["link"] = f"/stay/{sid}?lang={lang}"
+        stay["link"] = f"/stay/{sid}{lang_query(lang)}"
     return stays
 
 
@@ -47,7 +48,8 @@ def load_school_data(lang="en"):
                     return schools, updated
             schools, updated = _read_schools_json(en_path)
             return _apply_lang_to_schools(schools, "ja"), updated
-        return _read_schools_json(en_path)
+        schools, updated = _read_schools_json(en_path)
+        return _apply_lang_to_schools(schools, "en"), updated
     except Exception as e:
         print(f"Error loading data: {e}")
         return [], ""
@@ -68,7 +70,8 @@ def load_stay_data(lang="en"):
                     return stays, updated
             stays, updated = _read_stays_json(en_path)
             return _apply_lang_to_stays(stays, "ja"), updated
-        return _read_stays_json(en_path)
+        stays, updated = _read_stays_json(en_path)
+        return _apply_lang_to_stays(stays, "en"), updated
     except Exception as e:
         print(f"Error loading data: {e}")
         return [], ""
@@ -94,7 +97,7 @@ def _load_guide_files(lang):
                 "title": meta.get("title", "Untitled"),
                 "description": meta.get("description", ""),
                 "category": meta.get("category", "Guide"),
-                "link": f"/guide/{guide_id}?lang={lang}",
+                "link": f"/guide/{guide_id}{lang_query(lang)}",
                 "thumbnail": safe_thumbnail,
                 "item_type": "guide",
                 "is_featured": meta.get("is_featured", False),
@@ -111,5 +114,5 @@ def load_guides(lang="en"):
     if lang == "ja" and not guides:
         guides = _load_guide_files("en")
         for guide in guides:
-            guide["link"] = guide["link"].replace("lang=en", "lang=ja")
+            guide["link"] = guide["link"] + lang_query("ja")
     return guides

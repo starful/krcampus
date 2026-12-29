@@ -7,6 +7,7 @@ import os
 import frontmatter
 import markdown
 
+from app.language_urls import clean_article_links
 from app.paths import CONTENT_DIR
 
 MARKDOWN_EXTENSIONS = ["tables", "fenced_code", "nl2br"]
@@ -45,7 +46,7 @@ def load_post(md_path: str):
 
 
 def render_markdown(content: str) -> str:
-    return markdown.markdown(content, extensions=MARKDOWN_EXTENSIONS)
+    return clean_article_links(markdown.markdown(content, extensions=MARKDOWN_EXTENSIONS))
 
 
 def load_school_post(school_id: str, lang: str):

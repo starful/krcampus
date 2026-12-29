@@ -36,7 +36,7 @@
 <main class="detail-container page-hero-compact">
 
     {# 뒤로가기 버튼 #}
-    <a href="{% if item_type == 'guide' %}/guide{% elif item_type == 'stay' %}{{ '/stays' if show_stays_ui else '/guide' }}{% elif item_type == 'university' %}/universities{% else %}/schools{% endif %}?lang={{ current_lang }}" class="back-to-list-btn">
+    <a href="{% if item_type == 'guide' %}/guide{% elif item_type == 'stay' %}{{ '/stays' if show_stays_ui else '/guide' }}{% elif item_type == 'university' %}/universities{% else %}/schools{% endif %}{{ lang_query(current_lang) }}" class="back-to-list-btn">
         <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg>
         <span>{{ ui.back_to_stays if item_type == 'stay' and show_stays_ui else ui.back_to_list }}</span>
     </a>
@@ -219,11 +219,11 @@
     {% include 'partials/tools_cta.html' %}
 
     <div class="detail-cta-panel">
-        <a href="/guide?lang={{ current_lang }}" class="detail-cta-btn" data-track="detail_cta" data-track-label="related_guides">
+        <a href="/guide{{ lang_query(current_lang) }}" class="detail-cta-btn" data-track="detail_cta" data-track-label="related_guides">
             <i class="fa-solid fa-compass"></i>
             <span>{{ ui.see_related_guides }}</span>
         </a>
-        <a href="/contact?lang={{ current_lang }}" class="detail-cta-btn" data-track="detail_cta" data-track-label="contact">
+        <a href="/contact{{ lang_query(current_lang) }}" class="detail-cta-btn" data-track="detail_cta" data-track-label="contact">
             <i class="fa-solid fa-envelope"></i>
             <span>{{ ui.contact_us }}</span>
         </a>

@@ -198,7 +198,7 @@ def english_guides(lang: str) -> list[dict[str, Any]]:
             "slug": slug,
             "title": g["title"],
             "blurb": row[lk],
-            "link": f"/guide/{slug}?lang={'ja' if in_ja else 'en'}",
+            "link": f"/guide/{slug}" + ("?lang=ja" if in_ja else ""),
             "english_only": lk == "ja" and not in_ja,
         })
     return out
