@@ -11,7 +11,7 @@
         <li><a href="https://www.korea.net/" target="_blank" rel="noopener noreferrer">Korea.net</a></li>
         <li><a href="https://www.studyinkorea.go.kr/" target="_blank" rel="noopener noreferrer">Study in Korea (NIIED)</a></li>
         <li><a href="https://www.immigration.go.kr/" target="_blank" rel="noopener noreferrer">Korea Immigration</a></li>
-        <li><a href="/contact?lang={{ current_lang }}">{{ ui.contact_us }}</a></li>
+        <li><a href="/contact{{ lang_query(current_lang) }}">{{ ui.contact_us }}</a></li>
     </ul>
 </section>
 {% endif %}

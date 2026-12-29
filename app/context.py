@@ -3,6 +3,7 @@ from datetime import datetime, timezone
 
 from fastapi.templating import Jinja2Templates
 
+from app.language_urls import lang_query
 from app.content_loader import load_school_data
 from app.family_sites import cross_links_for, inject_family_context
 from app.paths import CONTENT_DIR, TEMPLATES_DIR
@@ -60,6 +61,7 @@ def detail_cross_links(lang: str, item: dict | None = None, categories: list | N
 
 
 def configure_templates() -> None:
+    templates.env.globals["lang_query"] = lang_query
     templates.env.globals["inject_family_context"] = inject_family_context
     templates.env.globals["FAMILY_SITE_ID"] = FAMILY_SITE_ID
     templates.env.globals["ga_measurement_id"] = GA_MEASUREMENT_ID

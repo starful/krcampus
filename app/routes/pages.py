@@ -3,6 +3,7 @@ import json
 from fastapi import APIRouter, HTTPException, Query, Request
 from fastapi.responses import HTMLResponse, RedirectResponse
 
+from app.language_urls import lang_query
 from app.analytics import client_id_for_request, track_event
 from app.compare import build_compare_export, compare_fee_value, prepare_compare_items
 from app.content_loader import load_guides, load_school_data, load_stay_data
@@ -108,7 +109,7 @@ async def read_root(request: Request, lang: str = Query("en"), view: str = Query
 async def read_school_detail(request: Request, school_id: str, lang: str = Query("en")):
     canonical_id = SCHOOL_ID_ALIASES.get(school_id, school_id)
     if canonical_id != school_id:
-        return RedirectResponse(url=f"/school/{canonical_id}?lang={lang}", status_code=301)
+        return RedirectResponse(url=f"/school/{canonical_id}{lang_query(lang)}", status_code=301)
 
     try:
         post, _ = load_school_post(school_id, lang)
@@ -294,7 +295,7 @@ async def university_list(request: Request, lang: str = Query("en")):
 @router.get("/stays", response_class=HTMLResponse)
 async def stay_list(request: Request, lang: str = Query("en")):
     if not SHOW_STAYS_UI:
-        return RedirectResponse(url=f"/guide?lang={lang}", status_code=302)
+        return RedirectResponse(url=f"/guide{lang_query(lang)}", status_code=302)
 
     stays_data, _ = load_stay_data(lang)
     stays = enrich_items(assign_thumbnails(stays_data, "stay"))

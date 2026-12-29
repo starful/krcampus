@@ -6,7 +6,7 @@
         <button type="button" class="compare-clear-btn" data-compare-clear data-track="compare_clear" data-track-label="clear">
             {{ ui.compare_clear }}
         </button>
-        <a href="/compare?lang={{ current_lang }}" class="compare-open-btn" data-compare-open data-track="compare_open" data-track-label="bar">
+        <a href="/compare{{ lang_query(current_lang) }}" class="compare-open-btn" data-compare-open data-track="compare_open" data-track-label="bar">
             {{ ui.compare_now }}
         </a>
     </div>

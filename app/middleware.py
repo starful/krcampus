@@ -31,6 +31,14 @@ async def lang_kr_alias_middleware(request: Request, call_next):
 
 
 async def legacy_redirect_middleware(request: Request, call_next):
+    path = request.url.path
+    if (request.method in {"GET", "HEAD"} and request.query_params.get("lang") == "en"
+            and not path.startswith(("/api", "/static", "//", "/card/", "/social/"))):
+        kept = [(k, v) for k, v in request.query_params.multi_items() if k != "lang"]
+        target = request.scope["raw_path"].decode("ascii")
+        if not target.startswith("//"):
+            return RedirectResponse(target + ("?" + urlencode(kept) if kept else ""), status_code=301)
+
     response = await call_next(request)
     if response.status_code != 404:
         return response

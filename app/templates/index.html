@@ -65,15 +65,15 @@
 <div class="content-wrapper">
 
     <div class="quick-actions" aria-label="Quick actions">
-        <a href="/schools?lang={{ current_lang }}" class="quick-action-btn" data-track="quick_action" data-track-label="schools">
+        <a href="/schools{{ lang_query(current_lang) }}" class="quick-action-btn" data-track="quick_action" data-track-label="schools">
             <i class="fa-solid fa-school"></i>
             <span>{{ ui.find_schools }}</span>
         </a>
-        <a href="/universities?lang={{ current_lang }}" class="quick-action-btn" data-track="quick_action" data-track-label="universities">
+        <a href="/universities{{ lang_query(current_lang) }}" class="quick-action-btn" data-track="quick_action" data-track-label="universities">
             <i class="fa-solid fa-building-columns"></i>
             <span>{{ ui.find_universities }}</span>
         </a>
-        <a href="/guide?lang={{ current_lang }}" class="quick-action-btn" data-track="quick_action" data-track-label="guides">
+        <a href="/guide{{ lang_query(current_lang) }}" class="quick-action-btn" data-track="quick_action" data-track-label="guides">
             <i class="fa-solid fa-book-open"></i>
             <span>{{ ui.read_guides }}</span>
         </a>
@@ -111,7 +111,7 @@
     <!-- Language Schools -->
     <div class="section-header" data-section-for="schools">
         <h2 class="section-title">{{ ui.language_schools }}</h2>
-        <a href="/schools?lang={{ current_lang }}" class="view-all">{{ ui.view_all_schools }}</a>
+        <a href="/schools{{ lang_query(current_lang) }}" class="view-all">{{ ui.view_all_schools }}</a>
     </div>
     <div class="card-grid" data-filter-grid="schools">
         {% for item in latest_schools %}
@@ -154,7 +154,7 @@
     <!-- Universities -->
     <div class="section-header" style="margin-top: 80px;" data-section-for="universities">
         <h2 class="section-title">{{ ui.top_universities }}</h2>
-        <a href="/universities?lang={{ current_lang }}" class="view-all">{{ ui.view_all_univs }}</a>
+        <a href="/universities{{ lang_query(current_lang) }}" class="view-all">{{ ui.view_all_univs }}</a>
     </div>
     <div class="card-grid" data-filter-grid="universities">
         {% for item in latest_universities %}
@@ -185,7 +185,7 @@
     <!-- Essential Guides -->
     <div class="section-header" style="margin-top: 80px;">
         <h2 class="section-title">{{ ui.essential_guides }}</h2>
-        <a href="/guide?lang={{ current_lang }}" class="view-all">{{ ui.view_all }}</a>
+        <a href="/guide{{ lang_query(current_lang) }}" class="view-all">{{ ui.view_all }}</a>
     </div>
     <div class="card-grid">
         {% for guide in latest_guides %}

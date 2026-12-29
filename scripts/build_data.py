@@ -127,7 +127,7 @@ def build_json(lang_suffix, output_filename):
                         "features": meta.get("features", []),
                         "tuition": meta.get("tuition"),
                         "stats": meta.get("stats"),
-                        "link": f"/school/{school_id}?lang={lang_suffix}",
+                        "link": f"/school/{school_id}{'?lang=ja' if lang_suffix == 'ja' else ''}",
                     }
                 )
         except Exception as e:

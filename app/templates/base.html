@@ -54,20 +54,20 @@
 <header class="site-header">
     <div class="header-container">
         <div class="header-left">
-            <a href="/guide?lang={{ current_lang }}" class="nav-guide-link">
+            <a href="/guide{{ lang_query(current_lang) }}" class="nav-guide-link">
                 📖 {{ ui.essential_guides }}
             </a>
         </div>
 
         <div class="logo-wrapper">
-            <a href="/?lang={{ current_lang }}">
+            <a href="/{{ lang_query(current_lang) }}">
                 <img src="/static/img/logo.png" alt="KR Campus" class="logo-img">
             </a>
         </div>
 
         <div class="header-right">
             {% include 'partials/lang_selector.html' %}
-            <a href="/compare?lang={{ current_lang }}" class="header-compare-btn" data-compare-open data-track="compare_open" data-track-label="header">
+            <a href="/compare{{ lang_query(current_lang) }}" class="header-compare-btn" data-compare-open data-track="compare_open" data-track-label="header">
                 {{ ui.compare_header }} <span class="header-compare-badge" data-compare-count>0</span>
             </a>
         </div>
@@ -119,10 +119,10 @@
         </div>
     </div>
     <div class="footer-links">
-        <a href="/guide?lang={{ current_lang }}">{{ ui.essential_guides }}</a> 
-        <a href="/about?lang={{ current_lang }}">About</a> 
-        <a href="/policy?lang={{ current_lang }}">Privacy</a> 
-        <a href="/contact?lang={{ current_lang }}">Contact</a>
+        <a href="/guide{{ lang_query(current_lang) }}">{{ ui.essential_guides }}</a>
+        <a href="/about{{ lang_query(current_lang) }}">About</a>
+        <a href="/policy{{ lang_query(current_lang) }}">Privacy</a>
+        <a href="/contact{{ lang_query(current_lang) }}">Contact</a>
     </div>
     <p class="copyright">© 2026 KR Campus</p>
 </footer>
