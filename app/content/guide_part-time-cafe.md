@@ -66,7 +66,7 @@ These amounts are before deductions. If you are scheduled for 15 hours or more a
 4. **Apply to immigration**, online through HiKorea or in person. You also need your passport, residence card, transcript or attendance record, a copy of the store's business registration certificate and, if you have one, your Korean test result.
 5. **Wait for approval.** You receive a sticker or print the permit online. A "trial shift" before that is still work without permission.
 
-Each permit covers the workplace you applied for, so changing stores means going through the process again. The [work permit guide](/guide/part-time-work-rules) explains the forms and common mistakes.
+Each permit covers the workplace you applied for, so changing stores means going through the process again. The [work permit guide](/guide/part-time) explains the forms and common mistakes.
 
 **The health check.** People who prepare, store or sell food must have a health check before they start. The only exception is work limited to carrying or selling fully packaged food. Cafes will ask for the result, still widely called a *bogeonjeung* (보건증). Ask the store which clinic or public health center its staff use.
 
