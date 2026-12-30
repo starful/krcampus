@@ -48,7 +48,7 @@ Generic global job boards rarely surface Korean corporate postings. Use Korea-sp
 
 This is the part most guides gloss over, but it determines whether you can legally work at all. As a student, you hold a **D-2 (degree-seeking) visa**. After graduation, you cannot simply start working — you need to convert your status.
 
-1. **D-10 (Job-Seeking Visa):** Apply for this immediately after graduation if you haven't secured a job offer yet. It grants up to 6 months (renewable up to 2 years total) to search for employment while staying legally in Korea.
+1. **D-10 (Job-Seeking Visa):** Apply for this immediately after graduation if you haven't secured a job offer yet. Your first change from D-2 normally gives you 1 year, and recent graduates of Korean universities can extend up to 3 years in total. See our [D-10 guide](/guide/d10-job-seeking-visa) for the points and documents.
 2. **E-7 (Specific Activity Visa):** Once you have a signed job offer, your employer sponsors your switch to E-7, the standard work visa for foreign professionals. Processing typically takes 2–4 weeks through immigration.
 3. **Point-based E-7-1 review:** Immigration evaluates salary level, your degree field, and company size against a points system — graduates of Korean universities and TOPIK holders receive bonus points, which meaningfully improves approval odds versus overseas applicants.
 
@@ -76,4 +76,4 @@ Entry-level salaries for foreign new graduates in Seoul typically range from ₩
 
 ## Practical Timeline to Start Now
 
-If you're graduating within a year, work backward from these milestones: secure TOPIK 5+ at least a year before graduation, attend your university's career fair in your final spring semester, apply to the *gongchae* window matching your graduation date, and file your D-10 application the moment your D-2 status is set to expire. Building a LinkedIn profile and a Korean-language portfolio during your final year — not after graduation — is what separates candidates who land offers within the D-10 window from those who run out of time.
+If you're graduating within a year, work backward from these milestones: secure TOPIK 5+ at least a year before graduation, attend your university's career fair in your final spring semester, apply to the *gongchae* window matching your graduation date, and file your D-10 application as soon as your degree is confirmed, without waiting for the expiry date on your residence card. Building a LinkedIn profile and a Korean-language portfolio during your final year — not after graduation — is what separates candidates who land offers within the D-10 window from those who run out of time.

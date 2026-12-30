@@ -95,6 +95,6 @@ Graduating with a media degree in Korea opens up many professional pathways. The
 
 *   **Entertainment Agencies:** Giants like HYBE, SM, and JYP recruit for international A&R, marketing, and fan community management.
 *   **Production Houses:** Major networks (CJ ENM, JTBC) and OTT platforms require content creators and translation specialists.
-*   **D-10 Job Seeker Visa:** Grads can transition to a D-10 visa to stay for up to two years to secure an E-7 professional work visa.
+*   **D-10 Job Seeker Visa:** Recent graduates of Korean universities can change to a [D-10 visa](/guide/d10-job-seeking-visa) and stay for up to three years in total while they look for a job that qualifies for an E-7 professional work visa.
 
 To succeed, start networking early. Join student film festivals, apply for summer internships, and build an online portfolio showcasing your unique perspective. Your journey into the heart of Hallyu starts here!
