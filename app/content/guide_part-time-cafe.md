@@ -2,103 +2,108 @@
 {
   "layout": "guide",
   "id": "part-time-cafe",
-  "title": "Korean Cafe Alba Jobs for International Students: ₩10K–15K/hour, No Korean Required, Legal Work Permits 2026",
+  "title": "Cafe Alba Jobs in Korea for Students: Pay, Hours, Work Permit",
   "category": "Part-time",
   "tags": [
     "Part-time"
   ],
-  "description": "Cafe alba jobs: typical wages ₩10K–15K/hour, D-2/D-4 visa work permits, Korean phrases for getting hired in Korea.",
+  "description": "Cafe and convenience store jobs in Korea: 2027 minimum wage of ₩10,700, D-2/D-4 hour limits, work permits, health checks and useful Korean phrases.",
   "thumbnail": "https://images.unsplash.com/photo-1556740758-90de374c12ad?w=500",
   "date": "2026-08-20",
-  "seo_title": "Korean Cafe Alba Jobs for International Students: ₩10K–15K/hour, No Korean Required, Legal Work Permits 2026",
-  "seo_description": "Cafe alba jobs: typical wages ₩10K–15K/hour, D-2/D-4 visa work permits, Korean phrases for getting hired in Korea."
+  "seo_title": "Cafe Alba Jobs in Korea for Students: Pay, Hours, Work Permit",
+  "seo_description": "Cafe and convenience store jobs in Korea: 2027 minimum wage of ₩10,700, D-2/D-4 hour limits, work permits, health checks and useful Korean phrases."
 }
 ---
-## Why Cafe Alba Jobs? Wages, Hours & What You Need to Know
 
-- **Typical wage:** ₩10,000–15,000/hour (experienced workers up to ₩18,000 in popular areas)
-- **Legal hours:** 15–30 hours/week maximum during semester for D-2 visa holders
-- **Why cafes?** Flexible scheduling, no advanced Korean required, and the highest reliable wage for survival jobs
+Yes, international students can work in Korean cafes and convenience stores, but only after immigration approves that specific job. The legal minimum pay is **10,700 KRW an hour in 2027** (10,320 KRW in 2026). With the required Korean level, undergraduates can work up to 25 hours a week on weekdays, and language students up to 20 hours a week in total.
 
-This guide covers everything: work permits, Korean survival phrases, and how to get hired on your first try.
+This page is about these two jobs: what the work is like, how to get hired and what to check in the contract. For every visa rule in one place, see [part-time work rules for students](/guide/part-time). Facts below were checked on December 30, 2026.
 
-Part-Time Jobs in Cafes and Stores
+## Cafe or convenience store: which suits you?
 
-Studying in South Korea is a thrilling adventure that offers world-class education and rich cultural experiences. However, balancing tuition fees, living expenses, rent, and leisure activities can sometimes stretch your budget. Taking on a part-time job—locally known as "Alba" (아르바이트)—is a highly popular solution. It is a fantastic way to earn extra money, practice your conversational Korean with native speakers, and integrate into the local society.
+Neither job has an official Korean-language requirement for hiring. The store decides. Your TOPIK level matters for a different reason: it sets how many hours immigration will allow.
 
-For international students, retail stores and cafes are the most accessible entry points. Since working in Korea requires strict adherence to immigration laws, this comprehensive guide outlines the legal frameworks, average wages, language requirements, and application processes to ensure you find a job safely and legally.
+| | Convenience store (편의점) | Cafe (카페) |
+| :--- | :--- | :--- |
+| Main tasks | Register, ID checks, restocking, cleaning, parcels | Taking orders, making drinks, washing up, cleaning |
+| Korean you will use | Short, repeated phrases | Orders with changes, such as size, ice or takeout |
+| Pace | Quiet spells, then deliveries to unpack | Rushes before work and after lunch |
+| Who you work with | Often alone | Usually a team, sometimes alone in a small cafe |
+| Health check before starting | Needed if you handle unpackaged food | Needed |
 
-## 1. Legal Work Regulations for D-2 and D-4 Visa Holders
+If your Korean is still basic, a daytime convenience store shift is often easier to follow because the phrases repeat. If you want to talk more, a cafe gives you more practice. Think twice about late nights when you have morning classes, and ask whether you would be alone in the store.
 
-International students do not have automatic working rights. Before starting any shift, you must obtain a "Part-time Work Permit" (시간제취업 허가) from the Korea Immigration Service. Working without approval is strictly illegal and can lead to heavy fines, visa cancellation, or deportation.
+## How many hours can you work?
 
-Your eligibility depends heavily on your visa category:
-- **D-2 (Degree-Seeking Students):** Degree seekers can apply for a permit immediately when the semester begins, provided they maintain academic standing with a cumulative GPA of 2.0 or higher.
-- **D-4 (General Trainee / Language Course Students):** If you are in Korea solely to study the language, you must complete at least six months (180 days) of residency from your arrival date before you can legally apply for a work permit.
-
-Additionally, the Korean government links your permitted weekly working hours directly to your academic performance and official Korean language proficiency (TOPIK).
-
-## 2. Permitted Hours and TOPIK Requirements
-
-To ensure studies remain your main priority, the Ministry of Justice enforces working hour limits based on visa type and Korean language proficiency.
-
-| Visa & Program Type | TOPIK Requirement | Weekday Limit (Mon-Fri) | Weekends & Vacations |
+| Program | Korean level needed | Below the level (whole week) | At the level |
 | :--- | :--- | :--- | :--- |
-| **D-4 (Language Course)** | Below TOPIK 2 | Max 10 hours/week | Max 10 hours/week |
-| **D-4 (Language Course)** | TOPIK 2 or higher | Max 20 hours/week | Unlimited during vacations |
-| **D-2 (Undergraduate Yr 1-2)** | Below TOPIK 3 | Max 10 hours/week | Max 10 hours/week |
-| **D-2 (Undergraduate Yr 1-2)** | TOPIK 3 or higher | Max 20 hours/week | Unlimited during vacations |
-| **D-2 (Undergraduate Yr 3-4)** | Below TOPIK 4 | Max 10 hours/week | Max 10 hours/week |
-| **D-2 (Undergraduate Yr 3-4)** | TOPIK 4 or higher | Max 25 hours/week | Unlimited during vacations |
-| **D-2 (Graduate Program)** | TOPIK 4 or higher | Max 30 hours/week | Unlimited during vacations |
+| Language program (D-4) | TOPIK 2 | 10 hours | 20 hours in total, vacations included |
+| Bachelor's, years 1–2 | TOPIK 3 | 10 hours | 25 hours on weekdays |
+| Bachelor's, years 3–4 | TOPIK 4 | 10 hours | 25 hours on weekdays |
+| Master's and doctoral | TOPIK 4 | 15 hours | 30 hours on weekdays |
 
-*Note: During university vacations, D-2 students with the required TOPIK levels can work unlimited hours.*
+Degree students who meet the level have no hour limit on weekends and during vacations. Language students do not get this: their 20 hours cover the whole week, all year. They also have to wait 6 months after arrival, or after changing to D-4, before they can apply.
 
-## 3. Popular Jobs: Cafes and Convenience Stores
+Tell the manager your limit at the interview. If the store later asks you to stay longer, going over the approved hours breaks the conditions of your permit, even by a little.
 
-Cafes and convenience stores are situated on almost every street corner in Korean cities, making them exceptionally convenient for busy students.
+## What will you earn?
 
-### Convenience Stores (Pyeon-ui-jeom / 편의점)
-Major chains like GS25, CU, and 7-Eleven hire continuously. These roles are popular as responsibilities are highly structured and easy to learn. Your main duties include operating the cash register, verifying customer IDs for restricted purchases, stocking items, and keeping the store clean.
+A store cannot pay you less than the minimum wage because you are a student or a foreigner. We found no official figure for average cafe pay, so treat the minimum as your baseline and compare real job posts in your area.
 
-### Cafes (Ka-pe / 카페)
-Korea's massive coffee culture features franchises like Mega Coffee and Compose Coffee, alongside local cafes. Cafe work is fast-paced, especially during rush hours. Responsibilities include taking orders, preparing espresso beverages, handling food, and washing dishes. Note that food handling roles require a health certificate called a **Bogeonjeung (보건증)**, obtainable from a public health center.
+| Hours a week | Weekly pay at 10,700 KRW (2027) |
+| :--- | :--- |
+| 10 | 107,000 KRW |
+| 20 | 214,000 KRW |
+| 25 | 267,500 KRW |
 
-## 4. Comparing Cafe and Convenience Store Jobs
+These amounts are before deductions. If you are scheduled for 15 hours or more a week and work all your scheduled days, you are normally also owed a paid weekly holiday (주휴수당). At 20 hours a week that adds 42,800 KRW at the 2027 minimum. Some posts advertise an hourly rate that already includes it, so ask.
 
-The hourly minimum wage in South Korea is updated annually. Both sectors generally pay the legal baseline, but working conditions and environments vary.
+## What should you prepare before the first shift?
 
-| Job Category | Average Hourly Wage | TOPIK Level Needed | Key Advantages | Major Challenges |
-| :--- | :--- | :--- | :--- | :--- |
-| **Convenience Store (Day)** | 9,860 - 10,000 KRW | Basic (TOPIK 2-3) | Independent work, quiet hours | Repetitive tasks, heavy stock deliveries |
-| **Convenience Store (Night)** | 10,000 - 11,000 KRW | Basic-Intermediate | Higher night-shift pay | Disrupted sleep, rowdy night customers |
-| **Franchise Cafe** | 9,860 - 10,500 KRW | Intermediate (TOPIK 3-4) | Team environment, free drinks | Extreme rushes, complex menus |
-| **Independent Cafe** | 9,860 - 10,200 KRW | High (TOPIK 4+) | Relaxed pace, local interaction | Solo shifts, unpredictable tasks |
+1. **Get the offer.** Say early that you are a student and need a part-time work permit (시간제취업 허가).
+2. **Sign a contract that states your hourly wage.** Study in Korea asks for a standard employment contract (표준근로계약서).
+3. **Get your school's confirmation.** Your international student advisor signs the part-time employment confirmation form.
+4. **Apply to immigration**, online through HiKorea or in person. You also need your passport, residence card, transcript or attendance record, a copy of the store's business registration certificate and, if you have one, your Korean test result.
+5. **Wait for approval.** You receive a sticker or print the permit online. A "trial shift" before that is still work without permission.
 
-## 5. Step-by-Step Legal Application Process
+Each permit covers the workplace you applied for, so changing stores means going through the process again. The [work permit guide](/guide/part-time-work-rules) explains the forms and common mistakes.
 
-Never begin working until you have the physical confirmation stamp or approval sticker on your residence card (ARC). Follow this exact sequence to ensure your employment is legal:
+**The health check.** People who prepare, store or sell food must have a health check before they start. The only exception is work limited to carrying or selling fully packaged food. Cafes will ask for the result, still widely called a *bogeonjeung* (보건증). Ask the store which clinic or public health center its staff use.
 
-1. **Secure a Job Offer:** Pass the interview and inform the employer that you require a legal part-time work permit.
-2. **Draft the Contract:** Complete the Standard Employment Contract (표준근로계약서) detailing your hourly wage, work hours, and job duties.
-3. **Get University Approval:** Have your university's international office sign the "Part-time Work Confirmation Form" (시간제취업 확인서).
-4. **Apply via HiKorea:** Submit your documents on the HiKorea portal (hikorea.go.kr) or visit your local immigration office.
-5. **Prepare the Required Documents:**
-   - Passport and Residence Card (ARC)
-   - Signed Part-time Work Confirmation Form
-   - Standard Employment Contract
-   - Copy of the Employer’s Business Registration Certificate (사업자등록증)
-   - Official University Transcript and Certificate of Enrollment
-   - Official TOPIK Score Report
-6. **Wait for Approval:** Approval takes 5 to 10 business days. Do not start working until you receive final approval.
+## Which Korean phrases will you need?
 
-## 6. Tips for Finding Jobs and Workplace Culture
+| Situation | Korean | Meaning |
+| :--- | :--- | :--- |
+| Greeting | 어서 오세요 | Welcome |
+| Taking an order | 주문하시겠어요? | Would you like to order? |
+| Eat in or take out | 드시고 가세요? 가져가세요? | For here or to go? |
+| Offering a bag | 봉투 필요하세요? | Do you need a bag? |
+| Asking again | 다시 한 번 말씀해 주시겠어요? | Could you say that again? |
+| At the interview | 시간제취업 허가가 필요해요 | I need a part-time work permit |
 
-To find jobs, use local Korean job platforms like **Albamon (알바몬)** and **Alba Heaven (알바천국)**. You can also use **Karrot Market (당근마켓)** to find nearby postings.
+Use polite speech (존댓말, *jondaenmal*) with customers, managers and coworkers until someone tells you otherwise.
 
-To succeed in Korean workplace culture, keep these tips in mind:
-- **Punctuality:** Arrive 10 to 15 minutes before your shift starts.
-- **Polite Korean:** Use honorifics (Jondetmal) with all customers and supervisors.
-- **Proactive Attitude:** When the store is quiet, take initiative by cleaning or organizing shelves.
+## Where can you find these jobs?
 
-By understanding the regulations and choosing a job that fits your language level, working in Korea can be a rewarding way to support your studies while building invaluable life skills.
+Search **Albamon (알바몬)** and **Alba Cheonguk (알바천국)** by neighborhood, and look for notices on store doors near campus. Your school's international office may also share openings. At the interview, expect to be asked which days you can work, how long you plan to stay and whether you have done similar work.
+
+Walk away if the store:
+
+- wants you to start before your permit is approved
+- will not write a contract or give you a copy of its business registration
+- offers less than the minimum wage, or cash "off the books"
+- asks for your passport or a deposit
+
+Working without permission can bring up to 3 years in prison or a fine of up to 30 million KRW, and you can be told to leave Korea. For questions about a specific job, call the Immigration Contact Center on **1345**.
+
+## Sources & how to verify
+
+Checked on December 30, 2026:
+
+* [Study in Korea: part-time work for international students](https://studyinkorea.go.kr/en/life/residenceAndStayInfo.do?tab=part-time-job) — hours, documents and approval steps
+* [Easy Law, Ministry of Government Legislation](https://www.easylaw.go.kr/CSA/template/hwp/csm/2853/3-6-1-6/parsed/content.view.html) — hours, restricted jobs and penalties, in Korean
+* [Minimum Wage Commission](https://www.minimumwage.go.kr/minWage/policy/decisionMain.do) — hourly rates by year, in Korean
+* [Ministry of Employment and Labor](https://moel.go.kr/mainpop2.do) — weekly holiday pay, in Korean
+* [Enforcement Rule of the Food Sanitation Act, Article 49](https://www.law.go.kr/LSW/lsLawLinkInfo.do?lsJoLnkSeq=1000190485&chrClsCd=010202) — who needs a health check, in Korean
+
+**Editorial note (KR Campus):** We revise guides when policies change. If something looks outdated, [contact us](/contact) with a source link and we will review it.

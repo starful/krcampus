@@ -15,104 +15,100 @@
 }
 ---
 
+# Internships in Korea for International Students
 
+International students can intern in Korea, but the rules depend on when you do it. During a degree (D-2), you can do a university field placement or an approved internship, and vacations are the clearest time for a professional one. After graduation, a job-seeking visa (D-10) allows internships for up to 1 year in total, with a maximum of 6 months at the same company.
 
+This page compares those routes, then covers pay, where to search and how to apply. It was checked on December 30, 2026. If you only want a short placement between semesters, start with our [summer internship guide](/guide/summer-internship-korea).
 
+## Which internship route fits you?
 
-
-# Internships for International Students in South Korea
-
-Finding an internship in South Korea is one of the best ways to kickstart your global career. The experience not only enhances your resume but also gives you a firsthand look at Korea's unique corporate culture (known as *hoesa munhwa*). However, navigating the legalities, finding the right platforms, and understanding the local job market can be challenging for international students.
-
-This comprehensive KR Campus guide will walk you through everything you need to know about securing an internship in South Korea, from crucial visa rules to the best search engines and practical tips for success.
-
----
-
-## 1. Visa Regulations: Staying Legal in Korea
-
-Before you update your resume, you must understand the legal framework. Working without proper authorization in South Korea can lead to heavy fines or deportation. The two main visas for international students seeking internships are the **D-2 (Student Visa)** and the **D-10 (Job Seeking Visa)**.
-
-### The D-2 Visa (Current Students)
-If you are currently enrolled in a Korean university, you hold a D-2 visa. You cannot simply start working; you must obtain a **Part-Time Work Permit (시간제취업허가)** from the Immigration Office. 
-*   **Requirements:** You need a minimum GPA (usually 2.0 or above) and a specific level of Korean proficiency (TOPIK), depending on your year of study.
-*   **Hours:** Undergraduate students can work 20 hours per week during semesters and unlimited hours during vacations (varies by TOPIK score).
-*   **Academic Internship:** If the internship is for academic credit (현장실습), the process is simplified, but it must be approved by your university.
-
-### The D-10 Visa (Graduates)
-If you are graduating, you can transition to a D-10 visa. It allows you to undertake paid, full-time internships for up to 6 months per contract. The work must align with your major and require professional-level skills (E-1 through E-7 categories).
-
----
-
-## 2. Comparing Visa Options for Interns
-
-To help you visualize your options, here is a breakdown of the two primary visa pathways:
-
-| Visa Type | Target Group | Work Hour Limits | Korean Proficiency (TOPIK) | Key Requirement |
-| :--- | :--- | :--- | :--- | :--- |
-| **D-2 (Student)** | Currently enrolled students | 20–30 hours/week (Unlimited during breaks) | TOPIK 3–4 recommended | University recommendation & GPA > 2.0 |
-| **D-10 (Job Seeker)** | Recent graduates | Full-time (up to 40 hours/week) | Points system applies | Points-based evaluation (education, age, etc.) |
-
-*Note: Always verify current guidelines with the Korea Immigration Service (1345 hotline) as policies can change annually.*
-
----
-
-## 3. Types of Internships Available
-
-South Korea offers a diverse economic landscape, but internships generally fall into three categories:
-
-*   **Conglomerates (Chaebols):** Companies like Samsung, Hyundai, and LG run structured programs. They are highly prestigious but competitive, often requiring fluent Korean and multiple test rounds.
-*   **Startups:** Located in Gangnam or Pangyo, tech startups offer flexibility. They are usually more open to non-Korean speakers and value global perspectives.
-*   **Global/Foreign MNCs:** Companies like Google, Nike, or L'Oréal have offices in Seoul. They frequently hire bilingual interns and maintain a more westernized work culture.
-
----
-
-## 4. Where to Search: Platforms and Job Boards
-
-Finding the right portal is half the battle. While general global sites work, localized Korean platforms yield better results.
-
-| Platform Name | Target Audience | Primary Language | Best Feature |
+| Route | Who it is for | Permission | Main limit |
 | :--- | :--- | :--- | :--- |
-| **Saramin / JobKorea** | Local & highly fluent international students | Korean | Largest volume of corporate listings in Korea |
-| **LinkedIn** | Global corporations, startups, and English-speakers | English / Korean | Direct networking with recruiters and foreign MNCs |
-| **Wanted** | Tech, design, and startup professionals | Korean / English | Referral bonuses and modern, tech-focused listings |
-| **PeoplenJob** | Foreign companies operating in South Korea | English / Korean | Best niche site for multinational corporations |
+| University field placement (현장실습) | Enrolled students earning credit | Ask your international office; it depends on the type | Your school must approve it |
+| Vacation internship | D-2 degree students | Part-time work permit | Professional fields (E-1 to E-7), during vacation |
+| Assistant work in a professional field | D-2 degree students during the semester | Part-time work permit | Your weekly hour limit |
+| Internship after graduation | D-10 general job seekers | D-10 status | 1 year in total, 6 months per company |
 
-### Additional Resources:
-*   **University Career Centers:** Your university’s job board (취업지원센터) is a goldmine. Many companies partner directly with universities to recruit students, bypassing public competition.
-*   **Seoul Global Center:** Runs annual internship programs specifically tailored for international students during summer and winter vacations.
+"E-1 to E-7" are Korea's professional work categories, such as research, technology and office specialist jobs. An internship in a restaurant kitchen or on a factory line is not in this group.
 
----
+## What are the rules while you are still a student?
 
-## 5. Application Timelines and Financial Realities
+You cannot start an internship just because a company accepts you. For most positions you need a part-time work permit first.
 
-Timing is critical in the Korean job market. Large corporations operate on rigid recruiting seasons, while startups hire on an as-needed basis.
+During the semester, the usual limits apply. Undergraduates can work 25 hours a week on weekdays if they have TOPIK 3 in years 1–2 or TOPIK 4 in years 3–4. Master's and doctoral students with TOPIK 4 can work 30. Below the level, the limit is 10 hours for undergraduates and 15 for graduate students, and it does not go up in vacations. A full-time internship is therefore realistic only in a vacation, and only if you meet the Korean level.
 
-*   **Summer Internships (July–August):** Applications open early in March and April.
-*   **Winter Internships (January–February):** Applications open in September and October.
-*   **Startup Hiring:** Year-round, usually posting 1–2 months before the start date.
+The company matters too. Student work through dispatch or subcontracting companies is restricted, except for internships that certain regional universities arrange with industry. If a job legally needs a license, an intern needs it too.
 
-### Financial Considerations
-*   **Compensation:** Since 2018, Korean labor law has tightened rules regarding unpaid internships. Legitimate internships that involve actual labor must pay the minimum wage (9,860 KRW/hour in 2024). 
-*   **Credit-based Internships:** Some university-arranged programs offer lower pay but offset it with academic credits. Balance this against your Seoul living costs.
+Language students (D-4) are not covered by the vacation internship rule, which is for degree students.
 
----
+## Do credit-bearing placements need a permit?
 
-## 6. Pro-Tips for Landing Your Dream Internship
+It depends on the placement, so do not assume that credit means no paperwork. [Hanyang University](https://oia.hanyang.ac.kr/Forms/496521) shows how detailed the answer can be:
 
-To stand out in Korea's competitive job market, keep these strategic tips in mind:
+- A paid research or internship role inside your own university that is linked to your studies does not need a part-time permit.
+- A paid role outside the university that is linked to your studies does need one.
+- A role unrelated to your studies outside the university needs a different permission.
+- Official field placements are handled separately, by type.
 
-*   **Master the Korean Resume (이력서 & 자기소개서):** Korean resumes are highly structured and often require a professional photo. The "Self-Introduction Letter" (자기소개서) is crucial; it must highlight how you overcome challenges and adapt to corporate culture.
-*   **Leverage Your Background:** Don't just compete on Korean language skills. Highlight your native language and global insight as assets for companies expanding abroad.
-*   **Build Your Network:** Attend job fairs, join professional groups on LinkedIn, and participate in campus events. In Korea, personal recommendations (*inmaek*) carry significant weight.
-*   **Understand Business Etiquette:** Show adaptability during interviews. Demonstrating respect, punctuality, and an eagerness to learn Korean business culture will set you apart.
+Ask your international office two questions before you sign: which type of placement is this, and does it need immigration approval? Keep the answer in writing.
 
-Securing an internship in South Korea requires patience, preparation, and perseverance. By matching your visa requirements with the right platforms and tailoring your application to local expectations, you will unlock incredible professional opportunities in this dynamic country. Good luck!
+## How do internships work on a D-10 visa?
 
-## Is a Korea Internship Right for You?
+A general D-10 job seeker can intern in E-1 to E-7 fields. The limit is 1 year in total while you hold the status, and 6 months at any one company. People on the D-10 startup track, and those who already worked in Korea on a professional visa, generally cannot use this route.
 
-This path suits international students who want early, hands-on exposure to Korean corporate culture before job hunting full-time. It fits best if you're prepared to handle visa paperwork, keep up your TOPIK study, and start networking locally.
+D-10 normally works on points. Graduates of Korean universities can be exempt from the points test if they finished an associate degree or higher within the past 3 years and hold a valid TOPIK 4 or higher, or an equivalent KIIP result. Before you start, call **1345** to ask what you must report about the internship and by when. Our [D-10 guide](/guide/d10-job-seeking-visa) covers the change of status.
 
-**Quick tips:**
-- Begin visa steps through your university's international office early.
-- Target English-friendlier sectors like tech and startups first.
-- Confirm with each employer whether the role counts as academic credit (현장실습) or standard part-time work, since the visa path differs.
+## Will you be paid?
+
+| Type | What to expect in 2027 |
+| :--- | :--- |
+| Internship as an employee | At least the minimum wage: 10,700 KRW an hour, or 2,236,300 KRW a month for a 40-hour week |
+| Standard field placement (표준 현장실습) | At least 75% of the minimum wage, with training time taken into account: about 1,677,000 KRW a month full-time |
+| Autonomous field placement (자율 현장실습) | Paid in principle; unpaid only under strict conditions |
+
+The 1,677,000 KRW figure is our calculation from the 2027 minimum wage. The company pays this support directly to you, and industrial accident insurance is required for both placement types.
+
+A company cannot avoid the minimum wage by calling an ordinary job an "internship". Get the title, tasks, hours, pay and end date in writing.
+
+## Can you intern without fluent Korean?
+
+Sometimes, but immigration and the company ask for different things. A global team may interview you in English, while your hours still depend on your Korean level. Some schools accept an English test score for certain students, so check with your office.
+
+Read the working language in each job post rather than guessing from the brand. Foreign companies in Seoul also post roles that need business-level Korean.
+
+## Where should you look?
+
+| Where | Good for |
+| :--- | :--- |
+| Your university's career or field placement center | Credit-bearing placements and vetted companies |
+| Saramin, JobKorea | Korean companies, mostly in Korean |
+| Wanted | Technology, design and startup roles |
+| PeoplenJob | Foreign companies with offices in Korea |
+| LinkedIn | English-language roles and direct contact with recruiters |
+| Job fairs for foreign residents | Meeting employers who expect foreign applicants |
+
+Seoul held its [2026 job fair for foreign residents](https://oga.snu.ac.kr/events/?mod=document&uid=3101) on November 18 at SETEC, so watch for the next one in autumn. Search 인턴 (intern) or 체험형 인턴 (work-experience intern). 채용연계형 means the internship can lead to a permanent job.
+
+## How should you apply?
+
+1. **Two to three months ahead**, ask your international office which route applies to you.
+2. **Prepare two sets of documents**: a Korean resume (이력서) with a self-introduction (자기소개서), and an English resume. See our [Korean resume guide](/guide/korean-resume-writing-tips).
+3. **State your visa clearly**: your status, your expiry date and the hours or months you can work.
+4. **Send the contract to your school** before you sign, and apply for the permit if you need one.
+5. **Start after approval**, not on the date the company first suggested.
+
+Recruiting dates differ by company, so check each notice instead of relying on a fixed season.
+
+## Sources & how to verify
+
+Checked on December 30, 2026:
+
+* [Study in Korea: employment information](https://www.studyinkorea.go.kr/popup/employment_regulations_full.jsp) — D-10 internships and the points exemption
+* [Study in Korea: part-time work](https://studyinkorea.go.kr/en/life/residenceAndStayInfo.do?tab=part-time-job) — weekly hours and documents
+* [Easy Law, Ministry of Government Legislation](https://www.easylaw.go.kr/CSA/template/hwp/csm/2853/3-6-1-6/parsed/content.view.html) — vacation internships and restricted work, in Korean
+* [Hanyang University Office of International Affairs](https://oia.hanyang.ac.kr/Forms/496521) — permits for research, internships and placements, in Korean
+* [Seokyeong University 2026 notice](https://www.skuniv.ac.kr/notice/59433) and [summary of the field placement rules](https://www.skuniv.ac.kr/notice/33665) — pay and insurance, in Korean
+* [Minimum Wage Commission](https://www.minimumwage.go.kr/minWage/policy/decisionMain.do) — hourly and monthly rates, in Korean
+
+**Editorial note (KR Campus):** We revise guides when policies change. If something looks outdated, [contact us](/contact) with a source link and we will review it.
