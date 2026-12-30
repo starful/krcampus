@@ -13,83 +13,104 @@
 }
 ---
 
-
 # Signing a Room Contract in Korea: A Guide for Students
 
-Finding housing is one of the first real tests of independence for international students in Korea. Korea uses distinctive deposit systems — **Wolse** and **Jeonse** — plus licensed real estate agents called **budongsan (부동산)** who broker nearly every private rental. This guide covers how the process works, what to check before signing, and how to protect your deposit.
+A date stamp on your contract does not protect your deposit by itself. For priority over later creditors you need three things together: you live in the room, your address is reported to immigration or the local office, and your contract has a confirmed date (*hwakjeong-ilja*, 확정일자). You also need to look at the property register before you sign, because debts registered earlier than yours still come first.
 
-## Wolse vs. Jeonse: Korea's Two Deposit Systems
+This guide follows the order of a normal rental: check, sign, pay, move in, report, and get the deposit back.
 
-Korea's rental market runs on two structures uncommon elsewhere, and understanding them is essential before apartment hunting.
+## Wolse or jeonse: what are you agreeing to?
 
-- **Wolse (월세)** — monthly rent. You pay a smaller deposit (bojeungeum, 보증금) plus monthly rent. This is the standard option for students.
-- **Jeonse (전세)** — a lump-sum deposit, often 60–80% of the property's value, with **zero monthly rent**. The landlord invests the deposit and returns it in full when you move out. Jeonse requires huge capital (often ₩100–300 million) and is rarely realistic for students without family support.
-- **Banjeonse (반전세)** — a hybrid: a mid-sized deposit plus reduced monthly rent, sometimes offered as a negotiation point.
+| Type | What you pay | What to think about |
+| :--- | :--- | :--- |
+| Wolse (월세) | A deposit once, then rent and a maintenance fee every month | The usual choice for students |
+| Jeonse (전세) | One large deposit, no monthly rent, maintenance fee every month | A lot of money depends on the landlord repaying it |
+| Mixed (반전세) | A larger deposit and lower rent | Work out both the risk and the monthly cost |
+| Dormitory | A small deposit and dormitory fees | School rules instead of a private lease |
 
-For most students, Wolse is practical. A typical **officetel** or **one-room** near a Seoul university runs a deposit of ₩3–10 million with monthly rent of ₩400,000–800,000, though prices vary by district and building age.
+Deposits and rents change by district, building and season, so we do not give a "normal" amount here. Compare several current listings near your campus, and ask for the maintenance fee and what it covers in writing. The [dormitory guide](/guide/dorm-application) and [goshiwon guide](/guide/goshiwon-guide) cover options with a smaller deposit.
 
-| Deposit Type | Typical Upfront Deposit | Monthly Rent | Best For |
-|---|---|---|---|
-| Wolse (월세) | ₩3,000,000–10,000,000 | ₩400,000–800,000 | Most students, 1-year stays |
-| Banjeonse (반전세) | ₩30,000,000–80,000,000 | ₩100,000–300,000 | Longer stays, some savings |
-| Jeonse (전세) | ₩100,000,000+ | ₩0 | Families, long-term residents with capital |
+## What should you check before you sign?
 
-## Working With a Budongsan (Licensed Real Estate Agent)
+**1. The property register (등기사항증명서).** Anyone can view it at the [Internet Registry Office](http://www.iros.go.kr) for a small fee. Look at three things: the owner's name, any mortgage (근저당권), and any seizure or trust. Check the exact building and room number as well.
 
-Almost all off-campus rentals are brokered through a **budongsan**, a storefront agency clustered near subway exits and university gates. Agents are government-licensed and legally required to explain the contract and verify ownership before you sign — always use one rather than renting directly from a stranger online.
+**2. The person in front of you.** Match the landlord's ID with the owner on the register. If someone signs for the owner, ask for a power of attorney and the owner's seal certificate.
 
-- **Agent fees (중개수수료)** are usually paid by both tenant and landlord separately, calculated as a percentage of the deposit plus 100x monthly rent (a "conversion" formula standardizing Jeonse-style calculations). For Wolse contracts under ₩50 million converted value, the legal cap is around 0.4–0.5%, but confirm the exact rate since it's regulated locally.
-- Ask for the agent's business registration number and check it matches the sign posted in their office.
-- A good agent accompanies you to view multiple units, negotiates with the landlord, and files the contract registration.
-- Never pay a deposit into an agent's personal account — payment always goes to the landlord's registered account; the agent brokers and verifies, not holds funds.
+**3. Money that comes before yours.** The Ministry of Justice's standard lease tells tenants to check unpaid taxes and, in a house with many tenants, the list of earlier confirmed dates. You need the landlord's consent to see these. A refusal is useful information.
 
-## Reading the Contract: Key Clauses to Check
+**4. The room.** Test water, heating, locks and windows, and take dated photos.
 
-Korean lease contracts (임대차계약서) are typically one to two pages on a standard government template, but details matter. Before signing, verify:
+If the mortgage and the deposits of earlier tenants add up to a large share of the building's value, choose another room. Your own paperwork cannot move you ahead of a debt that was registered first.
 
-1. **Registered owner match** — the landlord's name must match the property registry document (**등기부등본**), which your agent should pull and show you. This reveals existing mortgages or liens — a red flag if the loan plus your deposit exceeds the property's value.
-2. **Deposit return clause** — confirm the date and method for your refund at contract's end, and late-payment interest if the landlord misses it.
-3. **Special conditions (특약사항)** — this section overrides general clauses. Ensure it states who pays for repairs, whether subletting is allowed, and expected move-out condition.
-4. **Maintenance fee (관리비)** — separate from rent, covering upkeep, common electricity, and sometimes internet/water. Get the average monthly amount in writing; it can add ₩50,000–150,000 to your real cost.
-5. **Contract duration and early termination penalty** — most leases run 12 months; breaking early usually forfeits part of the deposit or requires finding a replacement tenant.
+## What does the agent do, and what does it cost?
 
-## Protecting Your Deposit: Confirmation of Fixed Date
+A licensed agent (공인중개사) checks legal details, shows you the room and prepares the contract. Look for the registration certificate in the office. Pay the deposit to the account of the landlord named in the contract, not to the agent.
 
-The most important legal safeguard for tenants is the **Confirmation of Fixed Date (확정일자)**, obtained at your local **Community Service Center (jumin center)** after signing. This stamps your contract with an official date, giving you legal priority to reclaim your deposit if the landlord's property is later seized or sold.
+The fee has a legal maximum. These are Seoul's limits for renting a home. Other regions set their own by ordinance, and *officetels* follow a different table.
 
-1. Sign the lease and pay the deposit.
-2. Complete **resident registration (전입신고)** at the district office — also required for your Alien Registration Card (ARC) address update.
-3. Request the Fixed Date stamp on your contract at the same visit — free and takes minutes.
-4. Keep the stamped contract safe for any future dispute.
+| Transaction amount | Maximum rate | Upper limit |
+| :--- | :--- | :--- |
+| Under 50 million KRW | 0.5% | 200,000 KRW |
+| 50 million to under 100 million KRW | 0.4% | 300,000 KRW |
+| 100 million to under 600 million KRW | 0.3% | None |
 
-Students on a D-2 or D-4 visa should update their ARC address within 14 days of moving, since Immigration checks this against your registered residence.
+For monthly rent, the transaction amount is the deposit plus 100 times the rent. If that total is under 50 million KRW, it is calculated again with 70 times the rent.
 
-## Dormitory vs. Private Housing: Weighing the Trade-offs
+*Example:* a 5 million KRW deposit and 400,000 KRW rent gives 45 million KRW, which is under 50 million. So the amount becomes 5 million + 28 million = 33 million KRW, and the maximum fee is 165,000 KRW. The landlord pays their own share. Ask whether tax is added.
 
-Many students start in university dormitories before moving to private rentals, which affects both budget and paperwork.
+## Which contract terms matter most?
 
-| Factor | University Dormitory | Private Rental (Wolse) |
-|---|---|---|
-| Upfront cost | Semester fee, no separate deposit | Deposit ₩3M–10M+ |
-| Contract complexity | Simple, university-issued | Full legal lease, agent required |
-| Monthly cost | Often included in dorm fee | ₩400,000–800,000 + utilities |
-| Flexibility | Fixed semester terms | Negotiable 6–12 month terms |
-| Location | On or near campus | Anywhere, subway-dependent |
+- **Names, address and room number** exactly as on the register.
+- **Deposit, rent and payment dates.** A down payment of about 10% is common at signing, with the rest on moving day. If you change your mind, you can lose it.
+- **Who repairs what,** and the condition you must leave the room in.
+- **Ending early.** Ask what happens if your course or visa ends before the lease does, and put the answer in the special terms (특약).
+- **No new mortgage.** Ask for a special term saying the landlord will not register a new mortgage before your protection starts. The Ministry of Justice's standard form includes such a clause.
+- **Your address report.** Do not accept a term that forbids you to report the address.
 
-Dorms are simpler for a first semester, but private housing offers more control over location, roommates, and cost once you're comfortable navigating a lease.
+Check the register once more just before you pay the balance.
 
-## Frequently Asked Questions
+## How do you protect the deposit after moving in?
 
-**Can I sign a lease before arriving in Korea?**
-It's possible but risky — agents strongly recommend viewing the unit in person, since photos rarely show condition, noise, or mold issues accurately.
+| Step | Where | When |
+| :--- | :--- | :--- |
+| Move in and keep living there | The room | On the contract date |
+| Report your new address (체류지 변경신고) | Community centre, city or district office, immigration office, or HiKorea | Within 15 days by law; the same day is safer |
+| Get the confirmed date | Community centre, registry office or court, with the signed contract | The same day |
+| Report the lease, if it applies | City or district office | Within 30 days of signing |
 
-**Do I need a Korean guarantor?**
-Not usually for standard Wolse contracts, though some landlords ask for one without Korean credit or income history. A stable deposit and clear terms usually suffice.
+Foreign residents do not have a Korean resident registration, but the Supreme Court has ruled that foreigner registration and an address change report have the same effect under the Housing Lease Protection Act.
 
-**What if my landlord refuses to return my deposit?**
-With a Fixed Date confirmation, you can file for a **payment order (지급명령)** through the local court, or seek help from the **Housing and Urban Guarantee Corporation (HUG)**, which offers deposit insurance (전세보증금반환보증) worth considering for larger deposits.
+Protection starts at midnight on the day after you have moved in and reported the address, if you already have the confirmed date. That gap is why the same-day report matters. You must also stay registered at the address and keep living there during the lease.
 
-**How early should I start looking?**
-Begin 4–6 weeks before your semester starts — areas near major universities fill quickly, especially at the start of spring (March) and fall (September) semesters.
+**Lease report:** in the Seoul area, metropolitan cities, Sejong and cities in the provinces, a lease with a deposit over 60 million KRW *or* rent over 300,000 KRW a month must be reported within 30 days. Many student rooms are over the rent line. If you submit the contract with the report, you are treated as having a confirmed date and do not need to apply again. The address report is still separate.
 
-Understanding Wolse, Jeonse, and the role of a budongsan turns an intimidating process into a manageable checklist. Review the registry document, secure your Fixed Date stamp right after signing, and you'll have a solid legal foundation for your time in Korea.
+If the deposit goes up later, get a new confirmed date for the increase.
+
+## What if the landlord does not return the deposit?
+
+1. Give notice in writing in good time and keep a copy. Under the law, a lease can renew automatically if neither side gives notice at least two months before it ends.
+2. **Do not simply move out.** If you leave and change your address, you can lose your priority.
+3. After the lease ends, you can ask the local court for a lease registration order (임차권등기명령). Once it is on the register, you keep your position even if you move.
+4. Get advice early. Ask your international office, a city support centre for foreign residents, or the Korea Legal Aid Corporation (132) which steps fit your case.
+
+Deposit insurance exists, but each product has conditions about the home, the deposit and the tenant. Ask the insurer before you sign, not after a problem starts.
+
+## A checklist for contract day
+
+- Register viewed today, and the owner's ID matched
+- Mortgage and earlier deposits understood
+- Special terms written in the contract, not promised aloud
+- Payment sent to the landlord's account, with a record
+- Address report and confirmed date planned for moving day
+- Copy of the contract saved for your [residence card](/guide/arc-registration)
+
+## Sources & how to verify
+
+Checked on 30 December 2026. This page is general information, not legal advice.
+
+- [Easy Law: finding a home as an international student](https://www.easylaw.go.kr/CSA/template/hwp/csm/2853/3-1-1-1/parsed/content.view.html), [tenant priority](https://easylaw.go.kr/CSP/CnpClsMainBtr.laf?popMenu=ov&csmSeq=629&ccfNo=2&cciNo=3&cnpClsNo=1&menuType=onhunqna) and [lease registration order](https://www.easylaw.go.kr/CSA/template/hwp/csm/629/5-2-1-1/parsed/content.view.html) (Korean)
+- [Supreme Court ruling on foreign tenants](https://www.law.go.kr/LSW//precInfoP.do?precSeq=183990) (Korean)
+- [Standard housing lease form with notes, Seoul Foreign Portal](https://global.seoul.go.kr/contents/bdmg/cont//1670834212966.pdf) (Korean and Filipino)
+- [Seoul city: maximum agent fees](https://land.seoul.go.kr/land/broker/brokerageCommission.do) (Korean)
+
+**Editorial note (KR Campus):** We revise guides when policies change. If something looks outdated, [contact us](/contact) with a source link and we will review it.

@@ -15,68 +15,94 @@
 
 # T-money and Transit in Korea
 
-Navigating a new country can feel daunting, but South Korea boasts one of the most efficient, clean, and affordable public transit systems in the world. As an international student arriving on a D-2 or D-4 visa, mastering the transit system is your ticket to daily freedom. Whether you are commuting to Yonsei University in Seoul or Pusan National University in Busan, you will quickly find that public transport is central to your student life. To get around seamlessly, you will need a smart transit card. In this KR Campus guide, we will break down everything you need to know about T-money, EZL (formerly Cashbee), transit apps, and secret money-saving hacks to keep your student budget intact.
+Buy a prepaid transit card at a convenience store on your first day, load it with cash, and tap it when you get on and when you get off. T-money and EZL both work on public transport across the country, so choose whichever the shop has, not the one "for your region". Once you have a residence card, move to a card that qualifies for the monthly K-Pass refund.
 
-## Understanding Korea's Transit Cards: T-money vs. EZL
+One warning if you have read older guides, including an earlier version of this page: Seoul's 30-day Climate Card no longer exists. The last top-up was on 31 August 2026.
 
-The two main prepaid transit cards in Korea are T-money and EZL (formerly known as Cashbee). While both work nationwide on almost all buses, subways, and taxis, they originated from different regions. T-money is the undisputed king of Seoul and the metropolitan area, while EZL has historically been more dominant in Busan and the southern provinces.
+## Which card should a new student buy?
 
-Today, you can use either card almost anywhere, but minor differences in partner merchants and regional compatibility remain. As a student, you can purchase these cards at any convenience store (CU, GS25, 7-Eleven, Emart24) or subway ticket booth for about 3,000 to 5,000 KRW.
+T-money and EZL are both rechargeable prepaid cards. The Korea Tourism Organization says both are bought and charged at convenience stores nationwide and work on transport and in shops that show their logo. A student in Busan can use T-money, and a student in Seoul can use EZL.
 
-Let's compare the two primary options:
-
-| Feature | T-money | EZL (Cashbee) |
-| :--- | :--- | :--- |
-| **Primary Region** | Seoul & Gyeonggi-do | Busan & Gyeongsang-do |
-| **Price** | 3,000 - 5,000 KRW | 3,000 - 5,000 KRW |
-| **Nationwide** | Yes | Yes |
-| **Buy At** | CVS, Metro stations | CVS, Metro stations |
-
-For most international students, T-money is the default choice due to its massive ecosystem. However, if your university is located in Busan or Daegu, EZL is equally convenient.
-
-## How to Buy, Recharge, and Use Your Transit Card
-
-Once you land at Incheon or Gimhae Airport, your first task should be buying a transit card. You do not need your Residence Card (formerly ARC) to purchase a basic card, meaning you can get one on day one.
-
-**How to Recharge:**
-Recharging (called *Chung-jeon* in Korean) is a physical, cash-only process for standard prepaid cards.
-*   **Subway Stations:** Head to ticket vending machines, place your card on the reader, select your language, choose the recharge amount, and insert cash.
-*   **Convenience Stores:** Hand your card and cash to the cashier and say, "*Chung-jeon hae-ju-se-yo*" (Please recharge this).
-*   **Crucial Tip:** Keep cash! You cannot recharge standard prepaid transit cards with credit cards at standard station kiosks.
-
-**Using the Card:**
-Simply tap your card against the sensor when boarding a bus or entering a subway turnstile. You will hear a single beep confirming a successful scan, showing your fare and remaining balance.
-
-## Essential Transit Apps for International Students
-
-Navigating South Korea's complex transit routes requires specialized local apps. Because of national security regulations regarding mapping data, Google Maps does not work reliably for walking or transit directions in Korea. You must download local alternatives immediately.
-
-Here are the key apps you need on your phone:
-*   **Naver Map:** The absolute gold standard. It offers excellent English support, highly accurate bus arrival times, subway schedules, and precise walking paths.
-*   **KakaoMap:** A highly competitive alternative to Naver Map. It features real-time bus tracking (you can see buses moving on the map) and clean user interfaces.
-*   **Subway Korea:** A dedicated metro app providing precise schedules, transfer car recommendations, and route maps for all major cities.
-
-| App | Languages | Best Feature | Downside |
+| Card type | Where you get it | How you pay | Good for |
 | :--- | :--- | :--- | :--- |
-| Naver Map | EN, KO, ZH, JA | Most accurate | Heavy battery |
-| KakaoMap | EN, KO | Real-time tracker | Cluttered UI |
-| Subway KR | EN, JA, ZH | Best transfer paths | Subway only |
+| Prepaid (T-money, EZL) | Convenience stores, subway stations | Load money first, fares are deducted | Your first weeks, before you have a bank account |
+| Postpaid (credit or check card with a transit function) | Your bank or card company | Fares are billed later, no charging | After you open a Korean account |
+| Single-journey ticket | Machines in subway stations | Fare plus a deposit you get back at the exit station | One-off trips without a card |
+| Climate Card short-term pass | Subway stations, or the Mobile T-money app on Android | Fixed price for 1 to 7 days | Busy days of travel inside Seoul |
 
-We highly recommend using Naver Map as your primary navigation tool, supplemented by Subway Korea for complex daily subway commutes.
+The price of a prepaid card depends on its design. You do not need a residence card to buy one.
 
-## Money-Saving Hacks for Seoul and Busan Commutes
+If you are 18 or younger, ask for your date of birth to be registered on the card. Youth fares are only applied to registered cards. They are not a general student discount, and university students pay the adult fare.
 
-Studying abroad can be expensive, but Korea's transit system offers built-in discounts that can save you tens of thousands of Won each month.
+## How do charging and tapping work?
 
-*   **The Golden Transfer Rule (Hwan-seung):** Transfers between subways and buses are free if you tap off and board your next transit within 30 minutes (40 mins at night). You can transfer up to 4 times. **Always tap off!** Forgetting to tap off results in a double fare penalty on your next ride.
-*   **Seoul Climate Card (Gi-hu-dong-haeng Card):** If you live and study in Seoul, this is a game-changer. For a flat monthly fee of 62,000 KRW (or 65,000 KRW to include the Ttareungi public bicycles), you get unlimited rides on all Seoul subways and buses.
-*   **Youth Discounts:** Students aged 13 to 18 get a discounted youth fare. If you are a university student under 24, register your T-money card online (using your ARC number on the official T-money website) to unlock youth-tier discounts on specific commuter passes.
-*   **Busan Dongbaek Pass:** If you study in Busan, this local initiative refunds you up to 45,000 KRW in local currency if you spend more than 45,000 KRW on public transit in a single month using their designated card.
+- **At a convenience store:** hand over the card and cash and say *chungjeon hae juseyo* (please charge this).
+- **At a subway station:** put the card on the charging machine, choose a language and an amount, and insert cash.
+- **On a bus:** tap when you board and again when you get off.
+- **On the subway:** tap in at the first gate and out at the last one.
 
-## Practical Tips and Transit Etiquette for Students
+Carry some banknotes until you have a Korean bank card. Prepaid cards are normally charged with cash.
 
-To ensure a smooth transition into Korean student life, keep these practical tips and cultural etiquettes in mind:
-*   **Prepare Cash Early:** Until you get your local Korean bank account and bank-issued transit card (called a Postpaid Check Card), keep small cash bills (1,000, 5,000, and 10,000 KRW) for recharging.
-*   **Mind the Priority Seats:** Every subway car has designated seats at the ends for the elderly, pregnant women, and the disabled. Even if the train is packed, locals leave these seats empty.
-*   **Keep Your Voice Down:** Talking loudly on the phone or with friends is considered bad etiquette on public transit. Wear headphones and keep conversations quiet.
-*   **Get a Postpaid Card Later:** Once your Residence Card (ARC) is issued, open a local bank account and request a Check Card with "Hu-bul Gyotong" (postpaid transit). It bills transit fees directly to your account once a month, eliminating cash recharges!
+Tapping off matters. In the Seoul area the fare for a combined trip is worked out from distance, and the system needs the exit tap to know where you left. If you skip it, you can lose the transfer discount and pay an extra charge.
+
+## What does a ride cost in Seoul?
+
+These are adult fares with a transit card, checked on 30 December 2026.
+
+| Item | Rule in the Seoul area |
+| :--- | :--- |
+| Subway base fare | 1,550 KRW for up to 10 km, then 100 KRW for each extra 5 km (each 8 km after 50 km) |
+| Single-journey subway ticket | 100 KRW more than the card fare |
+| Seoul city bus | 1,500 KRW |
+| Seoul neighbourhood (*maeul*) bus | 1,200 KRW |
+| Early start | 20% off the base fare if your first ride is before 6:30 a.m. |
+| Transfer window | 30 minutes after tapping off, or 60 minutes between 9 p.m. and 7 a.m. |
+| Transfer limit | Up to 4 transfers (5 rides) in a row |
+
+A transfer is not simply "free". You pay the highest base fare among the vehicles you used, then 100 KRW for each 5 km beyond the first 10 km. For a short trip this often means no extra payment. Getting back on the same bus route or the same subway line does not count as a transfer.
+
+Busan, Daegu, Daejeon, Gwangju and other cities set their own fares and transfer rules. Check the city's transport site before you plan a monthly budget. Our [Busan budget guide](/guide/monthly-budget-busan) and [Seoul budget guide](/guide/monthly-budget-seoul) cover the other costs.
+
+## What replaced the 30-day Climate Card?
+
+Seoul stopped selling the prepaid 30-day pass and moved residents to the national refund scheme, K-Pass, now also called the *Modu Card*. In Seoul its version is the Climate Pass (*Gihu Donghaeng Pass*). Only the short-term Climate Card remains.
+
+| | K-Pass / Modu Card | Climate Card short-term pass |
+| :--- | :--- | :--- |
+| How it works | You pay fares as usual and get money back each month | You prepay and ride without limit |
+| Area | Public transport nationwide | Subway in Seoul and Seoul-licensed buses |
+| Price or refund | 20% back for general users, 30% for young adults; or everything above a monthly threshold | 1 day 5,000, 2 days 8,000, 3 days 10,000, 5 days 15,000, 7 days 20,000 KRW |
+| Condition | At least 15 rides a month (waived in your first month) | None |
+| Not included | Trips on a card you have not registered | Shinbundang Line, GTX, subway outside Seoul, airport and wide-area buses |
+
+For the threshold type, the Seoul figures are 62,000 KRW a month for general users and 55,000 KRW for young adults, on rides under 3,000 KRW each. The system compares the options and applies the better one, so you do not have to choose. Thresholds differ by region. The scheme is for people aged 19 or over. In Seoul the young-adult rate runs to age 39.
+
+**Can international students join?** Yes. Seoul's transport office says you can sign up if you have a foreigner registration number and can verify your identity with a Korean phone or certificate. If verification fails, call the K-Pass centre on 031-427-4415. In practice this means the order is: [residence card](/guide/arc-registration), then a [phone line in your own name](/guide/mobile), then a [bank card](/guide/korean-bank-account), then K-Pass.
+
+You must register the card number on the K-Pass site or app. Rides on an unregistered card earn nothing.
+
+## Lost cards and leftover money
+
+Treat an unregistered prepaid card like cash. For the prepaid Climate Pass, Seoul states that neither the card price nor the balance is refunded after a loss, following T-money's terms. T-money runs a separate loss-protection service, but only for cards you registered before losing them.
+
+If the card is not lost and you are leaving Korea, use up small balances at a convenience store. T-money also refunds balances at subway customer centres in the Seoul area and at some convenience stores, minus a 500 KRW fee. Each place has its own upper limit, and the price of the card itself is not returned. Ask before your last day, or call T-money on 1644-0088.
+
+## A simple plan for your first month
+
+1. Day one: buy a prepaid card and charge enough for a week.
+2. First week: use it on every trip and tap off every time.
+3. If you will ride many times inside Seoul on a few days, compare a short-term Climate Card with single fares.
+4. After your residence card and phone line are ready: apply for a K-Pass card and register it.
+5. End of the month: check the refund in the app, and that you reached 15 rides.
+
+## Sources & how to verify
+
+Checked on 30 December 2026. Fares and refund rules change, so look again before you buy a pass.
+
+- [Seoul Metro: subway fares](http://www.seoulmetro.co.kr/kr/page.do?menuIdx=354) (Korean)
+- [Seoul city: transfer discount rules](https://news.seoul.go.kr/traffic/transfer_discount) and [fare guide](https://news.seoul.go.kr/traffic/traffic_price) (Korean)
+- [Seoul city: end of the 30-day Climate Card](https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-stop), [short-term pass FAQ](https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-short) and [Climate Pass FAQ](https://news.seoul.go.kr/traffic/public/climatecard-faq/faq-climatepass) (Korean)
+- [Easy Law: public transport for international students](https://www.easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=2853&ccfNo=3&cciNo=3&cnpClsNo=1) (Korean)
+- [Korea Tourism Organization: transit cards](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=140912)
+
+**Editorial note (KR Campus):** We revise guides when policies change. If something looks outdated, [contact us](/contact) with a source link and we will review it.

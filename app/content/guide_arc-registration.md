@@ -13,82 +13,102 @@
 }
 ---
 
-# Alien Registration Card (ARC) Guide: The Ultimate Checklist for International Students in South Korea
+# Alien Registration Card (ARC) Guide for International Students
 
-Welcome to South Korea! As an international student, one of your absolute first administrative tasks is securing your Residence Card. Formerly and still widely known as the Alien Registration Card (ARC), this card serves as your official identity document while living in the country. 
+If you will stay in Korea for more than 90 days, you must register as a foreign resident within 90 days of arriving. You apply at the immigration office for the area where you live, or through your university if it runs a group application. The card has cost 35,000 KRW since 1 January 2025.
 
-If you stay in Korea for more than 90 days under a student visa—such as a D-2 (Degree Program) or D-4 (Language Program)—obtaining your ARC is legally mandatory. It must be applied for within 90 days of arrival. We highly recommend starting early, as immigration offices get extremely busy at the start of each semester.
+The card is now officially called the Residence Card, but many schools and banks still say ARC. This guide separates three things that are often mixed up: getting your first card, changing details on it, and extending your stay.
 
-## 1. What is the ARC and Why Do You Need It?
+## First card, change or extension: which one do you need?
 
-Your ARC is your proof of legal residency in South Korea. It displays your registration number, visa status, domestic address, and period of stay. Without this card, you cannot access essential daily services. 
+| Situation | What you do | Deadline |
+| :--- | :--- | :--- |
+| You just arrived on a D-2 or D-4 visa | Foreigner registration (first card) | Within 90 days of entry |
+| You moved | Report your new address | Within 15 days of moving |
+| Your passport or school changed | Report the change | Hanyang University tells students 14 days; ask your office |
+| Your card was lost or damaged | Apply for a new card | Hanyang University tells students 14 days; ask your office |
+| Your permitted stay is about to end | Extension of stay | Before the expiry date |
 
-You will need your ARC for:
-* Opening a Korean bank account with full mobile banking privileges.
-* Signing up for a postpaid mobile plan and passing the identity verification (본인인증) required for local apps.
-* Registering for the National Health Insurance Service (NHIS).
-* Signing residential lease agreements for off-campus housing.
+An extension is a separate application with its own documents and fee. Paying 35,000 KRW for a card does not extend your stay.
 
-If you fail to register within your first 90 days, you face heavy fines and potential visa cancellation. Do not delay your application.
+## Should you apply alone or with your university?
 
-## 2. Booking Your Appointment via HiKorea
+Ask your international office first. Many schools collect documents and send them together, and the fee, the timing and the travel rules are then different.
 
-To apply for your ARC, you must make an online reservation through the official government portal, HiKorea (hikorea.go.kr). Walk-ins are not accepted.
+| | On your own | Group application |
+| :--- | :--- | :--- |
+| Booking | You reserve a visit on HiKorea | The school or its agent handles it |
+| Fee | 35,000 KRW | Set by the arrangement. Inha University's notice says 41,000 KRW |
+| Time | Depends on the office | Incheon National University planned about 5 to 6 weeks to make the cards in spring 2026; Inha's notice says about 12 weeks from submission |
+| Choose it if | You need the card soon or plan to travel | You have no trip planned and want help with papers |
 
-You must visit the specific immigration office that holds jurisdiction over your residence or university. Going to the incorrect office will result in rejection.
+These are examples from single schools, not national rules. Use your own school's notice.
 
-**How to Book:**
-1. Visit the HiKorea website (available in English, Chinese, and Korean).
-2. Click on "Reserve Visit" under the Quick Menu.
-3. Choose your jurisdictional office based on your address (consult your university if you are unsure).
-4. Select a date and time. March and September are peak months; booking 2 weeks before arrival is recommended.
-5. Print your reservation confirmation sheet to show at the reception desk.
+## How do you book a visit?
 
-## 3. Required Documents Checklist
+1. Open [HiKorea](https://www.hikorea.go.kr) and choose the visit reservation menu. You can book with or without an account.
+2. Select the office that covers your address. Offices handle only their own area.
+3. Pick a date and keep the confirmation.
+4. Bring every document on that day.
 
-Preparing your documents correctly is the key to a stress-free appointment. Missing even one form can lead to processing delays. Below is a comparison table outlining the documents required for the two most common student visas.
+Do not count on a walk-in. Ewha Womans University tells students that its office does not process registrations without a reservation. Incheon National University describes an exception at its office: if no slot is open within your 90 days, you can go without one and expect a wait of three to four hours. If you cannot find a slot, contact your school before the deadline, not after it.
 
-| Document | D-2 (Degree Student) | D-4 (Language Trainee) | Important Notes |
-| :--- | :--- | :--- | :--- |
-| **Application Form** | Required | Required | Form No. 34, available online or at the office. |
-| **Passport** | Original & Copy | Original & Copy | Must have at least 6 months validity remaining. |
-| **Color Photo** | 1 Photo | 1 Photo | 3.5cm x 4.5cm, taken on a white background. |
-| **Enrollment Certificate** | Required | Required | Issued by your university within the last 30 days. |
-| **Proof of Residency** | Required | Required | Dormitory certificate, lease, or housing confirmation. |
-| **Application Fee** | 30,000 KRW | 30,000 KRW | Cash only at the office kiosk. |
-| **TB Test Results** | Selected Countries | Selected Countries | Required for students from 35 designated nations. |
+March and September are busy, so look for a slot as soon as you have an address.
 
-*Notes on Proof of Residency:* If you live in a dormitory, request a "Certificate of Residence" (거주확인서) from your housing office. If you rent off-campus, bring a copy of your signed lease agreement. If you stay with a friend, you need their ID copy and a signed "Confirmation of Provided Residence" form.
+## Which documents should you prepare?
 
-## 4. Photo Regulations and Standards
+Easy Law, the government's legal guide, lists the items below for D-2 students and for D-4 students at a university language institute. Universities add the practical details.
 
-Korean immigration is exceptionally strict regarding photo specifications. If your photo does not meet these guidelines, you will be rejected and asked to use an on-site photo booth, which costs extra and delays your slot.
+| Document | Detail to check |
+| :--- | :--- |
+| Application form | Available at the office or on HiKorea |
+| Passport | Bring the original. Schools also ask for a copy |
+| Visa issuance confirmation | Requested by Ewha, Inha and Incheon National University |
+| One colour photo, 3.5 × 4.5 cm | Taken within six months, on a white background |
+| Certificate of enrolment | Issued after you entered Korea. Before the semester starts, Ewha accepts a tuition payment certificate |
+| Health certificate | Listed in the law. Ask your school whether it means a tuberculosis test for you |
+| Proof of address | Depends on where you live. See below |
+| Fee | 35,000 KRW. Ask your office how to pay |
 
-Make sure your photo complies with these rules:
-* **Size:** Exactly 3.5cm x 4.5cm, taken within the past 6 months.
-* **Background:** Must be plain white. Do not wear a white shirt, as it will blend into the background. Wear dark colors.
-* **Face:** Face must look straight ahead with a neutral expression (no smiling or showing teeth).
-* **Hair:** Hair must not cover your eyebrows, eyes, or ears. Ears should ideally be visible.
-* **Accessories:** No colored cosmetic contact lenses, large jewelry, or hats. Eyeglasses are allowed if they do not reflect light.
+You will also give fingerprints and a facial image. If you refuse, the office can decline later permissions.
 
-## 5. Fees, Processing Times, and Delivery
+**Your photo can be rejected.** Inha tells students that both eyebrows and both ears must be visible, with no smile, coloured contact lenses, hat, hood or scarf. Photos used for an earlier card are not accepted, and Incheon National University also refuses the picture used in your passport.
 
-Applying for your ARC involves processing fees. It is highly recommended to bring cash (Korean Won) to the immigration office, as card payments are often not accepted at the onsite payment kiosks.
+## What counts as proof of address?
 
-| Service / Item | Cost (KRW) | Delivery Method | Processing Time |
-| :--- | :--- | :--- | :--- |
-| **In-Person Pick-up** | 30,000 KRW | Collect at immigration office. | 3 to 4 Weeks |
-| **Mailed Delivery (Post)** | 33,000 KRW | Sent directly to your address. | 3 to 4 Weeks |
-| **TB Test (Health Clinic)** | 2,000 - 10,000 KRW | In-person collection at clinic. | 3 to 5 Days |
+This is the part that sends people home. The examples come from Ewha's 2026 notice.
 
-If you choose mail delivery, ensure your name is written clearly on your mailbox. If the mail carrier cannot verify your name, the card will be returned to the immigration office.
+- **University dormitory:** a residence certificate from the dormitory.
+- **A lease in your name:** a copy of the contract that shows the exact address, both parties' details and signatures, and the period.
+- **A home rented by someone else:** a confirmation of residence form, both sides of that person's ID, and a copy of their contract.
+- **A goshiwon or guesthouse:** the confirmation of residence form or the move-in form, the business registration certificate, and a rent receipt or bank transfer record. The address on the form must match the one on the business registration.
 
-## 6. Re-entry Permits and Maintaining Your Status
+Before you pay for a goshiwon, ask whether the manager will give you these papers. Our [goshiwon guide](/guide/goshiwon-guide) explains what else to check.
 
-Once you receive your physical ARC, it acts as your official multiple-entry permit. Here is how it affects your travel:
+## Can you leave Korea before the card arrives?
 
-* **Leaving Before ARC Issuance:** If you must leave Korea due to an emergency before your card is printed, visit the immigration office or airport booth to obtain a "Certificate of Alien Registration" (외국인등록사실증명). This document proves your registration is pending.
-* **Leaving During Semester Breaks:** With your ARC, you can freely travel outside of South Korea during school breaks and re-enter without applying for a separate re-entry permit, provided you return before your stay period expires.
-* **Returning the Card:** When you finish your studies and leave South Korea permanently, you must hand over your ARC to the immigration officer at the airport departure gate. Failure to return the card can result in severe fines.
+Ask your school or the immigration office before you book a flight. Inha tells students not to leave the country until the review is finished. A receipt or a certificate from a counter is not something to rely on without checking.
 
-Keep your ARC safe, carry it with you (or save a photo on your phone), and use it to enjoy your student life in South Korea to the fullest!
+After you are registered, the rule is simple. A D-2 or D-4 student who comes back within one year of leaving does not normally need a re-entry permit. If less than one year of your stay remains, the limit is the time you have left. For a longer absence, apply for a permit before you go. Students under an entry restriction are treated differently.
+
+If you do not come back within that period, immigration can cancel your registration.
+
+## What must you do once you have the card?
+
+- **Carry the original.** Students aged 17 or over must carry a passport, a residence card or the official mobile residence card. A photo on your phone is not on that list, and the fine for not carrying one can reach 1 million KRW.
+- **Report a new address within 15 days.** You can do it at an immigration office or a local community centre, or on HiKorea. A late report can lead to a fine of up to 1 million KRW. It also affects your deposit, as our [room contract guide](/guide/signing-room-contract-korea) explains.
+- **Note the expiry date.** Start preparing an extension well before it.
+- **Get job permission separately.** The card does not allow work by itself. See [part-time work rules](/guide/part-time).
+
+Not registering at all is an offence. The law allows up to one year in prison or a fine of up to 10 million KRW, and removal from the country is possible. If you have already passed 90 days, call the immigration contact centre on 1345 and speak to your school at once.
+
+## Sources & how to verify
+
+Checked on 30 December 2026. Offices differ in small ways, so your school's latest notice comes first.
+
+- [Easy Law: foreigner registration for students](https://www.easylaw.go.kr/CSP/CnpClsMainBtr.laf?csmSeq=2853&ccfNo=2&cciNo=3&cnpClsNo=1) and [re-entry](https://www.easylaw.go.kr/CSP/CnpClsMainBtr.laf?popMenu=ov&csmSeq=2853&ccfNo=2&cciNo=2&cnpClsNo=1&menuType=cnpcls) (Korean)
+- [Study in Korea: registration, extension and address changes](https://studyinkorea.go.kr/en/life/residenceAndStayInfo.do)
+- [Korea Immigration Service: card fee from 2025](https://www.immigration.go.kr/immigration/1473/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGaW1taWdyYXRpb24lMkY0NyUyRjU5MDI5OSUyRmFydGNsVmlldy5kbyUzRg%3D%3D) (Korean)
+- School notices used as examples: [Ewha](http://isa.ewha.ac.kr/bbs/oisa/174/33009/artclView.do), [Incheon National University](https://www.inu.ac.kr/bbs/ui/642/420017/artclView.do), [Inha](https://internationalcenter.inha.ac.kr/bbs/internationalcenter/2507/112122/download.do), [Hanyang](https://oia.hanyang.ac.kr/visa)
+
+**Editorial note (KR Campus):** We revise guides when policies change. If something looks outdated, [contact us](/contact) with a source link and we will review it.
