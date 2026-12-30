@@ -15,75 +15,120 @@
 
 # How to Choose a Korean Language Institute
 
-## Finding Your Perfect Match in South Korea
-Studying Korean in South Korea is an incredible decision. Whether you want to understand your favorite K-pop tracks, land a job at a global enterprise like Samsung, or transition into a full degree program at a prestigious local university, your journey begins at a Korean Language Institute (KLI), known as *Eo-hak-dang* (어학당). With dozens of accredited universities and private academies offering diverse language programs, choosing the right school can feel overwhelming.
+Start with your reason for studying, then compare **class hours, class size, total cost and what happens after the course**. A famous name matters less than these four points. If you need a student visa, look first at language institutes run by universities, because most private academies cannot sponsor one.
 
-An mismatched school can lead to visa complications, financial strain, or a slow learning pace. To help you navigate this step, KR Campus has compiled the ultimate guide based on five core criteria: goals, location, class size, TOPIK preparation tracks, and total cost. Let’s find the school that will unlock your potential.
+The tables below use official school pages checked on 30 December 2026.
 
-## Criterion 1: Defining Your Ultimate Language Goals
-Before looking at school brochures, you must clarify why you are learning Korean. Are you aiming for academic admission, or do you want conversational fluency for daily life?
+---
 
-Programs in Korea fall into two main categories: University-affiliated Korean Language Institutes (KLIs) and private language academies (Hagwons). University KLIs run structured 10-week semesters (four terms a year) and are ideal for those seeking a D-4 student visa. Private academies offer flexible schedules with weekly starts and focus on practical conversational skills.
+## How do real programs compare?
 
-| Feature | University KLIs (Eo-hak-dang) | Private Academies (Hagwons) |
+| Institute | One term | Tuition for one term | Class size |
+| :--- | :--- | :--- | :--- |
+| Sogang (morning), Seoul | 10 weeks, 200 hours | 1,960,000 KRW, plus 130,000 KRW for new students | Up to 16 |
+| Korea University, Seoul | 10 weeks | 1,800,000 KRW, plus 120,000 KRW for admission | 14 |
+| Seoul National, Seoul | 10 weeks, 4 hours a day | Check the website | About 12 to 16 |
+| Pusan National, Busan | About 10 weeks | 1,500,000 KRW, textbooks included | Ask the school |
+| Inha, Incheon | 10 weeks | 1,400,000 KRW, plus 100,000 KRW to apply | Ask the school |
+
+The prices do not include the same things. Pusan National includes textbooks and cultural activities, while Sogang asks you to buy books. **Compare the total for two terms, not the first number you see.**
+
+You can read more on our pages for [Seoul National](/school/school_seoul-national-university-language-education-institute), [Korea University](/school/school_korea-university-korean-language-center), [Pusan National](/school/school_pusan-national-university-korean-language-program) and [Inha](/school/school_inha-university-korean-language-institute).
+
+---
+
+## What is your goal?
+
+| Your goal | Look for | Ask the school |
 | :--- | :--- | :--- |
-| **Primary Focus** | Academic Korean, grammar, writing | Speaking, survival Korean |
-| **Term Duration** | 10 weeks per semester (4/year) | Flexible (1 week to monthly) |
-| **Visa Support** | D-4 General Student Visa (2+ terms) | No student visa (K-ETA/Tourist) |
-| **Daily Schedule** | 4 hours/day (morning/afternoon) | Flexible (morning, evening) |
-| **Campus Access** | Full access to university facilities | No campus facilities |
+| Enter a Korean university | Academic Korean, writing and TOPIK classes | Is your certificate accepted instead of TOPIK? |
+| Speak in daily life | Many speaking hours and small groups | How many minutes does each student speak? |
+| Study for a few weeks | Short courses in summer or winter | Which visa or entry status do I need? |
+| Work in Korea later | Higher levels and presentation classes | Do you offer level 5 and 6 every term? |
 
-If your goal is to matriculate into an undergraduate or graduate program in Korea, a university KLI is almost always the superior choice. Not only do they offer visa sponsorship, but they also provide a direct pathway to academic life.
+Two examples show the difference. Sogang describes its course as centred on speaking. Korea University has a separate academic course with presentation, discussion, writing and TOPIK classes.
 
-## Criterion 2: Location and Lifestyle (Seoul vs. Regional Cities)
-Where you study will dictate your daily life, your budget, and the dialect of Korean you hear outside the classroom.
+---
 
-Seoul is the undisputed hub of education and entertainment. Studying in districts like Sinchon (home to Yonsei and Sogang) or Hongdae puts you at the center of youth culture. However, Seoul comes with a high cost of living, crowded public transport, and high rent.
+## University institute or private academy?
 
-Regional cities like Busan, Daegu, and Daejeon offer a fantastic alternative. Living in Busan lets you study near beautiful beaches while enjoying a more affordable lifestyle. Regional universities often offer cheaper tuition and lower dormitory fees. While you will encounter regional dialects (*Satoori*) outside, all accredited institutes teach standard Seoul Korean (*Pyojun-eo*).
+**A university institute** usually runs four terms a year with classes on five days a week. It suits students who need a visa, a dormitory or a path to a degree. The pace is fast, with homework and exams.
 
-## Criterion 3: Class Size and Teaching Style
-The classroom environment heavily influences how quickly you will pick up the language.
+**A private academy** is easier to start at any time and may offer evenings or one-to-one lessons. It suits people who already have a visa, or who are visiting for a short time. Ask directly whether it can issue the papers for a D-4 visa. If the answer is not clear, assume it cannot.
 
-* **Large Classes (12 to 15 students):** Standard at most famous university KLIs (like SNU or Yonsei). While highly social, you will get fewer individual opportunities to speak. However, these programs are excellent for systematic grammar instruction.
-* **Small Classes (5 to 10 students):** Often found in private academies or smaller, specialized university programs (like Sogang, famous for speaking). Here, you get constant feedback and faster interactive progress.
+---
 
-If you are shy and need a push to speak, look for institutes that specifically advertise a speaking-centric curriculum and cap their classes at a low student-to-teacher ratio.
+## Does class size matter?
 
-## Criterion 4: TOPIK Track and Pathway to Degree Programs
-The Test of Proficiency in Korean (TOPIK) is the official standard for measuring your language ability. It is required for academic admissions (usually TOPIK Level 3 or 4) and professional employment visas (E-7).
+Yes, but the number alone does not tell you everything. The three schools above that publish a figure have 12 to 16 students. A small class can still have little speaking time if the teacher talks most of the hour.
 
-Many university KLIs align their curriculum directly with the TOPIK framework. For example, completing Level 3 at a university's KLI is often accepted by that same university as meeting the language requirement for degree admission, bypassing the need for an official TOPIK exam. If you plan to transfer to a degree program, verify if your chosen language institute offers integrated TOPIK preparation modules.
+Ask these questions:
 
-| Aspect | D-4 Student Visa | Short-Term Study (K-ETA) |
-| :--- | :--- | :--- |
-| **Enrollment** | At least 2 terms (20 weeks) | 1 week to 90 days max |
-| **Key Document** | Bank statement ($10,000 USD) | Passport & K-ETA approval |
-| **Work Permit** | Allowed after 6 months | Strictly illegal |
-| **D-2 Pathway** | Direct university pathway | Must apply for visa change |
+- What is the maximum, and what was the average last term?
+- How many students in my level speak the same language as me?
+- What happens if I am placed in the wrong level?
+- Can I move between morning and afternoon classes?
 
-## Criterion 5: Cost, Tuition, and Living Expenses
-Studying abroad is an investment. You need to look beyond the basic tuition fee to calculate your total cost of attendance.
+Afternoon classes are sometimes cheaper. At Seoul National the afternoon class costs 10% less than the morning one, and at Sogang it is 100,000 KRW less.
 
-Tuition at university KLIs in Seoul typically ranges from 1,400,000 KRW to 1,800,000 KRW per 10-week term. Outside of Seoul, tuition is significantly cheaper, ranging from 1,000,000 KRW to 1,300,000 KRW per term. Don't forget to account for the mandatory registration fee (usually 50,000 to 100,000 KRW), textbooks (approx. 50,000 KRW per term), and mandatory national health insurance, which costs around 60,000 to 80,000 KRW per month for international students.
+---
 
-Furthermore, off-campus accommodation in Seoul can easily run 500,000 KRW to 800,000 KRW per month with a hefty deposit (*Bojeunggeum*). University dormitories are much more economical, but spots are limited and highly competitive.
+## Seoul or another city?
 
-## Final Checklist: Making Your Decision
-To make your final decision, use this quick checklist:
-* **Define your visa needs:** If you need a D-4 visa, rule out private academies and short-term university programs under 20 weeks.
-* **Audit your budget:** Calculate your tuition, housing, insurance, and food costs for at least 6 months.
-* **Choose your style:** Decide if you want standard grammar instruction or intensive, active speaking practice.
-* **Pick your backdrop:** Seoul’s fast-paced environment vs. the affordable, culturally rich lifestyle of regional cities.
+Seoul has the most schools and events, but housing takes a larger share of your budget. In Busan, Daejeon or Gwangju, you may find a dormitory place more easily and use Korean more often outside class. You will hear local dialects, but classes teach standard Korean.
 
-No matter which school you choose, studying Korean in South Korea is a powerful way to accelerate your language skills and experience a culture that is shaping the global stage. Plan early, apply at least three months before your target semester, and get ready for an unforgettable adventure!
+Choose the city after you check housing. A cheaper course is not cheaper if you have to rent a room with a large deposit. Our [cost guide](/guide/cost) shows what to add.
+
+---
+
+## Can the course lead to a degree?
+
+Often it can, but the rule belongs to each university. Chonnam National accepts level 3 at its own language centre for many departments, for example, while Chungnam National asks for level 4 at its own centre. **A certificate from one university may not count at another.**
+
+If you have not chosen a university yet, take TOPIK as well. Read [TOPIK, KLAT and KIIP](/guide/topik-vs-klat) for the difference.
+
+---
+
+## What support should you check?
+
+Look for facts, not the words "full support":
+
+- **Visa:** who prepares the admission papers, and when must you apply? Seoul National says it does not apply for the visa for you.
+- **Housing:** is a dormitory available to language students, or only to degree students?
+- **Insurance:** is it included? Sogang says it provides group insurance for its international students.
+- **Language:** is there staff who speak your language, and on which days?
+- **Refund:** how much do you get back before the term, and after it starts?
+
+Documents and bank balances for a D-4 visa differ by nationality and consulate. Use our [student visa guide](/guide/visa), then confirm with the consulate.
+
+---
+
+## When should you apply?
+
+Popular terms close early. For spring 2027, Seoul National took applications from 2 November to 24 December 2026, and Pusan National from 30 November to 18 December 2026. If you need a visa, contact the school **four to six months** before the term.
+
+---
+
+## Make your final choice
+
+1. Write one sentence about your goal.
+2. Choose three schools that fit it.
+3. Add up tuition, admission fee, books, housing and insurance for two terms.
+4. Send the same five questions to all three.
+5. Remove any school that does not explain its refund rule in writing.
+
+If two schools are still equal, choose the one that answered your questions clearly. You will need that office again when something goes wrong.
+
+---
 
 ## Sources & how to verify
-Before you apply or pay fees, confirm details on official pages. Useful starting points:
 
-* [Study in Korea (NIIED)](https://www.studyinkorea.go.kr/) — scholarships and study pathways
-* [Korea Immigration Service](https://www.immigration.go.kr/) — visas, ARC, stay rules
-* [Korea.net](https://www.korea.net/) — government overview pages for newcomers
-* Your school’s official international student office pages for tuition and admission dates
+Checked on 30 December 2026.
+
+- [Sogang: morning course](https://klec.sogang.ac.kr/?url=%2Fdep_02%2F2111.php) and [fees and dates](https://klec.sogang.ac.kr/?url=%2Fdep_03%2F3100.php) (Korean)
+- [Korea University: regular course](https://klceng.korea.ac.kr/klceng/course/regular_intro.do)
+- [Seoul National University: regular program](https://language.snu.ac.kr/mobile/en/klec/regular/regular.jsp) and [2026–2027 brochure](https://lei.snu.ac.kr/mobile/brochure/2026_EN.pdf) (PDF)
+- [Pusan National University: Korean course](https://international.pusan.ac.kr/international/15206/subview.do)
+- [Inha University: application guide](https://ltc.inha.ac.kr/ltc/11120/subview.do)
 
 **Editorial note (KR Campus):** We revise guides when policies change. If something looks outdated, [contact us](/contact) with a source link and we will review it.
