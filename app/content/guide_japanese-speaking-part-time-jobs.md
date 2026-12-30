@@ -90,7 +90,7 @@ Prepare a one-page Korean resume (이력서) that names your visa, your permitte
 3. Submit the application through HiKorea or at the immigration office with the contract and the employer's business registration certificate.
 4. Start only after approval. An unpaid or paid "trial shift" before that is a risk to your visa.
 
-If you want a second job, ask first. Your hours are counted together, and schools and immigration can limit the number of workplaces. [Sungshin Women's University](https://www.sungshin.ac.kr/bbs/main_eng/4941/153101/artclView.do), for example, tells its students the maximum is two. The [work permit guide](/guide/part-time-work-rules) lists the documents.
+If you want a second job, ask first. Your hours are counted together, and schools and immigration can limit the number of workplaces. [Sungshin Women's University](https://www.sungshin.ac.kr/bbs/main_eng/4941/153101/artclView.do), for example, tells its students the maximum is two. The [work permit guide](/guide/part-time) lists the documents.
 
 ## Sources & how to verify
 

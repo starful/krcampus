@@ -17,7 +17,7 @@
 
 Yes, you can work part-time on a D-2 or D-4 visa, but only after immigration approves the specific job. Undergraduates who meet the Korean-language standard can work up to 25 hours a week on weekdays, and language students up to 20 hours a week in total. Without the required Korean level, both are limited to 10 hours a week.
 
-This page covers who can work, for how long, in which jobs, and for what pay. For the application itself, see [how to apply for a part-time work permit](/guide/part-time-work-rules). The rules below were checked on December 30, 2026.
+This page covers who can work, for how long, in which jobs and for what pay, and then how to apply for the permit. The rules below were checked on December 30, 2026.
 
 ## Who can work, and how soon?
 
@@ -76,33 +76,53 @@ If you are unsure about a job, call the Immigration Contact Center on **1345** b
 
 The minimum wage is **10,700 KRW an hour** from January 1 to December 31, 2027. It was 10,320 KRW in 2026. It applies to international students as well as Korean workers.
 
-This is what the minimum wage comes to at each weekly limit, before deductions:
-
-| Hours a week | Weekly pay at 10,700 KRW |
-| :--- | :--- |
-| 10 | 107,000 KRW |
-| 20 | 214,000 KRW |
-| 25 | 267,500 KRW |
-| 30 | 321,000 KRW |
+At that rate, 10 hours a week comes to 107,000 KRW before deductions, and 25 hours to 267,500 KRW. A lower rate in your contract is not valid.
 
 If you are scheduled for 15 hours or more a week and work all your scheduled days, you are normally also owed a paid weekly holiday (주휴수당). The ministry's formula for a 20-hour week is (20 ÷ 40) × 8 hours × your hourly wage, or 42,800 KRW at the 2027 minimum. Ask whether the hourly rate in your contract already includes it.
 
-Deductions depend on how your employer registers you, so ask for a payslip that names each one. Do not plan your tuition around this income: the hours are capped, and approval is not automatic.
+## How do you apply for the permit?
 
-## What happens if you work without permission?
+1. **Find a job and sign a contract.** Use a standard employment contract (표준근로계약서) that states the hourly wage, duties and hours.
+2. **Fill in the confirmation form.** This is the Part-Time Employment Confirmation Form (시간제취업 확인서). Your employer completes their part.
+3. **Get your school's signature.** The staff member in charge of international students checks your grades or attendance.
+4. **Submit the application** online at [HiKorea](https://www.hikorea.go.kr/) or at the immigration office for your address.
+5. **Wait for the result.** You receive a sticker or print the permit online. Do not start before this, not even for a training shift.
 
-Working without approval can bring up to 3 years in prison or a fine of up to 30 million KRW, and you can be told to leave or be deported. Going over your hours, or working somewhere other than the approved workplace, also breaks the conditions of your permit.
+Tell the employer about the permit at the interview, because they have to share business documents with you.
 
-Rules for student work can change, so check the current limit with your international office before each new job.
+| Document | Who provides it |
+| :--- | :--- |
+| Passport, residence card and application form | You |
+| Part-Time Employment Confirmation Form | You, your employer and your school |
+| Transcript or attendance certificate | Your school |
+| Korean test result, if you have one | You |
+| Standard employment contract | You and your employer |
+| Copy of the business registration certificate | Your employer |
+
+Schools may ask for more. Sungshin, for example, also wants a certificate of enrollment and a copy of the employer's ID.
+
+## How long does the permit last, and can you have two jobs?
+
+It depends on your status and school. Sungshin tells D-2 students that a permit lasts up to 1 year within their period of stay, for no more than 2 workplaces at once. Its language institute tells D-4 students up to 6 months.
+
+Your weekly limit covers all your jobs together. Two weekday jobs of 15 hours each make 30 hours, which is over the 25-hour limit for undergraduates.
+
+## Which mistakes put your visa at risk?
+
+- **Starting before approval.** A pending application is not permission. Working without a permit can bring up to 3 years in prison or a fine of up to 30 million KRW, and you can be deported.
+- **Changing workplaces without a new permit.** The approval names the workplace, so another branch or shop needs a new application.
+- **Going over your hours in vacations.** Only degree students at the Korean level have no limit then. Language students keep the same weekly limit all year.
+
+Keep your contract, payslips and your own record of hours. They help if your pay is wrong, and they show that you stayed within your limit.
 
 ## Sources & how to verify
 
 Checked on December 30, 2026:
 
-* [Study in Korea: part-time work for international students](https://studyinkorea.go.kr/en/life/residenceAndStayInfo.do?tab=part-time-job) — eligibility, hours and documents
+* [Study in Korea: part-time work for international students](https://studyinkorea.go.kr/en/life/residenceAndStayInfo.do?tab=part-time-job) — eligibility, hours, documents and process
 * [Easy Law, Ministry of Government Legislation](https://www.easylaw.go.kr/CSA/template/hwp/csm/2853/3-6-1-6/parsed/content.view.html) — hours, restricted jobs and penalties, in Korean
 * [Minimum Wage Commission](https://www.minimumwage.go.kr/minWage/policy/decisionMain.do) — hourly rates by year, in Korean
 * [Ministry of Employment and Labor](https://moel.go.kr/mainpop2.do) — weekly holiday pay, in Korean
-* [Sungshin Women's University notice](https://www.sungshin.ac.kr/bbs/main_eng/4941/153101/artclView.do) — an example of a school's own conditions
+* [Sungshin Women's University notice](https://www.sungshin.ac.kr/bbs/main_eng/4941/153101/artclView.do) — an example of a school's conditions, documents and permit period
 
 **Editorial note (KR Campus):** We revise guides when policies change. If something looks outdated, [contact us](/contact) with a source link and we will review it.
