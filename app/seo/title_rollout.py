@@ -102,7 +102,6 @@ TITLE_FIX_PAGES: frozenset[str] = frozenset({
     "school:school_hufs-seoul-korean-language-education-center:en",
     "school:univ_dgist-daegu-gyeongbuk-institute-of-science-and-technology:en",
     "guide:seoul-vs-incheon:ja",
-    "guide:top-10-english-taught-korean-universities-comparison-2026:en",
     "school:school_dongguk-university-korean-language-institute:en",
     "school:univ_university-of-seoul:ja",
     "guide:japanese-student-communities:en",

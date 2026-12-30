@@ -52,24 +52,44 @@ South Korea has excellent healthcare, but finding exact Western formulations of 
 *   **Skincare:** Do not overpack cosmetics. Korea is the capital of K-Beauty; you can easily buy affordable, world-class products anywhere.
 
 ## 4. Seasonal Clothing and Weather Guide
-Korea experiences extreme seasonal shifts. Winters are bitterly cold (dropping below -10°C / 14°F), while summers are intensely hot, humid, and rainy due to the monsoon season (*Jangma*) in July.
+Seoul has a wide gap between seasons. The Korea Meteorological Administration (KMA) gives its average temperature as -2.4°C in January and 25.7°C in August. Those are averages for the whole day, so winter nights are colder and summer afternoons hotter.
 
-| Season | Months | Average Temp Range | Essential Wardrobe Items |
+| Season | Months | What to expect | Pack or wear |
 | :--- | :--- | :--- | :--- |
-| **Spring** | Mar - May | 10°C to 22°C (50°F to 72°F) | Light jackets, cardigans, sneakers. |
-| **Summer** | Jun - Aug | 23°C to 35°C (73°F to 95°F) | Breathable linen, t-shirts, light raincoat. |
-| **Autumn** | Sep - Nov | 10°C to 20°C (50°F to 68°F) | Denim jackets, sweaters, layers. |
-| **Winter** | Dec - Feb | -15°C to 5°C (5°F to 41°F) | Down parka, thermal underwear, boots. |
+| **Spring** | Mar - May | Cold mornings, mild afternoons, some yellow dust days | Layers, a light jacket, sneakers, a few KF94 masks |
+| **Summer** | Jun - Aug | Hot and humid, with most of the year's rain | Breathable tops, sandals that can get wet, a thin layer for air conditioning |
+| **Autumn** | Sep - Nov | Warm in September, cold by late November | Layers, a sweater, a mid-weight jacket |
+| **Winter** | Dec - Feb | Dry and often below freezing | Thermal underwear, gloves, a scarf, warm socks; buy the long coat in Korea |
+
+### Getting Ready for the Monsoon (*Jangma*)
+On average, the monsoon reaches Jeju on June 19, the southern regions on June 23 and the central region, including Seoul, on June 25. It lasts about a month. In Seoul, June to August brings about 61% of the year's rain.
+
+*   **Shoes:** Bring or buy one pair that can get soaked. Canvas sneakers dry slowly in a small room.
+*   **Umbrella:** Pack a small folding one for your first day and buy a bigger one in Korea.
+*   **Closet:** Buy disposable moisture absorbers (제습제) for your closet and shoe shelf, and leave space between clothes so that mold does not start.
+*   **Laundry:** Check whether your dorm has a dryer. If not, a small drying rack and a fan help.
+
+If you arrive in late August, the monsoon has usually ended, but heat, showers and typhoons are still possible.
 
 ### Packing Tips by Arrival Season
-*   **The "Long Padding" Rule:** If staying for the winter, you will need a knee-length down jacket (called "long padding"). These are incredibly bulky. Buy one in Korea where they are cheap, stylish, and built for local wind-chill.
+*   **The "Long Padding" Rule:** If staying for the winter, you will need a knee-length down jacket (called "long padding"). These are incredibly bulky. Buy one in Korea where they are cheap, stylish, and built for local wind-chill. For heating, indoor clothes and dry air, see our [winter guide for students](/guide/winter-korea-student).
 *   **The Shoe Factor:** Hilly campus walks require comfortable, broken-in walking shoes. Pack at least two pairs. Since you will frequently take your shoes off at dorms and traditional restaurants, pack neat, presentable socks!
 
 ## 5. KR Campus Pro-Tips: What to Buy vs. What to Pack
 Your suitcase space is valuable. Optimize your luggage limits by relying on local stores for bulky items.
 
 *   **Daiso is Your Best Friend:** Find a multi-story Daiso upon arrival. You can buy bed sheets, hangers, pillows, laundry hampers, slippers, and kitchenware for under 5,000 KRW ($4 USD) per item.
+
+| Where to buy | Good for | Know before you go |
+| :--- | :--- | :--- |
+| **SPAO, TOPTEN** | Basics, thermal underwear, winter coats | Prices drop in end-of-season sales |
+| **Express Bus Terminal underground mall** | Everyday fashion | Many shops sell one size only; ask about exchanges before you pay |
+| **Daiso** | Umbrellas, moisture absorbers, gloves, hangers | Larger branches have more bedding and storage |
+| **Hongdae and Ewha streets** | Casual student fashion | Try things on where you can, because fits run slim |
+
 *   **Sizing Considerations:** If you wear shoe sizes larger than EU 44 (US Men's 10.5) or clothing sizes XL and above, pack these from home. Standard Korean retail sizes run smaller and slimmer.
 *   **T-Money Card:** Purchase a T-money transit card at any airport convenience store (CU, GS25). It is essential for subways, buses, and taxis.
+
+Climate figures are KMA averages for 1991–2020 and its regional descriptions, checked on December 30, 2026: [climate of Korea](https://www.weather.go.kr/w/climate/statistics/korea-char.do) and [climate of Seoul](https://www.weather.go.kr/w/climate/statistics/regional-char.do?area=1), both in Korean.
 
 By packing smart and prioritizing your documents, appropriate electronics, and seasonal basics, you will hit the ground running the moment you land. Welcome to your study abroad adventure in South Korea!
