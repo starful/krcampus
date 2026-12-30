@@ -3,7 +3,7 @@
 @import url('tokens.css');
 @import url('header.css');
 @import url('filters.css');
-@import url('layout.css');
+@import url('layout.css?v=2');
 @import url('responsive.css');
 @import url('map.css');
 @import url('reactions.css');

@@ -46,7 +46,10 @@ def load_post(md_path: str):
 
 
 def render_markdown(content: str) -> str:
-    return clean_article_links(markdown.markdown(content, extensions=MARKDOWN_EXTENSIONS))
+    html = markdown.markdown(content, extensions=MARKDOWN_EXTENSIONS)
+    # On phones a wide table scrolls inside this box instead of widening the page.
+    html = html.replace("<table>", '<div class="table-scroll"><table>').replace("</table>", "</table></div>")
+    return clean_article_links(html)
 
 
 def load_school_post(school_id: str, lang: str):

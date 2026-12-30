@@ -146,6 +146,21 @@
 .detail-content table { width: 100%; border-collapse: separate; border-spacing: 0; margin: 25px 0; border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
 .detail-content th { background: #f8fafc; padding: 15px; font-weight: 700; text-align: left; }
 .detail-content td { padding: 15px; border-bottom: 1px solid var(--border); }
+.table-scroll { margin: 25px 0; overflow-x: auto; }
+.table-scroll > table { margin: 0; }
+@media (max-width: 768px) {
+    .table-scroll {
+        /* The edge shadow shows only while more columns are hidden on that side. */
+        background:
+            linear-gradient(to right, #f8fafc 30%, transparent) left / 32px 100% no-repeat local,
+            linear-gradient(to left, #f8fafc 30%, transparent) right / 32px 100% no-repeat local,
+            linear-gradient(to right, rgba(15, 23, 42, 0.18), transparent) left / 12px 100% no-repeat scroll,
+            linear-gradient(to left, rgba(15, 23, 42, 0.18), transparent) right / 12px 100% no-repeat scroll;
+    }
+    .table-scroll > table { font-size: 0.86rem; line-height: 1.5; }
+    .table-scroll th, .table-scroll td { padding: 10px 8px; }
+    .table-scroll th { background: rgba(148, 163, 184, 0.12); }
+}
 .detail-content img { max-width: 100%; height: auto; }
 .guide-top-highlight {
     display: grid;
