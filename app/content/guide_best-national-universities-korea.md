@@ -18,87 +18,126 @@
 }
 ---
 
+# National Universities in Korea: Five to Compare
 
+National universities in Korea often charge less per semester than private ones, and most of them are outside Seoul. This guide compares five: **Seoul National, Pusan National, Kyungpook National, Chonnam National and Jeonbuk National University**.
 
-
-# Affordable Excellence: Top 5 National Universities for International Students
-
-South Korea is a premier global study destination, blending cutting-edge technology, rich heritage, and world-class academics. For international students, finding the balance between academic prestige, career prospects, and financial feasibility is the key to success. Whether you aim for a globally renowned elite institution, a specialized public university, or a highly subsidized municipal campus, South Korea offers options that deliver incredible value. This KR Campus guide explores five outstanding universities that represent the peak of "Affordable Excellence" to help you make an informed decision.
-
----
-
-## Profiles of the Top 5 Featured Universities
-
-### [Seoul National University](/school/univ_seoul-national-university?lang=en) (SNU)
-As South Korea’s top institution, Seoul National University (SNU) consistently ranks among the top 40 globally. Located on the scenic Gwanak Campus, SNU offers an inspiring environment with world-class faculty and a wide selection of English-taught programs. While admission is highly competitive, SNU supports international talent through generous scholarships like the SNU Global Scholarship and the President Fellowship, which cover tuition and living costs.
-
-### [University of Seoul](/school/univ_university-of-seoul?lang=en) (UOS)
-If you seek unmatched affordability in the capital, the University of Seoul (UOS) is an exceptional choice. Subsidized by the Seoul Metropolitan Government, UOS offers very affordable tuition fees that are a fraction of typical private rates. UOS is a national leader in Urban Sciences and Public Administration. Its peaceful campus in central-eastern Seoul combines a calm studying atmosphere with easy transit and active institutional scholarship support.
-
-### [Korea University of Technology and Education](/school/univ_korea-university-of-technology-and-education?lang=en) (KoreaTech)
-KoreaTech is a specialized public university in Cheonan, renowned for achieving the consistent number-one employment rate among four-year universities in Korea. Founded by the Ministry of Employment and Labor, it features an innovative curriculum with a strict 50:50 Theory-to-Practice ratio and state-of-the-art labs. With low tuition and abundant scholarships, KoreaTech represents a highly cost-effective, career-secure pathway.
-
-### [Yonsei University](/school/univ_yonsei-university?lang=en)
-A member of the prestigious "SKY" universities, Yonsei University offers world-class academic prestige. Its Underwood International College (UIC) features fully English-taught undergraduate degree programs perfect for global students. Located in Sinchon, the vibrant youth hub of Seoul, students enjoy a lively campus culture and iconic festivals. Yonsei also boasts a massive global network with over 700 partner institutions worldwide.
-
-### [Youngsan University](/school/univ_youngsan-university?lang=en) (YSU)
-Located in Busan, Youngsan University (YSU) boasts a prime Haeundae location specializing in Tourism, Hospitality, and Culinary Arts. YSU also features a top-tier Webtoon and Animation department with industry-active professors. For global applicants, YSU offers excellent TOPIK-based scholarships that dramatically reduce tuition. Through local industry partnerships, the university provides robust hands-on internships for global careers.
+They are listed by region, not ranked. The right one depends on your major, the language of teaching and where you want to live. Start with the tuition for your own department, because an average hides large differences.
 
 ---
 
-## Value and Financial Comparison
+## What counts as a national university?
 
-To help you plan your finances, the table below outlines the estimated tuition ranges per semester and key scholarship opportunities for international undergraduates:
+Many lists mix different kinds of schools. The type matters because it affects who runs the school and how tuition is set.
 
-| University | Tuition (per Semester) | Primary Scholarship | Key Value Proposition |
-| :--- | :--- | :--- | :--- |
-| **Seoul National University** | $2,500 - $4,500 | SNU Global, President | Top global rank, research focus |
-| **University of Seoul** | $1,000 - $1,500 | UOS International Talent | Highly subsidized, municipal funding |
-| **KoreaTech** | $1,500 - $2,000 | Ministry of Labor, Merit | Top employment, practical labs |
-| **Yonsei University** | $4,000 - $7,000 | UIC Scholarships, Global Hope | Elite SKY alumni network, Sinchon hub |
-| **Youngsan University** | $2,000 - $3,000 | TOPIK-based Admissions | Haeundae location, tourism internships |
+| Type | Who runs it | Examples |
+| :--- | :--- | :--- |
+| National university | The state | Pusan, Kyungpook, Chonnam and Jeonbuk National |
+| National university corporation | A corporation set up by national law | Seoul National, Incheon National |
+| Public (municipal) university | A city or province | University of Seoul |
+| Private university | A private school foundation | Yonsei, Korea, Youngsan |
 
----
-
-## Academic Focus and Campus Environment
-
-Each university caters to distinct career tracks and lifestyles. The table below highlights their core strengths and locations:
-
-| University | Core Academic Strengths | Landmark Campus Feature | Campus Location |
-| :--- | :--- | :--- | :--- |
-| **SNU** | Law, STEM, Global Affairs | Gwanak Mountain Campus | Southern Seoul |
-| **UOS** | Urban Sciences, Public Admin | Green, peaceful urban campus | Central-Eastern Seoul |
-| **KoreaTech** | Engineering, Smart Technology | State-of-the-art tech labs | Cheonan (Suburbs) |
-| **Yonsei** | Liberal Arts (UIC), Business | Historic campus & Sinchon hub | Western Seoul |
-| **Youngsan** | Tourism, Culinary, Webtoons | Haeundae Beach access | Busan (Coastal City) |
+An earlier version of this page included Yonsei and Youngsan. They are private universities, so we removed them. The University of Seoul is also a low-cost option, but it belongs to the city, not the state. KoreaTech, also on the old list, was founded with labour ministry funding and is not one of the general national universities.
 
 ---
 
-## Practical Guide: Visas, Timelines, and Requirements
+## How do the five compare?
 
-Navigating administrative steps is crucial for a smooth transition to South Korea:
+| University | Main campus | Good to look at if you want |
+| :--- | :--- | :--- |
+| [Seoul National](/school/univ_seoul-national-university) | Seoul (Gwanak) | A research university and can meet strong competition |
+| [Pusan National](/school/univ_pusan-national-university) | Busan | A large city by the sea with a wide range of majors |
+| [Kyungpook National](/school/univ_kyungpook-national-university) | Daegu | A large inland city and a broad choice of departments |
+| [Chonnam National](/school/univ_chonnam-national-university) | Gwangju, with a Yeosu campus | Published costs, a TOPIK award and a choice of two campuses |
+| [Jeonbuk National](/school/univ_jeonbuk-national-university) | Jeonju | A smaller city and entry from TOPIK 2 with conditions |
 
-*   **Application Timelines:** Korean universities recruit twice a year. For the Spring semester (starts March), apply between August and October. For the Fall semester (starts September), apply between February and April.
-*   **Language Requirements:** English-track programs (like Yonsei UIC) require TOEFL or IELTS. Korean-track programs require TOPIK Level 3 or 4 for general admission, though having a higher level secures better scholarships.
-*   **D-2 Student Visa:** Upon receiving your Certificate of Admission (COA), apply for a D-2 visa at your local Korean embassy. You must provide financial proof, typically showing a bank balance of $16,000 to $20,000 USD depending on the school's location.
+Before you compare names, open the department page. Check whether the course is taught in Korean or English, whether international students can apply to it, and which campus it uses.
 
 ---
 
-## Strategic Application Tips and Conclusion
+## How much is tuition by major?
 
-To maximize your admission and scholarship opportunities, keep these vital tips in mind:
+These are official figures **for one semester**. They are not all for the same year, so use them to see the pattern, not to pick a winner.
 
-*   **Target TOPIK Early:** Earning a TOPIK score, even a basic one, dramatically increases your funding chances at UOS and Youngsan.
-*   **Prepare Recommendations:** Elite options like SNU and Yonsei require strong academic references. Secure these from your educators early.
-*   **Tailor Your Personal Statement:** Align your essays with the university's core mission—for example, highlight hands-on engineering interests for KoreaTech or civic development for UOS.
+| University (basis) | Humanities | Engineering |
+| :--- | :--- | :--- |
+| Seoul National (first semester of 2026) | 2,442,000 KRW | 2,998,000 KRW |
+| Pusan National (2026, international students) | Check the school table | 2,932,000 KRW |
+| Chonnam National (2026 rates in the 2027 guide) | 1,869,000 KRW | 2,370,000 KRW |
+| Jeonbuk National (fall 2025 rates in the 2026 guide) | 2,016,000 KRW | 2,704,000 KRW |
 
-Studying in South Korea is an incredible launchpad for your global career. From the elite prestige of SNU and Yonsei to the unmatched value of UOS, KoreaTech, and Youngsan University, there is an ideal choice for every academic interest and budget. Start planning your journey early and take the leap toward academic excellence in South Korea!
+We could not confirm a current department table for Kyungpook National, so we left it out.
 
-## Quick Tips for Choosing a National University in Korea
+Points to notice:
 
-- **Check English-taught program availability** for your intended major before applying, since course offerings vary widely by department.
-- **Compare tuition and scholarship deadlines early** — national and municipal universities often run different application cycles than private schools.
-- **Weigh location and campus life**, not just rankings; a Seoul campus offers a different experience than a regional one.
-- **Contact the international admissions office** directly with specific questions about visa support and housing.
+- **Your major changes the price.** At Seoul National, music is 3,916,000 KRW and fine art is 3,653,000 KRW a semester.
+- **International students may pay a different rate.** In Pusan's 2026 notice, engineering costs 2,364,000 KRW for Korean students and 2,932,000 KRW for international students admitted outside the quota.
+- **Next year's figure may change.** Schools usually confirm it early in the year.
 
-This guide suits students weighing academic prestige against affordability, rather than those focused solely on global rankings.
+Multiply the semester price by eight for a four-year degree. Then add housing, food, insurance and flights. Our [cost guide](/guide/cost) helps you build the full budget.
+
+---
+
+## What Korean or English level do you need?
+
+Two official guides show how different the rules can be:
+
+- **Chonnam National, 2027:** TOPIK 3, or level 3 at its language centre, or an English score such as IELTS 5.5. New students who do not prove Korean level 4 by the deadline take a required Korean programme at the Yeosu campus.
+- **Jeonbuk National, 2026:** TOPIK 2 or higher for the Korean track. A student who enters with level 2 has to take two semesters of its Korean programme.
+
+An easy entry score does not make the classes easy. If your major is taught in Korean, ask what level students need to follow lectures and what level you need to graduate. For English-taught courses, ask for the list of classes offered in the last two semesters.
+
+---
+
+## Which scholarships do they publish?
+
+- **Chonnam National:** full tuition for the first semester with TOPIK 5 or higher. With TOPIK 4, the larger part of tuition ("Tuition 2") is waived for the first semester.
+- **Jeonbuk National:** in its 2026 guide, full first-semester tuition with TOPIK 6 or IELTS 8. Smaller awards apply to other scores.
+- **Seoul National, Pusan National and Kyungpook National:** check the current notice from the international office. Awards differ by degree and semester.
+
+Most entry awards end after one semester. Read the rule for the second semester before you plan your budget. The [scholarship guide](/guide/scholarship) explains how to compare them.
+
+---
+
+## When do you apply?
+
+Dates differ by school, and a national university may close earlier than you expect. For spring 2027, Chonnam National took applications in two rounds, from 1 to 14 October and from 15 to 23 October 2026. Its fall 2027 round starts on 1 April 2027.
+
+1. **A year before:** choose three departments, not only three universities.
+2. **Nine months before:** take TOPIK or an English test.
+3. **Six months before:** collect transcripts and check whether you need an apostille.
+4. **When the guide is published:** read the dates, the language rule and the refund rule again.
+5. **After admission:** apply for housing and start the [student visa](/guide/visa).
+
+---
+
+## Seoul or another city?
+
+Seoul has more part-time jobs, events and flights, but more students also compete for housing. In a regional city you may pay less rent and find a dormitory place more easily. You may also need Korean more often in daily life.
+
+Ask each school for:
+
+- the dormitory fee and whether new international students get priority
+- the travel time from housing to your department
+- the number of international students in your major
+- internships and companies connected to the department
+
+---
+
+## A simple way to choose
+
+Give each school a score from 1 to 5 for these points: the fit of the major, the language of teaching, the full yearly cost, the scholarship after the first semester, and housing. Remove any school where you do not meet the language rule. Then compare the two with the highest scores by contacting their international offices.
+
+---
+
+## Sources & how to verify
+
+Checked on 30 December 2026.
+
+- [Seoul National University: 2026 tuition table](https://www.snu.ac.kr/webdata/uploads/kor/file/2026/02/2026_tuition.pdf) (Korean, PDF)
+- [Pusan National University: 2026 tuition notice, engineering](https://mse.pusan.ac.kr/mse/50822/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGbXNlJTJGMTIyNjUlMkYxNzU0MzAwJTJGYXJ0Y2xWaWV3LmRvJTNG) (Korean)
+- [Chonnam National University: 2027 admission guide](https://international.jnu.ac.kr/Data/tmpfiles/download/2027/260911-ad-en.pdf) (PDF)
+- [Jeonbuk National University: 2026 spring admission guide](https://ioffice.jbnu.ac.kr/sites/ioffice/atchmnfl/pdfView/71/temp_1756967784290100.pdf) (PDF)
+- [Study in Korea: university search](https://www.studyinkorea.go.kr/)
+
+**Editorial note (KR Campus):** We revise guides when policies change. If something looks outdated, [contact us](/contact) with a source link and we will review it.
