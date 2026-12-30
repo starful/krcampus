@@ -53,7 +53,7 @@ PeopleNJob is worth bookmarking early — it's one of few Korean portals built f
 Don't underestimate your own campus. Universities with large international populations (Yonsei, Korea University, SKKU, Hanyang, KAIST) run career centers with foreign student advisors who already have relationships with visa-sponsoring employers. Ask specifically about:
 
 - **KOTRA Contact Korea** — connects skilled foreign talent with Korean companies seeking global hires, often for E-7 roles.
-- **HiKorea job-seeker visa (D-10)** — lets you stay up to 6 months (renewable, 2 years max) after graduation to search for work without a job offer first.
+- **HiKorea job-seeker visa (D-10)** — lets you stay after graduation to search for work without a job offer first. The first change from D-2 normally gives you 1 year, and recent graduates of Korean universities can extend up to 3 years in total.
 - **World Job Fair for Foreigners** — an annual government-backed event (usually spring, Seoul) connecting foreign graduates with hiring companies.
 - **HRD Korea / WorkNet (워크넷)** — the national employment service site, with a foreigner-specific section tied to E-9 and some E-7 postings.
 
@@ -88,7 +88,7 @@ Most Korean employers expect a standardized resume (이력서) and cover letter 
 ## Quick FAQ
 
 **Do I need a job offer before applying for a D-10 visa?**
-No — the D-10 job-seeking visa is for graduates actively searching, valid up to 6 months per renewal (2 years max).
+No — the D-10 job-seeking visa is for graduates who are still searching. Our [D-10 guide](/guide/d10-job-seeking-visa) explains the length of stay, points and documents.
 
 **Can D-2 student visa holders work part-time while studying?**
 Yes, with prior permission from your university and local immigration office, generally capped at 20–25 hours/week during term (unlimited during official vacation periods, with permission).
@@ -105,7 +105,7 @@ Start broad across two or three platforms, but focus real effort on your univers
 
 **D-2 (Student) Visa:** Limited to part-time work (20 hours/week during semester). Must apply for work permit at Korean immigration. Not ideal for full-time job hunting until graduation.
 
-**D-10 (Job-Seeking) Visa:** 6 months to find employment with employer sponsorship. Available to recent graduates. Renewable once for an additional 6 months.
+**D-10 (Job-Seeking) Visa:** Lets graduates look for a job that can sponsor a work visa. The first change from D-2 normally gives 1 year, and recent graduates of Korean universities can extend up to 3 years in total.
 
 **E-2 (English Teaching):** Dedicated teaching visa; fastest path if you speak fluent English for hagwon or corporate roles.
 
