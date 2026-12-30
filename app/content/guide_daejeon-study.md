@@ -13,81 +13,120 @@
 }
 ---
 
-# Studying in Daejeon: KAIST and Chungnam
+# Studying in Daejeon: KAIST, Chungnam National and Woosong
 
-Imagine living in a city where futuristic technology meets peaceful nature, where cutting-edge research laboratories sit alongside scenic river paths. Welcome to Daejeon, South Korea’s fifth-largest metropolis and its undisputed "Silicon Valley." Located in the central region of the country, just a 50-minute KTX high-speed train ride from Seoul, Daejeon offers an exceptional balance of world-class education, thriving tech industries, and a highly affordable cost of living. For international students aiming to build a career in science, engineering, or global business, this city represents a premier destination.
+Daejeon suits you best if you want a science or engineering degree, a national university outside Seoul, or a practical course taught in English. Three universities in the city are good places to start: **KAIST, Chungnam National University and Woosong University**.
 
-## Why Choose Daejeon? South Korea's Scientific Hub
+They are very different. KAIST is a science and technology university that teaches mostly in English. Chungnam National is a large general university where most majors need Korean. Woosong has separate English and Korean tracks.
 
-Daejeon is home to Daedeok Innopolis, a massive research and development district housing over 30 government-funded research institutes, hundreds of corporate R&D centers, and top-tier universities. This unique ecosystem fosters an environment where academic research directly translates into real-world innovation.
+---
 
-Unlike the fast-paced, crowded streets of Seoul, Daejeon offers a spacious, green, and highly organized urban environment. The Gapcheon River flows through the center of the city, lined with parks and biking trails that are perfect for students looking to unwind after intense study sessions. Furthermore, Daejeon's central location makes it the ultimate transportation hub, allowing you to easily travel to any corner of South Korea during your weekends and holidays.
+## Which university fits you?
 
-## Academic Profiles: KAIST, Chungnam National, and Hoseo
-
-When choosing where to study in the Daejeon and broader Chungcheong region, three universities stand out, each offering distinct advantages based on your academic interests and career goals.
-
-**KAIST (Korea Advanced Institute of Science and Technology)**
-As South Korea’s flagship science university, KAIST is globally recognized alongside institutions like MIT. Funded heavily by the government, KAIST operates almost entirely in English, making it highly accessible. The campus is a hotbed of technology, offering state-of-the-art labs and generous scholarships covering tuition and living stipends.
-
-**Chungnam National University (CNU)**
-A premier flagship national university, CNU offers programs from humanities and social sciences to medicine and agriculture. CNU provides an authentic Korean campus experience on a sprawling campus. With lower tuition rates compared to private universities, CNU is ideal for students seeking quality, affordable education.
-
-**Hoseo University**
-Located in the nearby Chungnam region, Hoseo University is a private institution renowned for its venture business focus and practical engineering. For students interested in startups, entrepreneurship, or design, Hoseo's specialized curriculum and corporate networks offer an excellent alternative.
-
-## Comparing the Academic Ecosystems
-
-To help you decide which institution aligns best with your goals, let's look at how these three universities compare across key parameters.
-
-| Parameter | KAIST | Chungnam National University (CNU) | Hoseo University |
+| | KAIST | Chungnam National | Woosong |
 | :--- | :--- | :--- | :--- |
-| **Institution Type** | National (Tech) | Flagship National | Private |
-| **Primary Location** | Yuseong-gu, Daejeon | Yuseong-gu, Daejeon | Asan & Cheonan (Chungnam) |
-| **Main Strengths** | STEM, AI, Robotics | Medicine, Ag, Humanities | Venture Business, Design |
-| **Primary Language** | English (over 80%) | Korean (with English tracks) | Korean (with English tracks) |
-| **Global Ranking** | Top 60 globally (QS) | Top 300-400 Asia (QS) | Reputable Regional |
-| **Vibe** | Intensive research | Vibrant campus life | Entrepreneurial focus |
+| Type | National science and technology institute | National | Private |
+| Area | Yuseong-gu | Yuseong-gu | Dong-gu |
+| Main fields | Science and engineering | Humanities to engineering and agriculture | Business, railway, cooking, health, IT |
+| Teaching language | Most courses in English | Mostly Korean; an international studies division with English classes | English track or Korean track |
+| Good for | Strong maths and science students | A broad choice of majors at a national university | A job-focused course in English or Korean |
 
-## Cost of Living and Student Housing in Daejeon
+An earlier version of this page listed Hoseo University. Its campuses are in Cheonan and Asan, not in Daejeon, so we removed it.
 
-One of the greatest advantages of studying in Daejeon is the cost of living. Compared to Seoul, where accommodation and food prices have skyrocketed, Daejeon remains remarkably affordable.
+See the school pages for [KAIST](/school/univ_kaist-korea-advanced-institute-of-science-and-technology) and [Chungnam National University](/school/univ_chungnam-national-university).
 
-Here is an estimated monthly budget comparison between Daejeon and Seoul for an international student:
+---
 
-| Expense Category | Estimated Monthly Cost (Daejeon) | Estimated Monthly Cost (Seoul) |
+## How much does it cost?
+
+| University | Tuition for one semester | Notes |
 | :--- | :--- | :--- |
-| **On-Campus Dormitory** | 150,000 - 350,000 KRW | 300,000 - 600,000 KRW |
-| **Off-Campus Studio** | 350,000 - 500,000 KRW | 550,000 - 800,000 KRW |
-| **Meals / Food** | 300,000 - 450,000 KRW | 450,000 - 600,000 KRW |
-| **Public Transportation** | 60,000 KRW | 80,000 KRW |
-| **Leisure / Misc.** | 150,000 - 250,000 KRW | 200,000 - 400,000 KRW |
-| **Total Budget** | **1,010,000 - 1,610,000 KRW** | **1,580,000 - 2,480,000 KRW** |
+| KAIST | Covered by scholarship | The 2027 guide says all international undergraduates receive support for tuition and living expenses |
+| Chungnam National | 1,819,000 KRW (humanities), 2,572,000 KRW (engineering) | 2026 rates in the 2027 guide |
+| Woosong | 3,396 to 5,247 USD for most majors | 2026 rates, shown in USD by the school |
 
-Dormitories at KAIST and CNU are highly subsidized. If you choose to live off-campus, areas like Gung-dong (between KAIST and CNU) cater specifically to students, offering cheap restaurants, cozy cafes, and affordable studio apartments.
+Woosong lists its fees in US dollars, so your cost in won changes with the exchange rate. Other charges are added on the bill.
 
-## Navigating Admissions, Visas, and Timelines
+**A scholarship does not mean you need no money.** KAIST puts its yearly support at about 11.8 million KRW, and still asks applicants to show a balance of about 3,200 USD. You also need money for flights, deposits and your first weeks.
 
-To study in Daejeon, you must navigate the South Korean admissions and visa process carefully.
+At Chungnam National, new students with TOPIK 5 or higher get full tuition for the first semester. With TOPIK 4, half of the larger part of tuition is waived. On Woosong's Korean track, awards also rise with your TOPIK level. Compare what happens after the first semester with our [scholarship guide](/guide/scholarship).
 
-### 1. The Application Timeline
-South Korean universities operate on a two-semester system:
-* **Spring Semester (Starts March):** Applications open around September to November of the previous year.
-* **Fall Semester (Starts September):** Applications open around February to April of the same year.
-* *Tip:* Gather transcripts, recommendation letters, and language proficiency scores (TOEFL/IELTS for English tracks, TOPIK for Korean tracks) at least six months prior to applying.
+---
 
-### 2. The Visa Process (D-2 Visa)
-Once accepted, your university issues a Certificate of Admission (COA) to apply for a D-2 Student Visa at a Korean consulate.
-* **Financial Proof:** You must prove financial stability. This typically requires showing bank statements with a balance of $16,000 - $18,000 USD for Daejeon universities, compared to $20,000 USD for Seoul.
-* **Health Insurance:** International students are enrolled in the National Health Insurance (NHI) system, costing around 70,000 KRW per month.
+## What language score do you need?
 
-## Smart Tips for International Students in Daejeon
+- **KAIST:** submit an English test score such as TOEFL or IELTS. Check the exemption rules in the current guide.
+- **Chungnam National:** many departments ask for TOPIK 3, or level 4 at its language centre. Korean literature, public administration, economics, business and some others ask for more, usually TOPIK 4.
+- **Chungnam National, international studies:** an English score such as IELTS 5.5 is accepted. Students who enter with an English score take their major classes in English.
+- **Woosong:** TOPIK 3 for the Korean track, or an English score for the English track. Nursing has a higher rule.
 
-To make the most of your study abroad experience in Korea's science capital, keep these practical tips in mind:
+Look up your own department. Two majors in the same university can have different rules.
 
-* **Learn Basic Korean:** While KAIST classes are in English, daily life in Daejeon requires some Korean. Learning basic survival phrases will make shopping and transit much easier.
-* **Use the T-Money Card:** Purchase a rechargeable T-Money card at a convenience store. This works on Daejeon's clean, efficient subway and bus network.
-* **Explore Yuseong Hot Springs:** Located near CNU, Yuseong-gu is famous for its natural hot springs. You can enjoy free public outdoor foot baths year-round—a perfect way to de-stress.
-* **Utilize University Career Centers:** Daejeon's close ties with tech companies mean excellent internship opportunities. Visit your university’s international office early to learn about programs that sponsor post-graduation job-seeking (D-10) or professional employment (E-7) visas.
+---
 
-With its perfect mix of academic prestige, high-tech industry exposure, and affordable living, Daejeon is a top choice for international students. Whether you choose KAIST, CNU, or Hoseo, your time in Korea's science city will set a strong foundation for your global future.
+## When are applications?
+
+These were the dates for entry in 2027:
+
+| University | Application period |
+| :--- | :--- |
+| KAIST, early track | 22 September to 22 October 2026 |
+| KAIST, regular track (fall entry) | 10 November 2026 to 14 January 2027 |
+| Chungnam National (spring) | 12 October to 20 November 2026 |
+| Woosong (spring), applicants abroad | 1 September 2026 to 15 January 2027 |
+
+Dates change every year. If you plan to enter in 2028, use this table only to see which month to start. The application portal has the final date.
+
+---
+
+## Can you study Korean first?
+
+Yes. Chungnam National has a [Korean language centre](/school/school_chungnam-national-university-korean-language-center), and [Hannam University](/school/school_hannam-university-korean-language-institute) also teaches Korean in the city.
+
+If you plan to move on to a degree, ask two questions before you pay: which level the university accepts instead of TOPIK, and whether its own language students get a tuition discount. Woosong's 2027 guide, for example, gives students from its language centre a discount on the first semester.
+
+---
+
+## Where will you live?
+
+Start with the dormitory, because the price is fixed and you do not need a large deposit. At Chungnam National, only some of the admitted students who apply get a place, so prepare a second option. Woosong requires new international students to live in its dormitory for the first semester and charges it with the tuition bill. It lists 5.1 to 7.5 USD a day, and one meal a day is required.
+
+If you look for a room:
+
+- **Yuseong-gu** is convenient for KAIST and Chungnam National.
+- **Dong-gu** is closer to Woosong and Daejeon Station.
+- Compare the deposit, rent, maintenance fee and heating together, not the rent alone.
+- Visit in the evening to check noise and the walk from the bus stop.
+
+Read [how to sign a room contract](/guide/signing-room-contract-korea) before you send any money.
+
+---
+
+## Getting around
+
+Daejeon has one metro line and city buses. With a transit card, an adult pays **1,550 KRW for one metro zone, 1,650 KRW for two, and 1,500 KRW on a regular city bus**, according to the city's website. The metro does not stop inside every campus, so check the bus from the station to your building.
+
+KTX trains connect Daejeon Station and Seoul in about an hour. That is easy for a weekend, but expensive for a daily trip. See the [transit card guide](/guide/t-money-guide) for cards and refunds.
+
+---
+
+## Is Daejeon right for you?
+
+**Yes, if** you want to be near research institutes, prefer a quieter city, or plan to go to graduate school in science.
+
+**Think again if** your part-time job or career plan depends on Seoul, or you want a wide choice of events in English every week.
+
+Research institutes near your campus do not mean an internship is waiting for you. Ask the department how many international students did an internship last year, which language they used, and whether the work was paid.
+
+---
+
+## Sources & how to verify
+
+Checked on 30 December 2026.
+
+- [KAIST: 2027 undergraduate guide](https://admission.kaist.ac.kr/wz/api/common/files/view/intl-undergraduate/pdf/Admissions_Guide_for_2027_admission.pdf) (PDF) and [calendar](https://admission.kaist.ac.kr/intl-undergraduate/application/ApplicationGuide/ApplicationTimeline)
+- [Chungnam National University: international admission](https://ipsi.cnu.ac.kr/html/uadm/sub08/sub08_08010101.html)
+- [Woosong University: 2027 admission guide](https://english.wsu.ac.kr/site/main_eng/images/Application%20Guide%20Booklets_ko_2027.pdf) (Korean, PDF)
+- [Daejeon City: public transport fares](https://www.daejeon.go.kr/drh/DrhContentsHtmlView.do?menuSeq=3309) (Korean)
+
+**Editorial note (KR Campus):** We revise guides when policies change. If something looks outdated, [contact us](/contact) with a source link and we will review it.

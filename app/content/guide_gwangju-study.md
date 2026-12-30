@@ -13,75 +13,120 @@
 }
 ---
 
-# Studying in Gwangju: Chonnam and Beyond
+# Studying in Gwangju: Chonnam National and Beyond
 
-When international students plan to study in South Korea, Seoul often dominates the conversation. However, tucked away in the southwestern corner lies Gwangju—the cultural and academic capital of the Honam region. Known as the "City of Light" (光州), Gwangju offers world-class education, a rich artistic heritage, and a low cost of living. For students seeking an authentic Korean experience without the overwhelming pace of the capital, Gwangju is an exceptional destination.
+Gwangju is a good choice if you want a large national university in a city that is easier to manage than Seoul. **Chonnam National University** is the main option for most students. **Chosun University** is a private alternative with many majors, and **GIST** is a small science and technology institute that funds every student it admits.
 
-## Why Gwangju? The Cultural Heart of Honam
+This guide compares the three with prices in Korean won, using figures for the same period where we could find them.
 
-Gwangju holds a sacred place in modern Korean history. It is recognized as the cradle of Korea's democracy, catalyzed by the May 18 Democratic Uprising of 1980. Today, this spirit of community is reflected in the welcoming nature of its local residents, making it incredibly safe for foreigners.
+---
 
-The city is also South Korea’s artistic hub. It hosts the world-renowned Gwangju Biennale, Asia's oldest contemporary art festival. For art lovers, the state-of-the-art Asia Culture Center (ACC) in downtown Gwangju offers constant international exhibitions, theatrical performances, and outdoor concerts.
+## How do the three universities compare?
 
-Furthermore, Gwangju is celebrated nationwide for its food. The Honam region is considered the culinary capital of Korea, famous for rich, savory flavors and generous side dishes (*banchan*). From traditional *Hanjeongsik* (full-course meals) to local favorites like *Songjeong Tteokgalbi* (grilled minced beef/pork), the local food scene is both cheap and delicious. For nature lovers, the majestic Mudeungsan National Park towers over the city, offering easily accessible hiking trails and ancient temples.
-
-## Academic Powerhouses: Chonnam National and Beyond
-
-Gwangju is home to several highly respected higher education institutions, attracting thousands of international students from across the globe every year.
-
-* **Chonnam National University (CNU):** As one of Korea's flagship national universities, CNU is the crown jewel of Gwangju’s academic scene. It boasts a massive, green campus, outstanding research facilities, and competitive tuition rates. CNU offers diverse English-taught tracks, particularly in business administration and engineering. The area around CNU's Back Gate (*Humu*) is the primary student hub of Gwangju, packed with affordable cafes and restaurants.
-* **Chosun University:** One of the oldest private universities in South Korea, famous for its beautiful campus that hosts a popular rose festival every spring.
-* **Gwangju Institute of Science and Technology (GIST):** A research-oriented university focusing on advanced science and technology, offering generous scholarship programs for graduate-level international students.
-
-Below is a comparison of Gwangju's prominent higher education institutions:
-
-| University | Type | Key Strengths | Est. Tuition / Sem (USD) |
+| | Chonnam National | Chosun | GIST |
 | :--- | :--- | :--- | :--- |
-| **Chonnam National (CNU)** | National | Humanities, Engineering, IT | $1,800 - $2,500 |
-| **Chosun University** | Private | Arts & Design, Medicine | $3,000 - $4,200 |
-| **GIST** | National | Science, IT, AI, Nanotech | Fully Funded (most grads) |
-| **Honam University** | Private | Tourism, Culinary Arts, ICT | $2,800 - $3,500 |
+| Type | National | Private | National science and technology institute |
+| Main fields | Humanities, business, engineering, agriculture, arts | Wide range, including health and arts | Science and engineering |
+| Language | Mostly Korean; some classes in English | Mostly Korean | English score required to apply |
+| Size of intake | Many departments | Many departments | About 15 international undergraduates for fall 2027 |
+| Tuition | Published by department | Ask for the current international table | Full government-funded scholarship |
 
-## Cost of Living and Student Housing in Gwangju
+See the school pages for [Chonnam National](/school/univ_chonnam-national-university) and [Chosun](/school/univ_chosun-university).
 
-One of the most practical reasons to choose Gwangju over Seoul is the cost of living. Your budget will stretch significantly further here. Rent, food, and entertainment are roughly 30% to 40% cheaper than in the Seoul Capital Area.
+---
 
-International students typically choose between on-campus dormitories or off-campus "one-rooms" (studio apartments).
+## What does Chonnam National cost?
 
-* **Dormitories:** This is the most cost-effective option. Rooms range from $150 to $300 per month, which usually includes utilities like water and high-speed internet.
-* **One-rooms (Studios):** Located near university gates. These require a deposit (*bojeunggeum*), which is usually much lower than in Seoul (around $1,000 to $3,000), with monthly rents between $250 and $400.
+Its 2027 guide lists these prices for one semester, based on 2026 rates:
 
-Here is a breakdown of the estimated monthly expenses for an international student in Gwangju compared to Seoul:
+| Field | Tuition for one semester |
+| :--- | :--- |
+| Business | 1,837,000 KRW |
+| Humanities, social sciences | 1,869,000 KRW |
+| Natural sciences, nursing | 2,200,000 KRW |
+| Engineering (Gwangju campus) | 2,370,000 KRW |
+| Arts | 2,436,000 KRW |
 
-| Expense Category | Gwangju Est. Cost | Seoul Est. Cost |
+New students with TOPIK 5 or higher pay no tuition in the first semester. With TOPIK 4, the larger part of tuition is waived for that semester. After that, awards depend on the rules for current students, so plan as if you will pay.
+
+**Check the campus.** Chonnam National also has a campus in Yeosu, which is a different city. Your department decides where you study.
+
+---
+
+## How much is a dormitory?
+
+These are prices for the fall semester of 2026, for about four months:
+
+| Dormitory | Double room | Single room |
 | :--- | :--- | :--- |
-| Housing (One-room) | $250 - $400 | $450 - $750 |
-| Food & Dining | $200 - $350 | $350 - $500 |
-| Public Transit | $40 - $60 | $60 - $80 |
-| Utilities & Internet | $50 - $80 | $80 - $120 |
-| Personal Expenses | $100 - $200 | $200 - $400 |
-| **Estimated Total** | **$640 - $1,090** | **$1,140 - $1,850** |
+| Chonnam National, Hall 8 | 580,000 KRW | 1,160,000 KRW |
+| Chonnam National, new hall | 686,000 KRW | 1,392,000 KRW |
+| Chosun, Glocal Baekhak and Green Village | 812,000 KRW | 1,218,000 KRW |
+| Chosun, Global House | 954,000 KRW | 1,431,000 KRW |
 
-## Essential Steps: Visas, Timelines, and Arrival
+Compare the meal plan too. Chosun charged 315,000 KRW for one meal per weekday at two of its halls. Chonnam National's Hall 9 also requires at least one weekday meal.
 
-Planning your transition to Gwangju requires careful attention to South Korea's academic calendars and immigration procedures.
+Four-month prices do not cover the long holiday. If you plan to stay in winter or summer, ask for the six-month price. At Chonnam National, a double room in Hall 8 was 932,800 KRW for six months.
 
-* **Visa Requirements:** If you are enrolling in a degree program, you must apply for a D-2 Student Visa. For short-term Korean language courses (usually 10-week terms), you will need a D-4 General Training Visa. Key documents include an admission letter (Certificate of Admission) from your chosen university, proof of financial stability, and your academic transcripts.
-* **Application Timelines:**
-    * **Spring Semester (Starts March):** Applications open around September to November.
-    * **Fall Semester (Starts September):** Applications open around March to May.
-* **Getting to Gwangju:** From Incheon International Airport (ICN), you can take a direct express bus to Gwangju U-Square Terminal (approx. 4 hours). Alternatively, take the KTX high-speed train from Seoul Station to Gwangju-Songjeong Station, which takes just under 2 hours.
+Both schools may ask for a tuberculosis test result. Do it before the deadline, or you may not be able to move in.
 
-## Practical Tips for Thriving in Gwangju
+---
 
-Living in Gwangju is a rewarding adventure, but adjusting to a new city takes preparation. Here are some essential tips to make your transition smooth:
+## What score do you need?
 
-* **Learn the Language:** While young Koreans speak basic English, Gwangju residents speak a colorful regional dialect (*Satoori*). Learning basic Korean will help you navigate local markets like Yangdong Market.
-* **Part-Time Work Rules:** International students on D-2 visas can work part-time (usually up to 20 hours per week). You must obtain permission from both your university and immigration. Having TOPIK level 3 or higher is highly recommended to secure jobs.
-* **Apply for Your Residence Card:** Upon arrival, you must apply for your Residence Card (formerly ARC) at the local immigration office. This card is necessary for setting up a bank account and phone plan.
-* **Navigate the City Easily:** Gwangju has a single subway line and a comprehensive bus system. Be sure to download transport apps like KakaoMap or Naver Map, as Google Maps is not fully optimized for South Korea.
-* **Join Communities:** Universities have active international networks (OIA) that host culture nights and excursions around the beautiful Jeollanam-do province.
+- **Chonnam National:** TOPIK 3, or level 3 at its language centre, or an English score such as IELTS 5.5. New students who do not prove Korean level 4 by the deadline are placed in a required Korean programme at the Yeosu campus. Transfer and government scholarship students are excluded.
+- **GIST:** an official English score from the last two years. TOPIK is optional.
+- **Chosun:** check the guide for your semester. The school also runs its own Korean test for some students.
 
-## Embark on Your Gwangju Journey
+The Yeosu rule matters if you chose Chonnam National for life in Gwangju. Ask where you will live in the first semester before you accept.
 
-Choosing to study in Gwangju means choosing a rich, immersive, and affordable Korean experience. From the bustling student streets near Chonnam National University to the peaceful historical sites scattered throughout the Honam region, this dynamic city offers the perfect environment for both academic focus and personal growth. Prep your documents, practice your Korean, and get ready to experience Gwangju!
+---
+
+## When do you apply?
+
+For fall 2027, Chonnam National's first round opens on 1 April 2027. GIST takes applications from 1 December 2026 to 29 January 2027 and plans to announce results on 30 April 2027. It accepts students who finish high school by early July, so check your graduation date.
+
+GIST also needs a recommendation letter sent through its online system. Ask your teacher early, because the application is not complete without it.
+
+---
+
+## Can you start with a Korean course?
+
+Yes. [Chonnam National](/school/school_chonnam-national-university-korean-language-institute) and [Chosun](/school/school_chosun-university-korean-language-institute) both have Korean language institutes. This is useful if you like the city but do not have TOPIK 3 yet.
+
+You may hear the local dialect in markets and taxis, but classes use standard Korean. If you do not understand, ask: **"다시 한번 말씀해 주세요"** (*Please say that again*).
+
+---
+
+## What is daily life like?
+
+Chonnam National is in Buk-gu, and the streets around its gates have many places to eat. Downtown, the Asia Culture Center holds exhibitions and performances. Mudeungsan National Park is close enough for a day hike.
+
+Gwangju has one metro line, so buses matter more than in Seoul. The city planned to raise the bus fare in 2026, and reports differ on whether it did. Check the price on the bus or in a map app. A [nationwide transit card](/guide/t-money-guide) works here too.
+
+KTX trains from Seoul stop at Gwangju-Songjeong Station, and the fastest take around two hours. The station is not next to the universities, so add time for the metro or a taxi. If you arrive at Incheon Airport late at night, plan one night near the airport or in Seoul.
+
+---
+
+## Is Gwangju right for you?
+
+| Choose Gwangju if you | Look elsewhere if you |
+| :--- | :--- |
+| Want to use Korean every day | Need most services in English |
+| Prefer a national university with published fees | Want many universities to choose from in one city |
+| Like art, food and hiking | Plan to work part-time in tourism or for foreign companies |
+
+Before you decide, ask the international office how many new international students get a dormitory place, and how many students in your major are from abroad. For Korea-wide prices, use our [cost guide](/guide/cost).
+
+---
+
+## Sources & how to verify
+
+Checked on 30 December 2026.
+
+- [Chonnam National University: 2027 admission guide](https://international.jnu.ac.kr/Data/tmpfiles/download/2027/260911-ad-en.pdf) (PDF)
+- [Chosun University: fall 2026 dormitory notice](https://global.chosun.ac.kr/bbs/global/414/376809/download.do) (Korean, PDF)
+- [GIST: fall 2027 undergraduate guide](https://www.gist.ac.kr/iuadm/img/sub02/2027_Fall_Undergraduate_Admission_Guideline.pdf) (PDF)
+- [Seoul Shinmun: Gwangju bus fare plan](https://go.seoul.co.kr/news/newsView.php?id=20260317019008) (Korean)
+
+**Editorial note (KR Campus):** We revise guides when policies change. If something looks outdated, [contact us](/contact) with a source link and we will review it.
