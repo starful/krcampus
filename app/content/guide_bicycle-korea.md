@@ -15,68 +15,143 @@
 }
 ---
 
+# Cycling in Korea: Rules, Registration and Public Bikes
 
+In Korea a bicycle is legally a vehicle. You ride on the bicycle path, or on the right side of the road if there is no path. You stop at red lights, you walk the bike across pedestrian crossings, and you never ride after drinking.
 
+If you only need short trips in Seoul, a public bike costs 1,000 KRW for one hour. This guide covers the rules that carry a fine, how to register your own bike, and how to take one on the subway.
 
+---
 
-Studying in South Korea on a D-2 (Degree) or D-4 (Language Trainee) visa is an incredible opportunity. Between navigating classes at top-tier universities like Seoul National University, Yonsei, or KAIST, you will need a reliable and budget-friendly mode of transportation. Cycling is one of the best ways for international students to save money on daily commutes while staying active. Korea’s cities feature remarkable cycling infrastructure, ranging from sprawling riverside paths to urban lanes.
+## Where are you allowed to ride?
 
-However, cycling in Korea involves strict traffic laws, civil safety duties, and local practices that may differ from your home country. Violations can lead to heavy fines, legal issues, and even black marks on your visa record. This guide provides all the practical insights, costs, timelines, and regulatory details you need to cycle safely in South Korea.
+**Use the bicycle path when there is one.** Without a path, ride near the right edge of the road. Bicycles may not enter motorways or other car-only roads.
 
-## Essential Korean Traffic Laws and Safety Rules
+**Sidewalks are for walking.** An adult may ride on one only in limited cases:
 
-Under South Korea's Road Traffic Act, bicycles are legally classified as "vehicles." This status means you must follow the same basic traffic rules as motorists. Police actively enforce rules in high-traffic city zones.
+- A sign says bicycles are allowed there.
+- The road is damaged or under construction and you cannot pass.
+- The rider is a child, an older person or a registered disabled person.
 
-*   **Helmet Requirements:** Cyclists are legally required to wear a protective helmet. While police rarely pull over casual riders solely for lacking a helmet, failure to wear one dramatically increases your liability in any collision.
-*   **Sidewalk Regulations:** Riding on pedestrian sidewalks is illegal. You must use designated bicycle lanes. If no bike lane is available, you must ride on the far-right edge of the vehicle roadway.
-*   **Zero Tolerance for Drunk Riding:** Riding a bicycle under the influence of alcohol is a serious crime. The legal Blood Alcohol Concentration (BAC) limit is 0.03%. Police conduct random breathalyzer tests along bike paths.
-*   **Electronic Devices:** Using a smartphone or wearing dual ear-buds while cycling is legally prohibited to ensure situational awareness.
+Even then, ride slowly on the side nearest the road and stop if you block someone.
 
-To help protect your budget, review the standard fines for bicycle violations in South Korea:
+**Get off at a pedestrian crossing.** You may ride across only where a separate bicycle crossing (자전거횡단도) is marked. On an ordinary crossing, push the bike.
 
-| Violation | Fine (KRW) | Potential Visa Impact |
-| :--- | :--- | :--- |
-| Drunk Riding (BAC ≥ 0.03%) | 30,000 KRW | Recorded on criminal background database |
-| Refusing a Breathalyzer | 100,000 KRW | High risk of visa renewal scrutiny |
-| Riding on Sidewalks | 30,000 KRW | General administrative fine |
-| Disobeying Traffic Lights | 30,000 KRW | General administrative fine |
+**Ride in single file.** Two bikes side by side on the road are not allowed unless a sign permits it.
 
-## Registering and Securing Your Own Bicycle
+---
 
-For students living in Korea for more than a semester, buying a bicycle is a common step. While South Korea is globally famous for its low crime rate, there is a common running joke: "In Korea, your laptop is safe on a cafe table, but your bicycle will vanish in minutes." Bike theft is a real issue.
+## Which rules carry a fine?
 
-*   **Locate the Frame Number:** Every manufactured bicycle features a unique serial number stamped on the frame (usually under the bottom bracket). Always photograph this number upon purchase.
-*   **District Registration:** Many local district offices (Gu-cheong) offer free bicycle registration services. You can bring your Alien Registration Card (ARC), proof of address, and the bike's frame number to your local community center. This links the bike to your identity in the national database.
-*   **Locking Strategies:** Never rely on thin cable locks. Invest in a heavy-duty steel U-lock or a hardened chain lock. Secure your frame directly to an official metal rack. Avoid locking bikes to street trees or public fences, as district offices regularly confiscate them.
+These amounts are for bicycle riders and come from the government's Easy Law site, checked on 30 December 2026.
 
-## Master the Ttareungi: Seoul’s Public Bike Share
+| What you did | Amount |
+| :--- | :--- |
+| Rode after drinking (blood alcohol 0.03% or more) | 30,000 KRW |
+| Refused the breath test | 100,000 KRW |
+| Ignored a traffic signal | 30,000 KRW |
+| Blocked people on a pedestrian crossing | 30,000 KRW |
+| Rode in a dangerous way | 20,000 KRW |
+| Rode at night without lights | 10,000 KRW |
+| Turned or changed lanes without a signal | 10,000 KRW |
 
-If you want to avoid the responsibilities of maintenance and winter storage, the public bike-sharing system is your best choice. In Seoul, this system is called **Ttareungi** (Seoul Bike). Other student-heavy cities run similar networks, such as *Tashu* in Daejeon and *Nubija* in Changwon.
+Riding on a sidewalk where it is not allowed breaks the duty to use the road. The law sets a penalty of up to 200,000 KRW for that.
 
-To use Ttareungi, download the official "Seoul Bike" app, which supports English, Chinese, and Japanese. You can register using your domestic phone number and ARC, or purchase a pass as a non-member using a foreign credit card.
+**What about helmets?** The law asks cyclists to wear one, but there is no fine for an adult who does not. Wear one anyway. You must put a helmet on a child who rides with you.
 
-| Pass Type | Active Duration | Cost (KRW) | Best For |
+**What about phones and earphones?** Seoul's safety advice is to stop before you use your phone and to keep your ears free. We could not confirm a separate bicycle fine for this, so we do not list one.
+
+A crash is different from a fine. If someone is hurt, stop, help them and call **112** (police) or **119** (ambulance). Leaving can become a criminal case. If you are worried about your stay in Korea, call the Immigration Contact Center on **1345**.
+
+---
+
+## How do Seoul's public bikes work?
+
+Seoul's public bike is called **Ttareungyi** (따릉이). You rent it in the app, pick it up at one station and return it at any other. The minimum age is 13.
+
+| Pass | 1 hour per ride | 2 hours per ride | 3 hours per ride |
 | :--- | :--- | :--- | :--- |
-| 1-Hour Single Pass | 1 Hour | 1,000 KRW | Quick one-way trips |
-| 7-Day Pass | Unlimited 1-Hour rides | 3,000 KRW | Exploring during orientation |
-| 30-Day Pass | Unlimited 1-Hour rides | 5,000 KRW | Daily academic commuting |
-| 180-Day Pass | Unlimited 1-Hour rides | 15,000 KRW | Full university semester |
+| One day | 1,000 KRW | 2,000 KRW | 3,000 KRW |
+| 7 days | 3,000 KRW | 4,000 KRW | None |
+| 30 days | 5,000 KRW | 7,000 KRW | None |
+| 180 days | 15,000 KRW | 20,000 KRW | None |
+| 365 days | 30,000 KRW | 40,000 KRW | None |
 
-To maximize your budget, note that the rental timer resets every time you dock the bicycle at any official station. If you buy a 30-day pass, you can ride for 55 minutes, dock the bike, immediately unlock it again, and continue riding without ever paying an overtime fee.
+*Prices from the Seoul city page updated on 10 March 2026.*
 
-## Navigating Campus Slopes and Local Etiquette
+- **Late returns cost 200 KRW for every 5 minutes.** You cannot rent again until you pay.
+- **You can restart the clock.** With a one-hour pass, return the bike within 60 minutes and rent again without an extra charge.
+- **After four hours the bike may be treated as lost or stolen.** Check that the app shows the return as complete.
+- **Period passes are for members.** One-day passes are open to non-members.
 
-Many university campuses in South Korea are built on steep, mountainous terrain. Navigating campuses like Ewha Womans University or Pusan National University requires preparation.
+Payment and identity checks can differ for foreign phones and cards. Open the app and try the foreigner menu before the morning you need a bike.
 
-*   **Consider Electric Alternatives:** If your campus has severe elevation changes, standard bicycles can be exhausting. Consider using electric pedal-assist bikes like Kakao T Bike or Elecle. These are dockless but charge by the minute, averaging around 2,000 to 3,000 KRW per ride.
-*   **Pedestrian Priority:** Campuses are highly congested between classes. Always yield the right-of-way to pedestrians. Many campuses have a strict speed limit of 20 km/h for all wheeled transport.
-*   **Proper Disposal Rules:** When your studies conclude and it is time to depart Korea, you cannot simply leave your bicycle behind. Abandoning property is illegal. You must visit a local convenience store or district website to buy a waste disposal sticker (Daehyeong-pyegimul Sticker) for roughly 3,000 to 5,000 KRW, affix it to your bike, and leave it in the designated disposal zone.
+For a slow weekend ride, shops in the Han River parks rent an ordinary adult bike for 3,300 KRW an hour (city page updated 7 September 2026). The parks ask riders to stay at 20 km/h or below. Winter hours are shorter.
 
-## Exploring Beyond Campus: The Han River and Beyond
+Other cities run their own systems, such as Tashu in Daejeon. The app, price and age rule are separate, so a Seoul pass does not work there.
 
-Once you are comfortable with the safety rules, you can explore Korea's famous long-distance bike paths. The Han River bicycle path system connects Seoul from east to west and links to the national four-river path system. You can cycle all the way from Seoul to Busan along dedicated, car-free trails.
+---
 
-*   **The Certification Passbook:** If you enjoy long-distance riding, buy a "Bicycle Path Certification Passbook" at major river information centers. You can collect stamps at red phone booths along the paths to earn official certificates of completion from the Korean government.
-*   **Transit Rules:** You can bring your personal bicycle onto Seoul subways, but generally only on weekends and public holidays, and only in the front or rear carriages. Folding bikes are usually permitted on any day.
+## Should you buy a bike and register it?
 
-Cycling offers unmatched freedom and affordability during your academic journey in South Korea. By respecting the laws, protecting your equipment, and planning for the hilly terrain, you can ensure a safe and memorable experience.
+Buying makes sense if you ride most days and have a safe place to keep it. Before you pay for a used bike, ask for the seller's proof of purchase and look for the frame number.
+
+You can register your bike at your city or district office, or at a community centre. The office records the frame number and the owner, and issues a sticker. This helps the police find the owner of a stolen or lost bike.
+
+1. Find the frame number. It is often near the pedals or under the seat tube.
+2. Take photos of the number, the whole bike and your receipt.
+3. Ask your district office if it registers bikes for foreign residents and what to bring. Services differ by district.
+4. Tell the office when you move or sell the bike.
+
+Lock the frame, not only the wheel, to a proper rack. If the bike is stolen, report it to the police with the frame number and photos.
+
+**Electric bikes need an extra check.** Some assist only while you pedal, and others run on a throttle. The second kind can be treated as a motor vehicle that needs a licence and cannot use bicycle paths. Ask the seller for the certified type in writing.
+
+---
+
+## Can you take a bike on the subway?
+
+| Bike | When | Where |
+| :--- | :--- | :--- |
+| Folded folding bike | Any day | Seoul lines, including Line 9 |
+| Ordinary bike | Weekends and public holidays | Lines 1 to 8, first or last car |
+| Ordinary bike | Weekdays, 10:00 to 16:00 | Line 7 only among Lines 1 to 8 |
+| Ordinary bike | Not allowed | Line 9 and the Shinbundang Line |
+
+If you bring an ordinary bike at another time, Seoul Metro charges 5,000 KRW and asks you to leave the station. Korail and other operators set their own hours, so check before a longer trip. Do not ride inside a station, and use the stairs with a bike ramp instead of the lift or escalator.
+
+City buses can refuse a bicycle. Long-distance buses with a luggage space often accept one, but ask the driver before you buy a ticket.
+
+---
+
+## What should you do with the bike when you leave Korea?
+
+Do not leave it at the station or the dormitory. A bike left in a public place for 10 days or more can be moved and stored. The office then posts a notice for 14 days, and after that it can sell the bike or give it away.
+
+Sell it, give it to another student, or ask your district office how to throw it away as large waste. If you registered it, cancel or transfer the registration.
+
+---
+
+## Before each ride
+
+- The brakes, tyres, chain and seat are fine.
+- The front light and rear light work.
+- I am wearing a helmet, and I have not been drinking.
+- I know where I will return or lock the bike.
+
+For trips where a bus or train is easier, see the [T-money and transit guide](/guide/t-money-guide).
+
+---
+
+## Sources & how to verify
+
+Checked on 30 December 2026.
+
+- [Easy Law: bicycle riders](https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=719&ccfNo=2&cciNo=1&cnpClsNo=1) (Korean): road rules and fines
+- [Easy Law: registering a bicycle](https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=719&ccfNo=1&cciNo=1&cnpClsNo=2) (Korean)
+- [Seoul city: public bike prices and safety rules](https://news.seoul.go.kr/traffic/archives/33719) (Korean)
+- [Seoul city: three-hour pass and minimum age](https://mediahub.seoul.go.kr/archives/2016177) (Korean)
+- [Seoul city: Han River bike rental](https://hangang.seoul.go.kr/www/contents/758.do?mid=508) (Korean)
+- [Seoul Metro: taking a bicycle on the subway](http://www.seoulmetro.co.kr/kr/board.do?menuIdx=375&bbsIdx=2208691) (Korean)
+
+**Editorial note (KR Campus):** We revise guides when policies change. If something looks outdated, [contact us](/contact) with a source link and we will review it.
