@@ -13,83 +13,106 @@
 }
 ---
 
-## How the D-10 Visa Actually Works
+# Switching from D-2 to the D-10 Job-Seeking Visa
 
-If you're finishing a bachelor's, master's, or PhD program in Korea and don't have a job offer lined up yet, the D-10 job-seeking visa is the bridge that keeps you legally in the country while you interview, network, and wait for E-7 sponsorship to come through. It's issued for 6 months at a time, renewable up to a combined total of 2 years, and unlike D-2 it does not require enrollment — you're explicitly here to look for work or prepare a startup (D-10-2/D-10-3 for entrepreneurship tracks exist too, but this guide focuses on the standard job-seeking route). The catch is that Korea Immigration doesn't hand it out automatically: you need to clear a points threshold, and the paperwork window opens right as your D-2 status is expiring, so timing matters as much as eligibility.
+If you graduate from a Korean university without a job offer, you can change your student visa (D-2) to a general job-seeking visa (D-10-1). Your first change after graduation does not use the points test, and it normally gives you 1 year. Recent graduates of Korean universities can extend up to 3 years in total, but extensions may use points.
 
-## The Points System That Decides Your Eligibility
+Apply as soon as your degree is complete, even if your residence card shows a later date. This guide follows the immigration manual for D-10 and was checked on December 30, 2026.
 
-Immigration uses a 200-point scale under the "Point System for D-10 Status," and you generally need **60 points minimum** to qualify (some regional or priority cases accept lower, but 60 is the safe baseline to plan around). Points come from a mix of academic background, Korean language ability, income potential, age, and prior work/internship experience in Korea.
+## Which D-10 rule applies to you?
 
-| Category | Max Points | How It's Scored |
-|---|---|---|
-| Education level | 35 | PhD (35), Master's (30), Bachelor's (20) |
-| TOPIK score | 20 | TOPIK 6 (20), TOPIK 5 (15), TOPIK 4 (10), TOPIK 3 (5) |
-| Age | 25 | Highest for ages 18–25, decreasing gradually to 0 past mid-40s |
-| Annual income (prior job/internship) | 10–20 | Scaled against GNI (Gross National Income) benchmarks |
-| Korean work experience | 10–35 | Internships, research assistantships, or part-time work under D-2 |
-| Field of study relevance | 5–15 | Bonus if your major matches a shortage occupation (IT, engineering, R&D) |
-| Global top university bonus | 5 | If your degree is from a QS/Times-ranked top university abroad or a designated Korean university |
+| Your situation | Points test? | Maximum stay |
+| :--- | :--- | :--- |
+| First change from D-2 after an associate degree or higher in Korea | No | First stay is 1 year |
+| Korean degree within the past 3 years, plus TOPIK 4 or higher or an equivalent KIIP result | No | 3 years, 1 year at a time |
+| Korean degree within the past 3 years, without that Korean level | Yes, when you extend | 3 years, 1 year at a time |
+| 80 points or more | Yes | 3 years, 1 year at a time |
+| 60 to 79 points, with none of the cases above | Yes | 1 year, 6 months at a time |
 
-Two things trip students up: first, TOPIK matters even for STEM majors who assumed English-taught programs meant they didn't need Korean — a TOPIK 4+ meaningfully boosts your score and your job prospects. Second, income points are based on documented prior earnings (a paid internship, a research stipend), so undocumented cash work won't count. If you're short on points, doing a semester of a university-affiliated internship before graduation, or taking the TOPIK exam one more time, is often the fastest way to close the gap.
+"Equivalent KIIP result" means passing the level 4 interim test of the Korea Immigration and Integration Program, or being placed in level 5 by its pre-test.
 
-## Required Documents — What to Actually Gather
+Older pages, including some university notices, still say 6 months at a time and 2 years in total. The Ministry of Justice changed this for graduates on October 29, 2025.
 
-Immigration offices in Korea are strict about document completeness, and a missing item can bounce your application by weeks. Here's the standard checklist for a first-time D-10 application:
+## When should you apply?
 
-| Document | Notes |
-|---|---|
-| Application form (Hi Korea or paper) | Download from the HiKorea portal or pick up at the office |
-| Passport + Alien Registration Card (ARC) | Original + copy |
-| Certificate of (Expected) Graduation | Issued by your university's academic affairs office |
-| Academic transcript | Full transcript, sealed or with university stamp |
-| Points self-assessment sheet | Immigration-provided form where you calculate your own score |
-| Supporting evidence for points | TOPIK certificate, internship contracts, awards, GNI-linked income proof |
-| Bank statement | Minimum balance requirement (commonly ₩30,000–₩50,000 equivalent per month of stay, check current notice) |
-| Passport photo | 3.5cm x 4.5cm, white background |
-| Application fee | ₩60,000, paid at the office or via revenue stamp |
+Apply immediately after your degree is confirmed. [Korea University](https://gsc.korea.ac.kr/gsc/DegreeUndergraduate/Notice/Notice.do?mode=view&articleNo=1582994) warns that once a school reports your graduation, the process of ending your D-2 begins. Some schools tell graduates to leave or change status within about two weeks. Do not count on the expiry date on your card.
 
-Keep digital scans of everything — many regional immigration offices now accept HiKorea's online pre-application, but you'll still need originals for the in-person visit. If your graduation certificate isn't ready yet (common for February graduates applying in December), a certificate of expected graduation from your department office works as a substitute.
+1. **Two months before graduation:** ask your international office when it reports graduates and when your degree certificate will be available.
+2. **Before the ceremony:** book a visit on [HiKorea](https://www.hikorea.go.kr). Slots fill up in February and August.
+3. **As soon as you have the certificate:** submit the application at the immigration office for your address.
+4. **Until the result:** avoid leaving Korea. One graduate school warns that leaving before the change is complete cancels the application.
 
-## Application Timeline and Where to File
+If you are already abroad, ask your school whether you can still re-enter on your card. If not, apply for a D-10 at a Korean embassy. The points exemption also covers a first D-10 issued within 1 year of graduation.
 
-You should start the process **within your D-2 grace period**, which is typically the 2 months after your official graduation date, before your student status visa expires. Filing late risks falling out of legal status, which complicates every future visa application in Korea.
+## What documents do you need?
 
-1. **1–2 months before graduation** — Confirm your points total using the self-assessment worksheet; gather TOPIK and internship documentation now, since certificates take time to issue.
-2. **At graduation** — Request your Certificate of Graduation (or expected graduation) from your university.
-3. **Within the grace period** — Book an appointment via HiKorea (hikorea.go.kr) for your local immigration office. Seoul, Gyeonggi, and Busan offices routinely have multi-week waits for appointment slots, so book as early as HiKorea allows.
-4. **At the appointment** — Submit documents, pay the ₩60,000 fee, and get fingerprinted if this is your first extended stay-status change.
-5. **Processing** — Typically 1–3 weeks. You'll receive a new ARC reflecting D-10 status.
-6. **Every 6 months** — Reapply for extension, resubmitting proof of active job search (interview records, job application logs, or language study receipts) up to the 2-year cap.
+For a first change after graduation, the manual lists these:
 
-A practical tip: many universities' international student offices (국제처) run D-10 transition workshops in the month before graduation — check with your school's office before going it alone, since they often review your points sheet for free and catch errors before Immigration does.
+| Document | Note |
+| :--- | :--- |
+| Application form, passport, residence card | The form is on HiKorea |
+| One photo, 3.5 × 4.5 cm | Taken within 6 months |
+| Degree or graduation certificate | An associate degree or higher from a regular Korean university |
+| Job-seeking plan (구직활동계획서) | Target jobs, companies and monthly steps |
+| Proof of address | Lease, dormitory certificate or similar |
+| Fee | Universities list 130,000–135,000 KRW in total, including a new card |
 
-## Life on D-10: Work Rights, Part-Time Limits, and What Counts as "Job Seeking"
+You do **not** need a bank statement for this first change, although an officer can ask for more documents. Some university pages still list one, so ask **1345** if your school requests it.
 
-D-10 status is not the same as a work visa — you cannot be employed directly under it. What you *can* do is:
+The job field in your plan should fall under Korea's professional work categories, E-1 to E-7.
 
-- **Part-time work with a permit**: Apply for a separate work permit (시간제취업허가) to work limited hours, similar to D-2 rules, usually capped around 25–30 hours/week depending on your points tier and field.
-- **Internships and training**: Many D-10 holders use this period for a structured internship that later converts into E-7 sponsorship — this is the most common and reliable path off D-10.
-- **Job search documentation**: When renewing, Immigration expects evidence you're actively seeking work — resumes submitted, interview invitations, or participation in job fairs like the KOTRA-run Contact Korea events for foreign talent.
-- **No unemployment safety net**: D-10 is self-funded; there's no government stipend, so budgeting for rent and living costs (Seoul averages ₩600,000–₩900,000/month for a studio, excluding utilities) for the full 6-month block is essential before you file.
+## How does the points test work?
 
-The goal state most students aim for is E-7 (Specific Activity) sponsorship from an employer, which converts your D-10 into a proper work visa — at that point the 2-year D-10 clock stops mattering.
+You need at least 60 of 190 points, including at least 20 from age and education. These are the items most graduates use:
 
-## Frequently Asked Questions
+| Item | Points |
+| :--- | :--- |
+| Age | 20–24: 10 · 25–29: 15 · 30–34: 20 · 35–39: 15 · 40–49: 5 |
+| Highest degree | Associate or bachelor's: 15 · Master's: 20 · Doctorate: 30 |
+| Korean degree within the past 3 years | 30 |
+| Korean ability | TOPIK 2: 5 · TOPIK 3: 10 · TOPIK 4: 15 · TOPIK 5–6: 20 |
+| Science or engineering degree | 5 |
 
-**Can I switch to D-10 while still enrolled, before my actual graduation date?**
-No — D-10 requires proof of graduation or expected graduation within a very short window; you can't apply as an active full-time D-2 student mid-semester.
+For example, a 26-year-old with a new Korean bachelor's degree has 15 + 15 + 30 = 60 points, even without TOPIK. A 23-year-old with the same degree has 55 and needs one more item, such as TOPIK 2. Immigration fines and criminal fines take points away.
 
-**What happens if I don't hit 60 points?**
-You can still apply in some cases with a lower threshold if a job offer is imminent, but the safer route is boosting your score first — retaking TOPIK or securing a short internship are the fastest levers.
+If you extend with points, you also need proof of living costs, such as a bank balance. The amount follows a government housing benefit figure that changes every year, so ask 1345 for the current one. Graduates who qualify through TOPIK 4 do not need it.
 
-**Does D-10 count toward permanent residency (F-5) or long-term visas later?**
-Time on D-10 itself generally doesn't count toward F-2/F-5 residency requirements, but it's a normal, expected stepping stone toward E-7, which does count once you're employed.
+## Can you do an internship on D-10?
 
-**Can I travel outside Korea on D-10?**
-Yes, D-10 allows re-entry, but always confirm your re-entry permit status (many ARC holders now have multiple re-entry by default) before international travel near your renewal date.
+Yes. A general job seeker can intern in E-1 to E-7 fields for as long as the D-10 is valid, with a limit of 1 year at the same company. Before October 29, 2025, the limits were 1 year in total and 6 months per company, and some official pages still show those numbers.
 
-**Is there a fee difference for extensions versus first-time applications?**
-Extensions are typically the same ₩60,000 fee — budget for it every 6 months if you renew the full two years.
+Report the internship to your immigration office **within 15 days** of starting, and again if you change companies. You need the internship contract, the company's business registration and its list of insured employees.
 
-Plan your D-10 filing the same way you planned your D-2 renewal each semester: start early, keep every certificate the moment you earn it, and treat the points worksheet as a living document you update the day you pass TOPIK or finish an internship, not something you assemble the week before your appointment.
+People on the startup type (D-10-2), and those who moved to D-10 after a professional work visa, cannot use this route. Our [internship guide](/guide/internship-korea) covers pay and job sites.
+
+## Can you work part-time on D-10?
+
+Only with a separate permit, and only if all of these are true:
+
+- You hold a Korean associate degree or higher and graduated less than 3 years ago.
+- You have TOPIK 4 or higher, or an equivalent KIIP result.
+- You have never held an E-1 to E-7 work visa.
+
+The limit is 25 hours a week on weekdays, or 30 with TOPIK 5 or higher. Weekends and public holidays are not limited. Factory and construction work are excluded. This is not the student permit: the manual sets a fee of 120,000 KRW for it.
+
+## What happens when you find a job?
+
+A signed contract is not enough to start. You must first change to a work visa, usually E-7 for office and specialist jobs, and begin only after approval. Ask early whether the employer has sponsored a foreign employee before.
+
+## What may change in 2027?
+
+The ministry plans to link the maximum stay to Korean ability. [News coverage of its December 30, 2026 briefing](https://m.sedaily.com/article/20132598) says up to 3 years with TOPIK 4 or higher and up to 2 years without it, aiming for the first half of 2027. It was not in force when we checked, so confirm with 1345 before you extend.
+
+## Sources & how to verify
+
+Checked on December 30, 2026:
+
+* [D-10 section of the immigration manual](https://internationalcenter.inha.ac.kr/bbs/internationalcenter/2507/169552/download.do), shared by Inha University — eligibility, points, stay, internships and part-time work, in Korean (PDF)
+* [Ministry of Justice, October 27, 2025](https://www.immigration.go.kr/bbs/immigration/214/486421/download.do) — longer stay and internship limits, in Korean (PDF)
+* [Ministry of Justice, October 7, 2026](https://www.immigration.go.kr/bbs/immigration/214/611171/artclView.do) — planned changes, in Korean
+* [Korea University notice](https://gsc.korea.ac.kr/gsc/DegreeUndergraduate/Notice/Notice.do?mode=view&articleNo=1582994) — timing and documents
+* [Chung-Ang University](https://oias.cau.ac.kr/cauoie/life/after.do) — fee and documents, in Korean
+
+Call **1345** (Immigration Contact Center) before you book your visit.
+
+**Editorial note (KR Campus):** We revise guides when policies change. If something looks outdated, [contact us](/contact) with a source link and we will review it.
