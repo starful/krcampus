@@ -17,7 +17,7 @@
 
 # Internships in Korea for International Students
 
-International students can intern in Korea, but the rules depend on when you do it. During a degree (D-2), you can do a university field placement or an approved internship, and vacations are the clearest time for a professional one. After graduation, a job-seeking visa (D-10) allows internships for up to 1 year in total, with a maximum of 6 months at the same company.
+International students can intern in Korea, but the rules depend on when you do it. During a degree (D-2), you can do a university field placement or an approved internship, and vacations are the clearest time for a professional one. After graduation, a job-seeking visa (D-10) allows internships while the visa is valid, with a maximum of 1 year at the same company.
 
 This page compares those routes, then covers pay, where to search and how to apply. It was checked on December 30, 2026. If you only want a short placement between semesters, start with our [summer internship guide](/guide/summer-internship-korea).
 
@@ -28,7 +28,7 @@ This page compares those routes, then covers pay, where to search and how to app
 | University field placement (현장실습) | Enrolled students earning credit | Ask your international office; it depends on the type | Your school must approve it |
 | Vacation internship | D-2 degree students | Part-time work permit | Professional fields (E-1 to E-7), during vacation |
 | Assistant work in a professional field | D-2 degree students during the semester | Part-time work permit | Your weekly hour limit |
-| Internship after graduation | D-10 general job seekers | D-10 status | 1 year in total, 6 months per company |
+| Internship after graduation | D-10 general job seekers | D-10 status and a report within 15 days | 1 year per company |
 
 "E-1 to E-7" are Korea's professional work categories, such as research, technology and office specialist jobs. An internship in a restaurant kitchen or on a factory line is not in this group.
 
@@ -55,9 +55,9 @@ Ask your international office two questions before you sign: which type of place
 
 ## How do internships work on a D-10 visa?
 
-A general D-10 job seeker can intern in E-1 to E-7 fields. The limit is 1 year in total while you hold the status, and 6 months at any one company. People on the D-10 startup track, and those who already worked in Korea on a professional visa, generally cannot use this route.
+A general D-10 job seeker can intern in E-1 to E-7 fields. The limit is 1 year at any one company, for as long as you hold the status. The Ministry of Justice [raised it on October 29, 2025](https://www.immigration.go.kr/bbs/immigration/214/486421/download.do) from 6 months, so older pages may differ. People on the D-10 startup track, and those who already worked in Korea on a professional visa, generally cannot use this route.
 
-D-10 normally works on points. Graduates of Korean universities can be exempt from the points test if they finished an associate degree or higher within the past 3 years and hold a valid TOPIK 4 or higher, or an equivalent KIIP result. Before you start, call **1345** to ask what you must report about the internship and by when. Our [D-10 guide](/guide/d10-job-seeking-visa) covers the change of status.
+D-10 normally works on points, but the first change from D-2 after graduation is exempt. Later, graduates of Korean universities can stay exempt if they finished an associate degree or higher within the past 3 years and hold a valid TOPIK 4 or higher, or an equivalent KIIP result. Report the internship to your immigration office within 15 days of starting, and again if you change companies. Our [D-10 guide](/guide/d10-job-seeking-visa) covers the change of status.
 
 ## Will you be paid?
 
@@ -98,13 +98,11 @@ Seoul held its [2026 job fair for foreign residents](https://oga.snu.ac.kr/event
 4. **Send the contract to your school** before you sign, and apply for the permit if you need one.
 5. **Start after approval**, not on the date the company first suggested.
 
-Recruiting dates differ by company, so check each notice instead of relying on a fixed season.
-
 ## Sources & how to verify
 
 Checked on December 30, 2026:
 
-* [Study in Korea: employment information](https://www.studyinkorea.go.kr/popup/employment_regulations_full.jsp) — D-10 internships and the points exemption
+* [D-10 section of the immigration manual](https://internationalcenter.inha.ac.kr/bbs/internationalcenter/2507/169552/download.do), shared by Inha University — D-10 internships, reports and the points exemption, in Korean (PDF)
 * [Study in Korea: part-time work](https://studyinkorea.go.kr/en/life/residenceAndStayInfo.do?tab=part-time-job) — weekly hours and documents
 * [Easy Law, Ministry of Government Legislation](https://www.easylaw.go.kr/CSA/template/hwp/csm/2853/3-6-1-6/parsed/content.view.html) — vacation internships and restricted work, in Korean
 * [Hanyang University Office of International Affairs](https://oia.hanyang.ac.kr/Forms/496521) — permits for research, internships and placements, in Korean

@@ -15,77 +15,105 @@
 
 # Summer Internships for International Students in Korea
 
-Finding a summer internship in South Korea is one of the most proactive steps you can take to launch a global career. As Asia’s fourth-largest economy and a powerhouse of technological innovation, entertainment, and manufacturing, South Korea offers international students a dynamic environment to gain practical experience. However, navigating the local corporate landscape, understanding visa regulations, and securing a position requires careful planning and localized knowledge. 
+If you study in Korea on a D-2 visa, summer vacation is the most realistic time for a full-time internship. You need immigration permission before you start, and the full-time option depends on your Korean level. Start asking your school in March or April, because the contract and the permit both take time.
 
-This comprehensive KR Campus guide outlines everything you need to know about securing a rewarding, legal summer internship in South Korea, from visa compliance to the best search strategies.
+This page is about a short placement between semesters. For internships after graduation, pay rules and job sites, see our [main internship guide](/guide/internship-korea). It was checked on December 30, 2026.
 
----
+## Can you work full-time in summer?
 
-## Navigating the Legalities: Visa Rules and Work Permits
+| Your status | Summer internship | What you need |
+| :--- | :--- | :--- |
+| D-2 degree student who meets the Korean level | Possible with no weekly cap in vacation | Part-time work permit, professional field |
+| D-2 degree student below the level | 10 hours a week for undergraduates, 15 for graduate students, also in vacation | Part-time work permit |
+| D-4 language student | Not covered by the vacation internship rule | Ask your language center what work is allowed |
+| D-10 job seeker | Possible, up to 1 year at one company | Report within 15 days of starting |
+| Student living outside Korea | Not possible on a tourist entry if you are paid | Ask a Korean embassy which visa fits |
 
-Before you begin sending out applications, you must understand the legal parameters of working in South Korea. The South Korean Ministry of Justice strictly regulates employment for international students. Working without the correct authorization can lead to heavy fines, visa revocation, or deportation.
+The usual Korean level is TOPIK 3 for the first two years of a bachelor's degree, and TOPIK 4 for years 3–4 and graduate school. KIIP results can also count. Some schools accept an English test score for students in English-taught programs, so ask before you assume that you do not qualify.
 
-For D-2 (Student Visa) holders, the most common route to an internship is obtaining a **Part-Time Work Permit (시간제취업 허가서)**. To qualify, you must maintain excellent academic standing (usually a GPA of 2.0 or higher) and meet the language proficiency requirements (TOPIK levels) corresponding to your academic year.
+A company that works in English does not change these rules. You can be hired without Korean and still be limited to 10 hours a week.
 
-### Visa Types and Work Authorization
+## What kind of internship counts?
 
-| Visa Type | Primary Target | Weekly Hour Limits | Permit Requirement |
-| :--- | :--- | :--- | :--- |
-| **D-2 (Student)** | Degree-seeking students | 20 to 30 hours (varies by TOPIK level) | Must obtain Immigration's Part-Time Work Permit |
-| **D-10 (Job Seeker)** | Graduates looking for work | Up to 40 hours (standard full-time) | Must report internship within 14 days of starting |
-| **F-2 / F-5 (Resident)** | Long-term residents | No limits | No special work permit required |
+The vacation rule is for professional fields, known as E-1 to E-7. Research, software, design, marketing and overseas sales are typical examples. Serving in a café or packing goods is ordinary part-time work, even if the advertisement says "intern".
 
-### The Exception: Credit-Bearing Field Training
-If your university department coordinates the internship as a credit-bearing course (known as *Hyeonjang-Silseup* or 현장실습), the administrative process is simplified. In many cases, if the internship is an official part of your academic curriculum and does not exceed standard semester credits, you may not need to apply for a separate part-time work permit. Always double-check with your university’s Office of International Affairs (OIA) before commencing any work.
+Check these points before you apply:
 
----
+- **The employer is the company you will work for.** Student work through dispatch or subcontracting companies is restricted.
+- **The dates fit inside your vacation.** If the placement continues into September, your semester limit applies again.
+- **The job does not need a license you do not have.**
 
-## Top Summer Internship Pathways in Korea
+## Is a placement for credit easier?
 
-International students in Korea generally find internships through three main avenues. Choosing the right path depends on your Korean language proficiency and career goals.
+Often, because your school checks the company and helps with the documents. A field placement (현장실습) gives you credit, and many departments run one in the summer term. It is not automatically free of immigration steps, though. [Hanyang University](https://oia.hanyang.ac.kr/Forms/496521) treats paid work inside the university, paid work outside it and official field placements in different ways.
 
-*   **Multinational Corporations (MNCs):** Companies like Nike, Google Korea, L'Oréal, or foreign financial institutions offer summer internship programs. These environments are highly competitive but often utilize English as the primary business language.
-*   **Korean Conglomerates (Chaebols):** Giants like Samsung, Hyundai, SK, and LG recruit interns annually. While highly prestigious, these positions almost always require advanced professional Korean proficiency (TOPIK Level 5 or 6) and familiarity with Korean business hierarchies.
-*   **Startups and Tech Hubs:** Located in districts like Teheran-ro (Gangnam) and Pangyo Techno Valley, Korean startups are increasingly looking to expand globally. They are highly receptive to international students who can bridge cultural and linguistic gaps, even if their Korean is still at an intermediate level.
+Ask your department and the international office the same two questions: which type of placement is this, and do I need a permit?
 
----
+## When should you start?
 
-## Best Platforms to Search for Internships
+Korean universities usually finish the spring semester in June and start again in September. That leaves about 8 to 10 weeks. Counting back from an early July start:
 
-To find opportunities, you must look beyond standard international job boards. Utilizing localized platforms is key to discovering short-term summer placements in Seoul and beyond.
+| When | What to do |
+| :--- | :--- |
+| March | Ask the international office about your hours and documents. Check that your TOPIK score is still valid |
+| March–April | Watch the field placement center and company notices |
+| April–May | Apply and interview |
+| Late May–June | Agree on the contract, collect the school's confirmation and apply for the permit |
+| July–August | Work after approval, inside the approved dates |
 
-| Platform | Focus Area | Language Accessibility | Best For |
-| :--- | :--- | :--- | :--- |
-| **PeoplenJob** | Multinational companies in Korea | English & Korean | English-speaking roles, global corporate culture |
-| **Superookie** | Internships & entry-level jobs | Mostly Korean, some English | Fast-growing startups and career-entry tips |
-| **LinkedIn** | Global networks & tech firms | Highly English-friendly | Networking directly with recruiters |
-| **Saramin / JobKorea** | Domestic Korean enterprises | Strictly Korean | Standard local corporate internships |
+These are planning dates, not official deadlines. Ask your office how long a permit takes in June.
 
-In addition to these platforms, regularly check the career center bulletin board of your university. Many Korean companies send exclusive recruitment notices directly to top-tier Korean universities to source foreign talent.
+## What do you need for the permit?
 
----
+Most students prepare the following. Your school may ask for more.
 
-## Application Timelines and Document Prep
+1. The application form and the part-time work confirmation signed by your school
+2. Your passport and residence card
+3. The contract, showing tasks, dates, hours and pay
+4. A copy of the company's business registration
+5. A valid TOPIK or KIIP result, and your transcript
 
-The recruitment cycle for summer internships in South Korea starts much earlier than many students anticipate. Organizations typically begin their recruitment drives in **March and April** for internships commencing in late June or July.
+Apply through [HiKorea](https://www.hikorea.go.kr) or at the immigration office. The permit covers the workplace and dates you applied for, so apply again if you change companies. Our [part-time work guide](/guide/part-time) explains each step.
 
-### Preparing Your Application Documents
-To stand out, you need to prepare two distinct versions of your application:
+## How much should a summer internship pay?
 
-1.  **The Korean Resume (이력서) and Self-Introduction Letter (자기소개서 - *Ja-so-seol*):** Domestic companies place heavy emphasis on the *Ja-so-seol*. This letter requires you to answer specific, essay-style questions about your growth mindset, problem-solving abilities, and motivation for choosing the company. Be prepared to write this in professional Korean (비즈니스 한국어).
-2.  **The English Resume and Cover Letter:** Foreign multinationals operating in Seoul generally accept a standard one-page western-style resume. Focus on quantifiable achievements, leadership roles in student organizations, and cross-cultural adaptability.
+If you work as an employee, the 2027 minimum wage is 10,700 KRW an hour. For a 40-hour week, that is 2,236,300 KRW a month. A standard field placement can pay less because part of the time is training, but the support must be at least 75% of the minimum wage.
 
-*Quick Tip:* Always have a native Korean speaker or your university’s career counselor review your Korean application materials. Small grammatical errors in professional honorifics (존댓말) can negatively impact your evaluation.
+Be careful with "unpaid experience" offers. Calling ordinary work an internship does not remove the minimum wage. For wage questions, call the labor ministry at **1350**.
 
----
+## Where can you find short placements?
 
-## Workplace Etiquette and Cultural Success Tips
+Check the dates before the brand. A three- or six-month internship does not fit a vacation.
 
-Once you secure your internship, adapting quickly to the unique culture of the Korean workplace (known as *Hoesa-munhwa*) is essential for a glowing recommendation letter or a full-time return offer.
+- **Your university:** the field placement center, the career center and your professors know which companies have taken students before.
+- **Saramin and JobKorea:** search 하계 인턴 (summer intern), 방학 인턴 (vacation intern) or 단기 인턴 (short-term intern).
+- **PeoplenJob and LinkedIn:** useful for foreign companies and English-language roles.
+- **Wanted:** useful for technology, design and startup roles.
 
-*   **Mastering "Nunchi" (눈치):** Often translated as "tact" or "situational awareness," *nunchi* is the art of reading the room. Pay close attention to how your colleagues interact, when they take breaks, and how they communicate with superiors.
-*   **The Hierarchy and Honorifics:** Korean corporate culture is traditionally hierarchical. Address your colleagues by their official titles (e.g., *Daeri-nim* for Assistant Manager) rather than their first names, unless explicitly told otherwise.
-*   **Punctuality:** In Korea, arriving exactly on time is considered late. Aim to arrive at your desk 10 to 15 minutes before your official start time to organize your day.
-*   **Socializing (Hoesik):** While the intense culture of late-night drinking (*Hoesik*) is gradually declining, company lunches and occasional dinners are vital networking opportunities. Participate enthusiastically, as these informal settings are where true professional bonds are forged.
+When you write to a company, put four facts at the top: your visa, the dates you are free, the hours you can legally work and the languages you use. It answers the question that stops many employers from replying.
 
-Securing a summer internship in South Korea is a challenging but immensely rewarding endeavor. By understanding the strict visa frameworks, utilizing the right local job portals, preparing your documents early, and respecting cultural nuances, you can transform your summer break into a defining chapter of your professional journey. Stay persistent, plan ahead, and make the most of your academic journey in South Korea!
+## What should you do before the first day?
+
+- Keep the permit result and a signed copy of the contract.
+- Check that the workplace and dates match the permit exactly.
+- Ask who your supervisor is and what you will have finished by the last day.
+- Do not start early, even for unpaid training. Working without permission can bring a fine of up to 30 million KRW and an order to leave Korea.
+
+## What if you cannot find one this summer?
+
+A shorter project still helps. Ask a professor about research assistant work, join a university startup program, or use the vacation to reach the next TOPIK level. A higher level raises your work limit for the whole next year. If you are close to graduating, compare the summer option with an internship on a [D-10 job-seeking visa](/guide/d10-job-seeking-visa), which can last longer.
+
+## Sources & how to verify
+
+Checked on December 30, 2026:
+
+* [Study in Korea: part-time work](https://studyinkorea.go.kr/en/life/residenceAndStayInfo.do?tab=part-time-job) — weekly hours and documents
+* [Easy Law, Ministry of Government Legislation](https://www.easylaw.go.kr/CSA/template/hwp/csm/2853/3-6-1-6/parsed/content.view.html) — vacation internships and restricted work, in Korean
+* [D-10 section of the immigration manual](https://internationalcenter.inha.ac.kr/bbs/internationalcenter/2507/169552/download.do) — internships for job seekers, in Korean (PDF)
+* [Hanyang University Office of International Affairs](https://oia.hanyang.ac.kr/Forms/496521) — permits by type of placement, in Korean
+* [Seokyeong University: field placement rules](https://www.skuniv.ac.kr/notice/33665) — support pay, in Korean
+* [Minimum Wage Commission](https://www.minimumwage.go.kr/minWage/policy/decisionMain.do) — hourly and monthly rates, in Korean
+
+Confirm your own case with your international office or **1345** before you start.
+
+**Editorial note (KR Campus):** We revise guides when policies change. If something looks outdated, [contact us](/contact) with a source link and we will review it.
