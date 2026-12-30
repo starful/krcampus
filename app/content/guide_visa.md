@@ -17,88 +17,127 @@
 
 # Student Visa Guide for Korea (D-2 and D-4)
 
-Welcome to KR Campus! Studying in South Korea is an incredible journey filled with world-class education and rich culture. However, before you can explore Seoul, you must secure your student visa. South Korea offers two main student visas: the **D-2 Visa** for degree-seeking students and the **D-4 Visa** for language program students. This step-by-step guide breaks down everything you need to know.
+A degree or exchange student needs a **D-2** visa. A student at a university Korean language institute needs a **D-4-1** visa. In both cases the school admits you first, and then you apply at the Korean embassy or consulate for the place where you live.
+
+There is no single document list for the whole world. What you submit depends on your nationality, your school's certification status and the consulate. This guide shows how to find your own list and what to do after you arrive.
 
 ---
 
-## 1. Understanding Your Visa Type: D-2 vs. D-4
+## Do you need a D-2 or a D-4?
 
-Choosing your visa depends on your primary educational goal. If you are pursuing a degree (Bachelor’s, Master’s, or PhD), you need a D-2 visa. If you are studying Korean at a university language institute, the D-4 visa is correct. Both have distinct rules for validity, work privileges, and academic requirements.
-
-Let's compare the key differences between these two visas:
-
-| Feature | D-2 (Degree Program Visa) | D-4 (General Trainee / Language Visa) |
+| Your plan | Status | Main school document |
 | :--- | :--- | :--- |
-| **Primary Purpose** | Degree programs (Bachelor's, Master's, PhD) | Language courses (non-degree) |
-| **Host Institution** | Accredited Korean universities | University language institutes |
-| **Initial Validity** | Usually 1 to 2 years | 6 months (renewable based on attendance) |
-| **Part-time Work** | Allowed after 1 semester | Allowed after 6 months |
-| **Required TOPIK** | Usually required for admission | No prior language knowledge required |
+| Associate, bachelor's, master's or doctoral degree | D-2-1 to D-2-4 | Certificate of Admission |
+| Exchange or visiting student | D-2-6 or D-2-8 | Certificate of Admission, plus exchange papers if requested |
+| Korean course at a university institute | D-4-1 | Proof of admission from the institute |
+| Korean course of 90 days or less | Short-term visit (C-3), depending on nationality | Ask the school and consulate |
 
-Note that both visas require you to maintain good academic standing. For D-4 holders, maintaining an attendance rate of at least 90% is crucial for visa renewal, while D-2 students must maintain a satisfactory Grade Point Average (GPA) to extend their stay in Korea.
-
----
-
-## 2. Step 1: University Admission and Securing Your COA
-
-The path to a student visa begins with university admission. You cannot apply for a visa without official sponsorship from an accredited South Korean educational institution. Here is how this preliminary step works:
-
-* **Submit Your Application:** Apply to your chosen South Korean university. Submit certified academic transcripts and language proficiency proof (TOPIK for Korean tracks, or IELTS/TOEFL for English tracks).
-* **Pay Tuition Fees:** Once accepted, the university will send you an invoice. You must pay the tuition fees (usually for the first semester) via international bank transfer.
-* **Receive Your Documents:** After payment, the university will send you the **Certificate of Admission (COA)** and the business registration certificate of the university.
-
-For some accredited universities, you might receive a Visa Issuance Confirmation Number issued by Korean Immigration instead of a physical COA. Both are fully valid and can help speed up processing times at the embassy.
+Korean law sets the maximum period of stay for one grant at two years for both D-2 and D-4. That is a ceiling, not a promise. Many language students receive a shorter period and extend it, so read the dates on your own visa and residence card.
 
 ---
 
-## 3. Step 2: Preparing Your Visa Application Documents
+## What has to happen before you apply?
 
-Once you hold your COA or Visa Issuance Confirmation Number, you must compile your physical visa application package. Requirements vary slightly by nationality, but the standard checklist includes:
+1. **Get admitted.** Send your school the documents it asks for. The school checks your academic record and your finances.
+2. **Pay what the school requires.** Read the refund rule before you transfer money. Ask what happens if the visa is refused.
+3. **Receive the Certificate of Admission (표준입학허가서).** Check the spelling of your name, your passport number, the course and the dates.
+4. **Ask which route applies to you.** Most students apply at a consulate with the certificate. Some need a visa issuance confirmation (사증발급인정서) that the school requests in Korea.
 
-* **Visa Application Form:** Completed in English or Korean, signed and dated.
-* **Passport:** Must be valid for at least six months beyond your stay, with blank visa pages.
-* **Photograph:** One recent passport-sized color photo with a white background.
-* **Certificate of Admission (COA):** The original document issued by your host university.
-* **Proof of Final Education:** Your highest diploma, which must be apostilled or consular-certified by the Korean embassy in your home country.
-* **Financial Proof:** You must show sufficient funds. For a D-2 visa in Seoul, you need $20,000 USD; outside Seoul, it is $16,000–$18,000 USD. For a D-4 visa, you must show at least $10,000 USD in a bank balance statement.
-* **Tuberculosis Test Certificate:** Required for citizens of high-risk countries. The test must be completed at an embassy-designated clinic.
+Schools are reviewed every year. The consulate in Taipei, for example, uses separate lists for certified schools, visa-restricted schools and all others. Look for your school on Study in Korea's certified university list before you pay a deposit.
 
 ---
 
-## 4. Step 3: Submitting Your Application and Timeline
+## Which documents will the consulate ask for?
 
-With your document package complete, you are ready to apply. Submit your application to the Korean Embassy or Consulate General with jurisdiction over your region. In some countries, applications are processed via third-party Visa Application Centers (KVAC).
+The usual base is an application form, passport, photo and Certificate of Admission. The rest changes. These official examples were checked on 30 December 2026:
 
-| Process Phase | Estimated Timeline | Approximate Cost (USD) |
-| :--- | :--- | :--- |
-| **University Application** | 2 to 3 months before term | $50 – $150 (Application fee) |
-| **COA Issuance** | 2 to 4 weeks after acceptance | Free (Included in university fees) |
-| **Embassy Visa Filing** | 10 to 15 business days | $60 – $90 (Consular visa fee) |
-| **Residence Card (ARC)** | 3 to 4 weeks after arrival | 30,000 KRW (approx. $23 – $25) |
+| Consulate and applicant | What its page asks for |
+| :--- | :--- |
+| Sapporo, Japanese nationals | Form, passport and copy, photo, Certificate of Admission, full resident record. D-4 also needs a diploma or enrolment certificate |
+| Taipei, certified school | Form, passport, ID, Certificate of Admission. Non-Taiwanese applicants also show a bank balance |
+| Taipei, other schools | Also a bank balance of at least NTD 300,000, a study plan and school records |
+| Cebu | Also a birth certificate, parents' employment and tax papers, and a bank balance |
 
-### Tips for a Smooth Submission:
-* **Apply Early:** Submit your visa application 6 to 8 weeks before departure. Peak seasons (January-February and July-August) see massive application volumes.
-* **Check Local Rules:** Some consulates require mail-in applications, while others mandate in-person appointments. Always check your regional Korean embassy's website.
-* **Keep Digital Copies:** Scan all documents before submission. You will need them in South Korea for university registration and your Residence Card application.
+**Use the page of the consulate that covers your address.** Being the same nationality as a friend is not enough if you live in another country or chose another school.
+
+Three details often cause trouble:
+
+- **The age of a document.** Sapporo treats the Certificate of Admission as valid for three months from issue. Bank and school papers may have to be less than one month old.
+- **Apostille or consular confirmation.** Sapporo does not ask Japanese applicants for one. Other consulates and many universities do.
+- **Tuberculosis test.** It is required only for certain countries, and the consulate may name the hospital.
 
 ---
 
-## 5. Step 4: Arriving in Korea and Post-Entry Steps
+## How much money do you have to show?
 
-Congratulations! Your visa is approved. However, your journey does not end at Incheon Airport. To stay in South Korea legally and enjoy student life, you must complete these crucial post-entry steps:
+There is no one figure for every student. The amount is normally linked to tuition plus living costs, and each consulate states its own rule:
 
-* **Apply for a Residence Card:** Anyone staying longer than 90 days must apply for a Residence Card at the local immigration office within 90 days of arrival. You must book an appointment online via the HiKorea portal (hikorea.go.kr) as soon as you land, as slots fill up weeks in advance.
-* **Enroll in National Health Insurance:** International students are automatically enrolled in the Korean National Health Insurance program. Monthly bills are sent to your registered Korean address.
-* **Understand Part-time Work Rules:** International students cannot work immediately. D-2 students can work part-time after obtaining permission from the university's international office and the immigration office. D-4 students must wait six months and maintain an attendance rate of 90% or higher before applying for a part-time work permit.
+- **Sapporo:** for nationalities that need a balance certificate, tuition plus about USD 780 for each month of study.
+- **Cebu:** USD 20,000 or more for D-2, and USD 9,000 or more for D-4. The page adds that the amount may differ by school.
+- **Taipei:** NTD 300,000 for schools that are not on the certified list.
 
-Enjoy your academic adventure in South Korea! Study hard, explore the rich culture, and let KR Campus guide you every step of the way!
+Ask three more questions: whose account may be used, how long the money must have stayed there, and whether tuition you already paid counts. Officers can ask for the account history, so do not raise the balance for one day.
+
+If you have a scholarship, submit the award letter and ask whether it replaces the bank document.
+
+---
+
+## How long does it take, and what does it cost?
+
+Fees and processing times are set by each consulate. Taipei lists 10 working days with no express service. Cebu lists a fee of 3,000 pesos. Taipei waives the fee for Taiwanese applicants, while other nationalities pay.
+
+Work backwards from the first day of class:
+
+- Ask the school when certificates are issued.
+- Check whether you must book a visit or apply in person.
+- Leave time for a request for more papers.
+- Do not buy a ticket you cannot change until the visa is issued.
+
+A Certificate of Admission does not guarantee a visa. The consulate decides.
+
+---
+
+## What must you do after you arrive?
+
+1. **Register within 90 days** of entry if you will stay longer than 90 days. The card fee has been 35,000 KRW since 1 January 2025. See the [residence card guide](/guide/arc-registration).
+2. **Check your health insurance.** D-2 students join National Health Insurance from the day they register. Most D-4 language students join after six months in Korea. Ask your school about private cover for the gap.
+3. **Do not work without permission.** Permission depends on your level, Korean score and attendance. See the [part-time work guide](/guide/part-time).
+4. **Report a new address within 15 days** of moving.
+
+---
+
+## How do you extend, or change from D-4 to D-2?
+
+Apply before your current stay ends. Schools publish different attendance and grade rules, so do not rely on one number from the internet:
+
+- Seoul National University of Science and Technology told D-2 students in 2026 to add a bank balance certificate if their grade average was below 2.0 or attendance was below 70%.
+- Sungshin Women's University says its language students need 80% attendance to re-register and extend.
+- The 90% figure you may have seen is commonly a condition for **part-time work** by language students, not a national rule for extending a stay.
+
+If you are moving from a language course to a degree, you change status from D-4 to D-2 with a new Certificate of Admission. Ask the new school for its document list, fee and deadline as soon as you are admitted. Our [D-4 to D-2 guide](/guide/d4-to-d2) explains the order.
+
+---
+
+## Checklist before you submit
+
+- My course matches the visa type.
+- I read the list for my nationality **and** my school on my own consulate's page.
+- Names, dates and passport numbers match on every paper.
+- Bank and school papers are recent enough on the day I apply.
+- I know who to contact at the school if the consulate asks a question.
+
+---
 
 ## Sources & how to verify
-Before you apply or pay fees, confirm details on official pages. Useful starting points:
 
-* [Study in Korea (NIIED)](https://www.studyinkorea.go.kr/) — scholarships and study pathways
-* [Korea Immigration Service](https://www.immigration.go.kr/) — visas, ARC, stay rules
-* [Korea.net](https://www.korea.net/) — government overview pages for newcomers
-* Your school’s official international student office pages for tuition and admission dates
+Checked on 30 December 2026. Visa rules change, so confirm your own case before you pay or travel.
+
+- [Easy Law: student visas](https://easylaw.go.kr/CSP/CnpClsMain.laf?popMenu=ov&csmSeq=2853&ccfNo=2&cciNo=1&cnpClsNo=1) (Korean): visa types and maximum stay
+- [Korea Visa Portal](https://www.visa.go.kr/)
+- [Study in Korea: certified universities](https://www.studyinkorea.go.kr/ko/plan/certifiedUniversity.do) (Korean)
+- [Consulate General in Sapporo](https://overseas.mofa.go.kr/jp-sapporo-ko/brd/m_443/view.do?seq=1344329), [Korean Mission in Taipei](https://overseas.mofa.go.kr/tw-ko/brd/m_1444/view.do?seq=1345813) and [Consulate in Cebu](https://overseas.mofa.go.kr/ph-cebu-ko/brd/m_2324/view.do?seq=1125158)
+- [SeoulTech extension notice, 2026](https://global.seoultech.ac.kr/notice/notice?do=view&profboardidx=0&bnum=58434&bidx=887389&cate=0&allboard=true&nowpage=1) and [Sungshin language institute](https://sungshin.ac.kr/siie/13626/subview.do) (Korean)
+- [Inha University: health insurance for international students](https://internationalcenter.inha.ac.kr/bbs/internationalcenter/2507/146572/artclView.do) (Korean)
+- Immigration Contact Center: call **1345** in Korea
 
 **Editorial note (KR Campus):** We revise guides when policies change. If something looks outdated, [contact us](/contact) with a source link and we will review it.
