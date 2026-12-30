@@ -13,79 +13,115 @@
 }
 ---
 
-# Japanese Student Networks and Communities in Korea: Your Guide to Connection and Support
+# Japanese Student Networks and Communities in Korea
 
-Studying abroad in South Korea is an incredible adventure. From the fast-paced lifestyle of Seoul to the rich academic environments of its top universities, the country offers endless opportunities for Japanese students. However, transitioning to a new country—even one as close and culturally resonant as South Korea—can bring challenges. Finding your footing with housing, academic expectations, and language barriers is much easier when you have a supportive community.
+The easiest place to start is an **official buddy or international student group at your own university**. For regular Korea-Japan exchange, look at a student conference that recruits every year. Before you join any group, check three things: a recent post, a named organiser and a clear fee.
 
-Fortunately, the network of Japanese students in Korea is robust, active, and welcoming. Whether you are arriving on a D-4 language trainee visa or embarking on a four-year D-2 degree program, this guide from KR Campus will help you find local support groups, Korea-Japan (Han-Il) student associations, and invaluable community networking opportunities.
+We list only groups with a public page that we could open on 30 December 2026. We found no current public page for a Japanese student association at every major university, so we do not claim that each school has one.
 
 ---
 
-## Navigating Your Transition: Visas, Timelines, and Essential Prep
+## Which groups have a public page?
 
-Before diving into social circles, ensuring your legal and logistical foundations are solid is key to a stress-free start. Most Japanese students enter Korea on either a D-4-1 (General Student Visa for language academy study) or a D-2 (Student Visa for undergraduate or graduate degrees). 
-
-Securing your visa requires careful planning, especially when estimating initial relocation costs. Below is a timeline and financial overview to help you organize your departure from Japan to South Korea.
-
-### Table 1: Visa Preparation and Initial Relocation Estimates
-
-| Step / Expense Item | Details & Requirements | Timeline / Estimated Cost (KRW) |
+| Group | Who can join | Recent activity we found |
 | :--- | :--- | :--- |
-| **D-2 / D-4 Visa Application** | Certificate of Admission (COA), bank statement, and study plan. | Apply 2–3 months before the semester starts. |
-| **Alien Registration Card (ARC)** | Mandatory for stays over 90 days. Done at the immigration office. | Within 90 days of arrival / 30,000 KRW. |
-| **Initial Accommodation Deposit** | Goshiwon, share house, or studio apartment (One-room) deposit. | 500,000 to 5,000,000+ KRW (refundable). |
-| **Monthly Cost of Living** | Food, transport, utilities, and minor academic materials. | 800,000 – 1,200,000 KRW per month. |
-| **National Health Insurance (NHIS)** | Mandatory enrollment for international students after ARC issuance. | Approx. 70,000+ KRW per month. |
+| SNU Buddy | Exchange and visiting students at Seoul National University | Event list for fall 2026, contact address for spring 2027 |
+| SISA, Seoul National University | International students at the university | Official council with language exchange and welcome events |
+| KUBS Buddy, Korea University Business School | Exchange students of the business school | Recruited its 33rd group for fall 2026 |
+| Korea-Japan Student Conference (한일학생회의) | University students in the Seoul area | Recruited in September 2026 for October 2026 to August 2027 |
+| Seoul Japan Club (SJC) | Japanese residents and companies | Notices in 2026; check if students can join |
 
-Having these logistics in order allows you to focus on building your social circle without administrative stress.
-
----
-
-## University-Based Japanese Student Associations (JSA)
-
-Almost every major university in Seoul—including Yonsei University, Korea University, Seoul National University, Sogang, and Ewha Womans University—has an active Japanese Student Association (known locally as *Ilbonin-Yuhakseong-hoe* or 일본인 유학생회). 
-
-These student-run organizations act as a bridge between the university administration and Japanese students. They organize orientation sessions entirely in Japanese, helping freshmen navigate course registration (Su-gang Sin-cheong), campus facilities, and neighborhood life. 
-
-Furthermore, many universities host Korea-Japan Exchange Clubs (한일교류회 - *Han-Il Gyo-ryu-hoe*). Unlike pure student associations which focus on Japanese nationals, exchange clubs are composed of both Korean and Japanese students who share a mutual interest in each other’s cultures. Joining these clubs is one of the fastest ways to make native Korean friends, practice your Korean language skills, and share Japanese customs through cultural festivals and food stalls.
+The first three are for all nationalities, not only Japanese students. That can be useful: you meet Korean students and other newcomers at the same time.
 
 ---
 
-## Off-Campus Korea-Japan Exchange Communities (Han-Il Meetups)
+## Is a Korea-Japan student conference right for you?
 
-If you want to branch out beyond your university walls, Seoul offers a vibrant scene of off-campus Korea-Japan exchange meetups. Areas like Sinchon, Hongdae, and Gangnam are hot spots for these gatherings.
+It suits you if you want serious discussion as well as friends. The Korean side of the conference said it meets every Saturday in Sinchon to study news, books and films about Japan. It also holds a language exchange with its partner group in Japan.
 
-*   **Language Exchange Cafes (Sinchon/Hongdae):** Places like GSM (Global Seoul Mates) or local cultural cafes host designated "Korea-Japan language exchange" nights. These events are highly structured, ensuring you spend half the time speaking Japanese (helping Korean learners) and the other half speaking Korean.
-*   **Somoim (소모임) and Meetup Apps:** Download the Korean hobby app *Somoim* or the global *Meetup* app. Search for keywords like "한일" (Han-Il), "일본어" (Japanese), or "日韓" (Nikkan). You will find active groups that meet for casual dinners, board game nights, or hiking trips.
-*   **Cultural Etiquette Tip:** While these events are highly social, always maintain a safety-first mindset. Stick to public, well-lit spaces for initial meetings and avoid sharing highly sensitive personal details (like your exact address) with people you have just met.
+For the 2026–2027 group, it asked for:
+
+- enrolment at a four-year university in the Seoul area;
+- attendance at the winter training in February 2027 and the summer event in Seoul in August 2027;
+- a fee of 15,000 KRW a month and a deposit of 30,000 KRW.
+
+That round closed on 16 September 2026. The next dates and fees may be different. Its meetings are in Korean, so ask what level you need.
 
 ---
 
-## Online Support Networks and Social Media Channels
+## How do you find a group at your school?
 
-Digital communities are incredibly active and serve as a lifeline for quick questions about daily life, beauty salons that understand Japanese hair textures, or where to find specific Japanese comfort foods in Seoul.
+Ask the international office first. It knows which clubs are registered and may pass on your message.
 
-Japanese students in Korea rely heavily on specific platforms to share information. Line Open Chats (ラインオープンチャット) are particularly popular because they allow users to remain anonymous while asking questions to hundreds of seniors (*senpais*) already living in Korea.
+> Hello, I am a new student from Japan. Is there a Japanese student group or a Korea-Japan exchange club at this university? Could you tell me how to contact the organiser?
 
-### Table 2: Essential Online Communities and Platforms
+Then search in Korean and Japanese:
 
-| Platform | Recommended Search Terms / Uses | Best For |
+| Search words | Meaning | Where |
 | :--- | :--- | :--- |
-| **Line Open Chat** | "韓国留学" (Study in Korea), "韓国 ワーホリ" (Korea Working Holiday) | Real-time Q&A on daily life, visa issues, and apartment hunting. |
-| **Instagram** | `#한국유학` (Korea Study), `#일한교류` (Han-Il Exchange), `#일본인유학생` | Connecting with active student influencers and finding event flyers. |
-| **X (Twitter)** | "韓国留学垢" (Korea Study Account) | Tracking real-time updates from fellow Japanese students sharing daily tips. |
-| **Naver Cafes** | "한일교류" (Korea-Japan Exchange), "일본 유학생" | Academic materials, part-time job postings, and official study guides. |
+| 대학교 이름 + 일본인 유학생회 | University + Japanese student association | Instagram, X |
+| 대학교 이름 + 한일교류 동아리 | University + Korea-Japan exchange club | Instagram, school club page |
+| 대학교 이름 + 버디 | University + buddy | School website |
+| 大学名 + 日本人留学生会 | The same search in Japanese | X, Instagram |
 
-Utilizing these online platforms before you even board your flight can help you find roommates, buy secondhand furniture cheap from leaving students, and ease your initial anxieties.
+New members usually join in **March and September**, when the semester starts. Look for a recruiting post in the two weeks before.
 
 ---
 
-## Mental Health, Local Support, and Government Resources
+## How can you tell if a group is real?
 
-Adjusting to a new country can occasionally lead to homesickness or academic burnout. Knowing where to turn for official, professional support in your native language is crucial for your well-being.
+Check these points before you send your name or money:
 
-1.  **The Seoul Global Center (SGC):** Sponsored by the Seoul Metropolitan Government, the SGC offers free counseling, legal advice, and daily life support in multiple languages, including Japanese. They can assist with landlord disputes, consumer rights, and medical system navigation.
-2.  **Embassy of Japan in Seoul:** Located in Jongno-gu, the Japanese Embassy is your ultimate safety net. Keep their emergency contact number saved in your phone. They can assist with lost passports, notary services, or emergency situations.
-3.  **University Counseling Centers:** Most major Korean universities offer free, confidential psychological counseling services for international students. Many campuses now employ Japanese-speaking counselors or offer English-based therapy.
+- **Date:** is there a post from this semester?
+- **People:** does it name an organiser, a school or a public contact?
+- **Money:** is the fee written down, with a refund rule?
+- **Place:** is the first meeting in a café, a classroom or another public place?
+- **Purpose:** does the event match the advert?
 
-Remember, seeking help is a sign of strength. Your study abroad experience in South Korea will be filled with growth, and by leaning on both the warm Japanese student community and local Korean support structures, you will build memories and friendships that last a lifetime. Welcome to your new home away from home!
+Leave if someone asks for your passport or residence card photo, sells an investment, or turns a language exchange into a religious or sales meeting. Never lend your bank account or phone number. It can be used for fraud, and you could be the one who is investigated.
+
+---
+
+## Should you spend time only with Japanese friends?
+
+You do not have to choose. A Japanese group helps in the first weeks, when you need quick answers about hospitals, rooms and classes. If you use only Japanese, though, your Korean may improve slowly.
+
+Try a simple weekly balance: one meeting with Japanese friends, one activity in Korean and one language exchange. In an exchange, set a timer. Speak Korean for 30 minutes, then Japanese for 30 minutes, and correct only two or three mistakes each time.
+
+---
+
+## Where can you get official help in Japanese?
+
+- **Embassy of Japan in Korea:** passports, certificates and serious trouble. The main number listed by the embassy is **02-739-7400**. If you stay three months or more, submit a residence notice (在留届).
+- **Your university:** ask if any staff member or counsellor speaks Japanese, and on which day.
+- **1345, the Immigration Contact Center:** visa and residence questions. Ask for Japanese when you call.
+- **Emergencies:** 112 for police, 119 for fire and ambulance.
+
+Advice in a group chat is not an official answer. Visa rules, part-time work and tax can change, so check them with the office in charge. Our [emergency contacts](/guide/emergency-contacts-korea) guide has more numbers.
+
+---
+
+## Your first month
+
+1. **Before you leave Japan:** save the buddy page and the international office email.
+2. **Week 1:** go to orientation and ask about clubs.
+3. **Week 2:** visit two groups. Do not pay a full-semester fee on the first day.
+4. **Week 3:** choose one group you can attend every week.
+5. **Week 4:** find one language partner and fix a regular time.
+
+If you did not get into a buddy program, ask about the next round. You can also join a hobby club: music, sports and volunteering often need less Korean than a discussion club.
+
+---
+
+## Sources & how to verify
+
+Checked on 30 December 2026.
+
+- [SNU Buddy](http://www.snubuddyprogram.com/)
+- [Seoul National University: student organisations](https://oga.snu.ac.kr/isss/campus-life/student-organizations/)
+- [Korea University Business School: KUBS Buddy notice](https://biz.korea.ac.kr/eng/undergraduate/notice/notice_view.html?no=7355&key=&keyfield=&kind=1&cate=&page=1)
+- [Korea-Japan Student Conference: 2026 recruiting post](https://kimchi-sushi.com/ja/post/536d0763-3c0c-42e1-a4aa-a99afe097ce8) (Korean, posted by the group)
+- [Seoul Japan Club](https://www.sjchp.co.kr/) (Japanese)
+- [Embassy of Japan in Korea: contact](https://www.kr.emb-japan.go.jp/people/contact/contactus.html)
+
+**Editorial note (KR Campus):** We revise guides when policies change. If something looks outdated, [contact us](/contact) with a source link and we will review it.

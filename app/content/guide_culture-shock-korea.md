@@ -15,65 +15,115 @@
 
 # Culture Shocks in Korea for New Students
 
-Welcome to South Korea! Stepping off the plane at Incheon International Airport is the start of an incredible academic and personal journey. From the neon-lit streets of Seoul to the peaceful, historic campuses of Busan, South Korea offers world-class education and a incredibly vibrant lifestyle. However, moving to a new country also means encountering unfamiliar social customs. For international students, these daily differences can be surprising. Understanding these cultural nuances early will help you transition smoothly, make local friends, and excel academically. Let’s dive into the top culture shocks you will experience as a new student in South Korea and how to navigate them like a seasoned local.
+Most culture shock in Korea comes from small moments: how to write to a professor, what to call an older classmate, or how to leave a dinner early. **You do not need to copy every custom.** Use polite Korean with people you do not know, watch what others do, and say no clearly when you need to.
 
-## Age Hierarchy: Navigating Social Status and Respect
+Not everyone in Korea follows the same rules. Age, major, club and region all make a difference. The phrases below are safe starting points.
 
-One of the very first things you will notice in Korea is how often people ask for your exact age. In many Western countries, asking "How old are you?" can be considered impolite or too personal. In Korea, however, it is an essential social tool. Korean society is deeply rooted in Neo-Confucianism, which prioritizes social order, age hierarchy, and respect for elders.
+---
 
-Your age determines how people speak to you, how you must speak to them, and even who pours the drinks at dinner. Even a difference of a single year can establish a senior-junior relationship (*seonbae* and *hubae*). As an international student, you should not take this personal inquiry as an intrusion. It is simply a way for Koreans to establish the correct linguistic framework—using honorifics (*jondetmal*) or casual language (*banmal*).
+## What should you call people?
 
-*   **The "Korean Age" System:** Note that Korea recently standardized its legal age system to match the international system, but culturally, people might still calculate age based on birth year.
-*   **Linguistic Respect:** Always use polite language (*yo* or *umnida* endings) when speaking to classmates who are older or when meeting someone for the first time, regardless of their age.
-*   **Addressing Seniors:** Avoid calling older students by their first names. Instead, learn terms like *Oppa* or *Hyeong* (for older males) and *Unni* or *Noona* (for older females), or stick to the safe title *Sunbaenim* (senior).
-
-## Drinking Culture: The Art of Hoesik and Chimeak
-
-Socializing in South Korea often centers around food and drink. Whether it is a welcoming party (*OT* or Orientation) or a casual gathering after exams, you will quickly be introduced to Korea's dynamic drinking culture. This includes *Chimeak* (chicken and beer) and *Soju*. 
-
-However, drinking is not just about relaxation; it is a highly ritualized social bonding experience (*hoesik* or *mt*). There are specific rules you must follow to show respect to your peers and professors.
-
-| Social Action | How to Do It Right in Korea | Why It Matters |
+| Person | Safe way to call them | Avoid at first |
 | :--- | :--- | :--- |
-| **Receiving a Drink** | Hold your cup with two hands, bowing your head slightly. | Shows respect to the person pouring. |
-| **Pouring a Drink** | Hold the bottle with two hands (or support your right elbow with your left hand). | Demonstrates humility and politeness. |
-| **Taking a Sip** | Turn your head and body away from elders/seniors to drink. | It is impolite to drink directly facing a senior. |
-| **Keeping Glasses Full** | Never let a senior's glass remain empty. Refill it promptly. | Shows attentiveness and care for others. |
+| Professor | 교수님 (gyosunim) | First name, or "teacher" in English |
+| Older student | 선배님 (seonbaenim), or name + 선배 | First name only |
+| Classmate you just met | Name + 씨 (ssi) | Casual speech |
+| Office staff | 선생님 (seonsaengnim) | 아저씨 or 아줌마 |
 
-If you do not drink alcohol, do not worry! You can easily participate by filling your glass with cider (soda) or water. The key is participating in the toast (*geonbae*) and the shared experience, not the alcohol content itself.
+People may ask your age or the year you were born. Often they want to know how to speak to you, not to judge you. You can answer with your birth year, or say "I'm in my first year" if you do not want to share it.
 
-## Digital Lifestyles: From PC Bangs to Delivery Apps
+Begin with polite endings such as **-요**. Change to casual speech only when both people agree. A friend may ask "말 놓을까요?" (Shall we speak casually?). If you prefer to stay polite, say "저는 존댓말이 편해요" (Polite speech is easier for me).
 
-South Korea is one of the most technologically advanced nations on earth, boasting lightning-fast internet speeds and seamless digital integration. Two cornerstones of student life that exemplify this are *PC Bangs* (PC rooms) and delivery apps (*baedal*).
+---
 
-PC Bangs are not just for hardcore gamers. They are social hubs where students study, watch dramas, play games, and order delicious, cheap meals directly to their high-tech desks. They are open 24/7 and cost very little. 
+## How do you write to a professor?
 
-Meanwhile, Korea's food delivery infrastructure is unmatched. Apps like Baemin (Baedal Minjeok) and Coupang Eats deliver anything from hot stews to boba tea directly to your university dorm lounge, local parks, or even riverbanks, 24 hours a day.
+Put the course and your name first, because a professor may teach hundreds of students.
 
-| Service / Tech | Estimated Cost | Setup Requirement for Foreign Students |
+> **Subject:** [Introduction to Marketing, Mon 10:00] Question about the group report
+>
+> Hello Professor Kim,
+> I am Anna Lee, an exchange student in your Monday class.
+> Is the group report due by email or on the class website?
+> Thank you for your time.
+> Anna Lee, student number 2027-0000
+
+Send it in the daytime and wait two or three working days. If there is no answer, ask after class. For a grade, ask how you can improve before you ask for a change: "Could you tell me which part I should work on?"
+
+---
+
+## What if class feels too quiet?
+
+Students may stay silent when a professor asks, "Any questions?" It does not always mean that they understand. Some do not want to take class time, or they worry about making a mistake.
+
+- Ask one short question, then stay after class for the rest.
+- In a group, offer a clear job: "I can make the slides by Thursday."
+- If the group chat moves too fast, write: "Can someone post the final decision in one message?"
+
+Check the attendance rule in the syllabus in the first week. Missing too many classes can mean a fail even with good exam marks, and the limit is set by the school or the course.
+
+---
+
+## How do you refuse a drink or leave early?
+
+You can join a dinner without drinking. Say it once, simply, and hold up a soft drink for the toast.
+
+| Situation | What you can say | Meaning |
 | :--- | :--- | :--- |
-| **PC Bang (PC Room)** | 1,000 to 2,000 KRW per hour | None (can pay cash/card at kiosk as a guest). |
-| **Delivery Apps** | Delivery fee: 2,000 to 4,000 KRW | Requires Alien Registration Card (ARC) & Korean phone number. |
-| **High-Speed Sim Card**| 30,000 to 50,000 KRW per month | Passport (temporary) or ARC (for long-term contract). |
+| Someone offers alcohol | 저는 술을 안 마셔요. 음료수로 할게요. | I don't drink. I'll have a soft drink. |
+| You have had enough | 오늘은 여기까지만 마실게요. | I'll stop here today. |
+| You want to go home | 내일 일찍 일어나야 해서 먼저 가 볼게요. | I have to get up early, so I'll go first. |
+| You cannot come | 초대해 줘서 고마워요. 이번에는 어려울 것 같아요. | Thanks for inviting me. I can't this time. |
 
-*Tip:* You cannot register for delivery apps or online shopping without a verified Korean phone number linked to your legal name on your Alien Registration Card (ARC). Make getting your ARC your number-one priority upon arrival!
+You may see people pour with two hands, or turn slightly away from an older person to drink. Following along is polite, but nobody should force you to drink. If someone keeps pushing, leave and tell a friend, the club leader or the campus human rights centre.
 
-## Classroom Etiquette: Respect, Attendance, and Participation
+---
 
-Korean university classrooms have a unique atmosphere that balances high-intensity academic pressure with deep mutual respect. Professors are held in extremely high regard, and classroom etiquette is strictly observed.
+## Who pays for dinner?
 
-*   **Bowing:** It is customary to bow slightly when your professor enters or leaves the lecture hall to show respect.
-*   **Attendance is Absolute:** Unlike some Western universities where lectures are optional, attendance in Korea is strictly graded. Most universities automatically fail a student (an 'F' grade) if they miss more than 1/4 of the total classes, regardless of their exam scores.
-*   **The Silent Classroom:** Do not be surprised if local students are hesitant to speak up or ask questions during lectures. To avoid standing out or accidentally challenging the professor, students prefer discussing questions privately after class.
-*   **Relative Grading (Sangdae Pyeongga):** Many Korean universities grade on a curve. This means your grade depends on how well you perform relative to your classmates, creating a highly competitive but motivating study environment.
+There is no single rule. An older student may pay for a first meal, friends may split the bill on a phone app, and a club may collect money in advance. Ask before you order:
 
-## Practical Guide: Visas, Costs, and Settling In
+> "얼마씩 내면 돼요?" (How much should each of us pay?)
 
-To successfully navigate these cultural shifts and academic demands, you need a solid practical foundation. Here is a quick guide to getting settled during your first few weeks.
+If someone pays for you, offer coffee next time. You do not need to return the same amount.
 
-*   **D-2 Student Visa Timeline:** Apply at least 2 to 3 months before your semester starts. Ensure your University Admission Certificate is officially stamped.
-*   **Alien Registration Card (ARC):** You must apply for this at the immigration office within 90 days of arrival. Appointments book out weeks in advance; book yours the day you arrive in Korea!
-*   **Setting Up a Bank Account:** Once you have your ARC, visit a bank near your campus (like Hana, Woori, or Shinhan). They usually have English-speaking staff accustomed to international students.
-*   **Monthly Budgeting:** Plan for around 1,000,000 to 1,500,000 KRW per month to cover housing, food, transportation, and social outings.
+---
 
-By embracing these unique cultural elements—from the respectful age hierarchy to the late-night delivery runs—you will find that South Korea quickly feels like a second home. Keep an open mind, stay curious, and enjoy every moment of your study abroad journey!
+## Why do people ask such personal questions?
+
+Questions about dating, religion, weight or family can feel rude. Some people see them as small talk. You can move on without a fight:
+
+- "그건 비밀이에요." (That's a secret.) Say it with a smile.
+- "다른 이야기해요." (Let's talk about something else.)
+- "그 말은 조금 불편해요." (That makes me a little uncomfortable.)
+
+Use the last one when a joke about your country, body or accent is not funny to you. If it continues, write down what happened and speak to the international office.
+
+---
+
+## Living with a roommate
+
+Many problems come from habits, not culture. Agree on four things in the first week: sleeping time, visitors, cleaning and air conditioning.
+
+> "I sleep around midnight. Could you use headphones after that? Tell me if anything I do bothers you too."
+
+Take off your shoes at the door, keep strong-smelling food closed, and check the rubbish rules for your building.
+
+---
+
+## When culture shock does not go away
+
+Feeling tired or homesick in the first months is common. Keep one weekly activity, one Korean friend and one person who speaks your language. If you stop sleeping, eating or going to class for two weeks, contact your **university counselling centre**. Many offer sessions in English.
+
+Dealing with a phone or a residence card as well? Use our [mobile guide](/guide/mobile) and [ARC guide](/guide/arc-registration).
+
+---
+
+## Sources & how to verify
+
+Checked on 30 December 2026. The phrases and examples are general advice from KR Campus, not official rules. Attendance, grading and dormitory rules differ, so follow your own syllabus and handbook.
+
+- [Seoul National University: welfare and counselling](https://oga.snu.ac.kr/isss/campus-life/welfare-counseling/) (an example of counselling in English)
+- [National Human Rights Commission: how to file a complaint](http://www.humanrights.go.kr/eng/contents/view?contentsNo=139&menuLevel=2&menuNo=119)
+
+**Editorial note (KR Campus):** We revise guides when policies change. If something looks outdated, [contact us](/contact) with a source link and we will review it.
