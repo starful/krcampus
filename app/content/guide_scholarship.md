@@ -13,108 +13,128 @@
 }
 ---
 
-# Scholarships for International Students in Korea: The KR Campus Guide
+# Scholarships for International Students in Korea
 
-South Korea is a top-tier educational hub, welcoming over 160,000 international students yearly with high-tech facilities and academic excellence. However, living in South Korea requires careful financial planning. Tuition and living costs can add up fast. Fortunately, the government, universities, and private groups offer many scholarship options. This KR Campus guide explains how to secure these opportunities to make your study abroad journey affordable.
+Most international students in Korea use one of three kinds of funding: the government's Global Korea Scholarship (GKS), a tuition reduction from their own university, or a private foundation. Start with your university's admission guide. It shows the reduction you can get in your first semester and the grade you need to keep it.
+
+There is no national rule that gives every student a discount for a TOPIK score. Each school sets its own, as the examples below show.
 
 ---
 
-## 1. The Global Korea Scholarship (GKS)
+## Which scholarship should you look at first?
 
-The Global Korea Scholarship (GKS), funded by the National Institute for International Education (NIIED), is Korea's premier scholarship program. It aims to foster international friendship by providing fully funded degrees for undergraduate and graduate students, including a mandatory one-year Korean language course.
-
-The benefits of the GKS program are unparalleled:
-* **Full Tuition:** 100% of tuition and admission fees covered.
-* **Airfare:** Round-trip economy tickets.
-* **Monthly Allowance:** KRW 900,000 (undergrad) to KRW 1,000,000 (graduate).
-* **Settlement Grant:** KRW 200,000 upon initial entry.
-* **Medical Insurance:** Mandatory national health coverage paid.
-* **Proficiency Bonus:** KRW 100,000 extra per month for TOPIK Level 5 or 6.
-
-Applicants must choose one of two distinct application tracks:
-
-| Track Feature | Embassy Track | University Track |
+| Your situation | Start here | When to look |
 | :--- | :--- | :--- |
-| **Quota** | Divided by country | Divided by specific school |
-| **Where to Apply** | Korean Embassy locally | Directly to the school |
-| **School Choices** | Up to 3 universities | Only 1 target university |
-| **Screening** | 3 rigorous rounds | 2 rigorous rounds |
-| **Best For** | Students wanting options | Students focused on one school |
+| You want full support and can compete for few places | GKS | Bachelor's: around September. Graduate: check from early in the year |
+| You already have a TOPIK or English score | The university's admission scholarship | Before you apply |
+| You are already enrolled | Grade-based scholarship at your school | Before each semester |
+| You study at a language institute | The institute's own award or discount | When you register |
+| You are a graduate student | Lab, department and foundation awards | Before you contact a professor |
 
-Graduate applications open in February; undergraduate applications open in September. Candidates need a cumulative GPA of 80% or higher from their previous institution to qualify.
-
----
-
-## 2. University-Specific Merit Scholarships
-
-If you miss the GKS or need another option, most Korean universities—like Seoul National University, Yonsei, and Korea University—offer internal financial aid. These are usually divided into admissions scholarships for new students and merit scholarships for enrolled students.
-
-### Language Proficiency Requirements
-Your Test of Proficiency in Korean (TOPIK) score or English test scores (IELTS/TOEFL) largely determine your initial scholarship award. Most universities use a tiered discount system:
-
-| Language Level Score | Average Tuition Discount | Retention Rules |
-| :--- | :--- | :--- |
-| TOPIK 3 / IELTS 6.0 | 30% to 50% off first term | Automatic admission review |
-| TOPIK 4 / IELTS 6.5 | 50% to 70% off first term | Based on major department quotas |
-| TOPIK 5 or 6 | 100% full tuition waiver | Must maintain minimum GPA |
-| Current GPA 3.5+ / 4.5 | 30% to 100% off next term | Re-evaluated every semester |
-
-To keep your scholarship past your first semester, you must maintain a strong GPA (usually above 3.0 out of 4.5). Private universities in Seoul and national universities in other regions have different criteria, so checking each school's annual guidelines is essential.
+Apply for more than one if the rules allow it. Many awards cannot be combined, so ask which one replaces the other.
 
 ---
 
-## 3. Korean Language School Discounts and Private Funding
+## What does the GKS pay?
 
-Many students study Korean at a university's Korean Language Institute (KLI) on a D-4 visa before starting their degree. While full language-school scholarships are rare, there are ways to reduce costs.
+These are the terms for **bachelor's and associate degrees starting in 2027**:
 
-### Partner and Institutional Discounts
-* **Sister-School Agreements:** If your home university partners with a Korean institution, you can receive a 10% to 50% discount on KLI tuition.
-* **Degree Progression Benefits:** Many universities waive admission fees or offer first-semester discounts if you transition from their language program directly into their undergraduate division.
+| Item | Support |
+| :--- | :--- |
+| Tuition | The government pays up to 5 million KRW, and the university covers the rest and the admission fee |
+| Korean language course | 5.2 million KRW a year |
+| Allowance during the language course | 13,560,000 KRW a year (1,130,000 a month) |
+| Allowance during the degree | 14,400,000 KRW a year (1,200,000 a month) |
+| Airfare | Economy class, actual cost |
 
-### Private Foundations and Corporate Aid
-Several private entities support international scholars in Korea:
-* **POSCO TJ Park Foundation:** Offers the Asia Fellowship, providing full tuition and living expenses for graduate students from Asian nations.
-* **Daewoong Foundation:** Grants financial aid and internship chances to outstanding international students residing in Korea.
-* **Samsung Global Hope Program:** Assists students from developing nations who show academic potential.
+**The allowance is all-inclusive.** It covers living costs, housing, health insurance, the settlement allowance and Korean proficiency grants. Older guides list these as extra payments.
 
----
+You need a previous grade average of at least 80 out of 100, or a place in the top 20% of your class, or an equivalent average. Scholars normally spend one year learning Korean first. A student who has TOPIK 5 or 6 can skip that year.
 
-## 4. Application Timelines, Visas, and Living Expenses
-
-Timing is critical when applying for study opportunities in South Korea. Preparing your documents late can delay your admission.
-
-### Key Timelines
-* **Spring Intake (March Start):** Applications open between September and November of the prior year.
-* **Fall Intake (September Start):** Applications open between March and May of the same year.
-
-### D-2 Visa Financial Proof
-To secure your D-2 Student Visa, the Korean Ministry of Justice requires proof of funds (typically USD 16,000 to USD 20,000 in a bank account). If you win a scholarship, your Certificate of Admission will state your scholarship amount, reducing or completely waiving this personal bank balance requirement.
-
-### Cost of Living Estimates
-Budget for these average monthly expenses during your stay:
-* **On-Campus Dormitory:** KRW 250,000 – KRW 500,000
-* **Food & Public Transport:** KRW 350,000 – KRW 600,000
-* **National Health Insurance:** Around KRW 60,000 (mandatory)
+For 2027, the embassy track was open from 15 to 30 September 2026, and it had 156 of the 286 places. The embassy track is open only to the 74 countries on its list, so check yours first. Japan, for example, is not on it. University-track dates differ by school. The programme for master's and doctoral students has separate guidelines, amounts and dates, so do not use this table for it. Our [GKS guide](/guide/gks-guide) explains the two tracks.
 
 ---
 
-## 5. Pro Tips for a Winning Scholarship Application
+## How much can a TOPIK score reduce your tuition?
 
-To stand out in highly competitive selection pools, follow these key strategies from KR Campus:
+It depends on the school. These are first-year entry awards from official 2027 spring guides:
 
-* **Start TOPIK Prep Early:** A high TOPIK score is the most reliable way to get immediate university discounts. Do not wait until you arrive in Korea to start learning.
-* **Refine Your Statement of Purpose (SOP):** Be specific about why you want to study in Korea. Relate your career plans to Korean industries or academic networks.
-* **Select Strong Recommenders:** Ask academic advisors who can vouch for your work ethic, adaptability, and academic performance.
-* **Apostille Documents Early:** Korean universities require consular-authenticated or apostilled diplomas and transcripts. These take weeks to prepare, so plan ahead.
+| School | TOPIK 4 | TOPIK 5 | TOPIK 6 |
+| :--- | :--- | :--- | :--- |
+| Chung-Ang University | No award listed | 50% | 100% |
+| Inha University | 30%, one semester | 50%, one semester | 100%, one semester |
+| Ewha Womans University | Part of tuition, first semester | 50%, first semester | 100%, first semester |
+| Daegu University | 100%, up to two semesters | 100%, up to four semesters | 100%, up to eight semesters |
 
-With proper planning, your dream of studying in South Korea is highly achievable. Keep reading KR Campus for more practical guides on navigating student life in Korea!
+Three things stand out:
+
+- **"100%" often means one semester.** Check the length before you compare schools.
+- **Longer awards have conditions.** Daegu asks for at least 12 credits and a 3.50 average each semester, with no failed course.
+- **A large discount is not the whole price.** Compare what you will pay over the full degree, including housing.
+
+The language institute can count too. Chung-Ang gives 30% to applicants who finished level 4 at its own institute, and Inha gives a full first semester to level 6 graduates of its own centre.
+
+---
+
+## How do you keep a scholarship after the first semester?
+
+Most schools switch to your university grades. For enrolled international students, Chung-Ang's 2027 guide sets these levels:
+
+- grade average of 4.3 or more: 100% of tuition
+- 4.0 or more: 50%
+- 3.7 or more: 30%
+- 3.2 or more: 20%
+
+Ask your own school these questions before you accept a place:
+
+1. What average and how many credits do I need?
+2. Is the award automatic, or is there a limit on the number of students?
+3. What happens if I take a leave of absence, repeat a course or change my major?
+4. Is it taken off the bill, or paid back to me later?
+5. Can I work part-time while I receive it?
+
+Plan your budget for one semester without the award. A single weak term should not end your studies.
+
+---
+
+## What about foundations and private awards?
+
+Foundations often choose students through a university, so the school's notice board matters more than a general list. Two examples from 2026:
+
+- The **POSCO TJ Park Foundation** supports graduate students from selected countries with tuition and living costs. Check that yours is included.
+- The **Samsung Dream Scholarship Foundation's Global Hope Scholarship** was announced through Seoul National University for enrolled international students. It asked for TOPIK 2 or higher.
+
+Both had fixed deadlines and few places. Conditions change each year, so read the newest notice. **A real scholarship does not ask you to pay a fee to receive the money.** If a message asks for one, call your international office.
+
+---
+
+## When should you prepare the documents?
+
+Work backwards from the admission deadline, not from the first day of class.
+
+- **12 months before:** choose schools and read last year's scholarship rules. Book a language test.
+- **9 months before:** request transcripts and ask two people for recommendation letters.
+- **6 months before:** check whether an apostille or consular confirmation is needed. Start your study plan.
+- **When applications open:** read the new guide again and check the score's expiry date.
+- **After admission:** ask for the award letter before you pay the deposit.
+
+A TOPIK certificate normally has to be valid on the day the school names. If your score expires before then, take the test again.
+
+---
+
+## Does a scholarship change the visa documents?
+
+It can. If the award covers tuition and living costs, the letter may take the place of all or part of a bank balance certificate. The consulate decides, so ask before you apply. See the [student visa guide](/guide/visa) for how bank rules differ by consulate.
+
+---
 
 ## Sources & how to verify
-Before you apply or pay fees, confirm details on official pages. Useful starting points:
 
-* [Study in Korea (NIIED)](https://www.studyinkorea.go.kr/) — scholarships and study pathways
-* [Korea Immigration Service](https://www.immigration.go.kr/) — visas, ARC, stay rules
-* [Korea.net](https://www.korea.net/) — government overview pages for newcomers
-* Your school’s official international student office pages for tuition and admission dates
+Checked on 30 December 2026. Awards depend on budget and selection, and meeting a score does not always guarantee one.
+
+- [2027 GKS guidelines for undergraduate degrees](https://isa.ewha.ac.kr/sites/oisa/contents/images/2026/09/20260910_114730397_72854.pdf) (PDF)
+- [Study in Korea: GKS notices](https://www.studyinkorea.go.kr/)
+- 2027 spring guides: [Chung-Ang](https://oia.cau.ac.kr/_attach/gradcau/file/2026/11/rYkIJQufucTfDbkeaSmKnRyHYc.pdf), [Inha](https://apply.inha.ac.kr/bbs/apply/148681/185116/download.do), [Ewha](https://isa.ewha.ac.kr/sites/oisa/file/ag_english.pdf), [Daegu](https://ipsi.daegu.ac.kr/attach/9b5258674a7a87384bf519d1a41365f8/662b05bad33ef3052e07ebec33b0d552) (PDF)
+- [Seoul National University: Global Hope Scholarship notice, 2026](https://cse.snu.ac.kr/en/community/notice/25254)
 
 **Editorial note (KR Campus):** We revise guides when policies change. If something looks outdated, [contact us](/contact) with a source link and we will review it.

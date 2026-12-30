@@ -15,71 +15,138 @@
 }
 ---
 
+# Goshiwon Guide for Students in Korea
 
+A goshiwon (고시원) is a building of very small private rooms rented by the month. It suits a student who needs a room quickly, has little money for a deposit, or will stay for only a few months. The trade-off is space, noise and, in some buildings, safety.
 
+Visit the exact room before you pay. Check the window, the emergency exit and the refund rule, and ask whether the owner will give you the papers for your residence card. This guide covers each of those points.
 
+---
 
-# Goshiwon Guide for Korea Students
+## Is a goshiwon right for you?
 
-Choosing where to live while studying in South Korea is a critical decision. While university dormitories and private "one-rooms" (studios) are popular, there is a uniquely Korean housing option that saves students money: the Goshiwon (고시원). Also known as Goshitels, these are single-occupancy micro-apartments. Originally built for students preparing for state exams, they are now a budget-friendly option for international students. If you are on a D-2 student or D-4 language visa and want to avoid massive deposits, this guide is for you.
+| | Goshiwon | One-room lease | School dormitory |
+| :--- | :--- | :--- | :--- |
+| Deposit | None or small | Large | Set by the school |
+| Contract | Usually month by month | Often one or two years | One semester or a vacation period |
+| Bills | Often included in the monthly price | Usually paid separately | Included or set by the school |
+| Kitchen | Shared | Your own | Depends on the building |
+| Good for | A short stay or your first weeks | A long stay with more space | New students who meet the deadline |
 
-## The True Costs: Rent, Deposits, and Inclusions
+Names such as goshitel and livingtel are used for similar rooms. The name does not tell you the quality, so compare rooms, not labels.
 
-One of the main barriers to renting a standard studio apartment (one-room) in South Korea is the security deposit system (보증금). Traditional leases require a security deposit ranging from 3,000,000 KRW to 10,000,000 KRW ($2,300 to $7,600 USD). For international students, securing this capital before arrival is incredibly difficult. 
+Choose something else if you cook often, need quiet to sleep, or feel uneasy in a small room. The [dormitory guide](/guide/dorm-application) and [room contract guide](/guide/signing-room-contract-korea) cover the main alternatives.
 
-This is where Goshiwons shine. They require almost zero deposit—typically just a small key deposit of 50,000 to 100,000 KRW, or none at all. Rent is paid monthly and is fully inclusive of utilities (water, electricity, heating, and Wi-Fi). Furthermore, almost all Goshiwons provide complimentary basic food items in their communal kitchens, such as white rice, kimchi, instant ramen, and coffee.
+---
 
-| Housing Type | Average Monthly Rent (KRW) | Typical Security Deposit (KRW) | Utility Bills Included? | Minimum Lease Term |
-| :--- | :--- | :--- | :--- | :--- |
-| **Goshiwon** | 300,000 - 650,000 | None to 100,000 | Yes (Fully Included) | 1 Month |
-| **Dormitory** | 250,000 - 500,000 | 50,000 - 200,000 | Yes (Fully Included) | 1 Semester (4 Months) |
-| **One-Room** | 450,000 - 800,000 | 3,000,000 - 10,000,000 | No (Separate bills) | 1 to 2 Years |
+## What should you check in the room?
 
-## Contract Terms and Booking Timelines
+Go at the time of day when residents are home. Stand in the room with the door closed for a few minutes.
 
-Unlike traditional rental contracts in Korea, which are legally binding for one or two years and require real estate agent fees, Goshiwon agreements are highly informal. You sign a simple, single-page agreement with the house manager.
+- **Window.** Does it open to the outside, or only to the corridor? Could you get out through it?
+- **Air.** Look for mould around the window, ceiling and shower. Ask who controls the heating and cooling.
+- **Noise.** Listen for the lift, the kitchen and the next room.
+- **Lock.** Try the door lock from both sides. Ask who else has a key or code.
+- **Bathroom.** Check the water pressure, hot water and drain.
+- **Size.** Lie on the bed, open your suitcase and sit at the desk.
 
-This system is ideal for exchange students or language learners on short-term visas. When you arrive in Korea, you must register your address to obtain your Alien Registration Card (ARC). Goshiwons are legally recognized residential addresses. When you move in, you must ask the manager for a "Confirmation of Residence/Accommodation" form (거주숙소제공확인서) to complete your immigration paperwork.
+Seoul changed its building rules so that goshiwon rooms in **new, extended or converted** buildings need at least 7 square metres, or 9 with a private bathroom, and a window to the outside. The rule began in July 2022. **It does not mean that every older building meets it.** In a survey quoted by the city, over half of rooms were smaller than 7 square metres.
 
-| Timeline Phase | Recommended Actions | Key Considerations |
-| :--- | :--- | :--- |
-| **4 Weeks Before** | Research options online via platforms like Goshipages. | Filter by distance to your campus. |
-| **2 Weeks Before** | Reach out to managers via KakaoTalk. Pay holding deposit if required. | Ensure they provide ARC address forms. |
-| **Arrival Day** | Check in, pay first month's rent, inspect room, and sign contract. | Take photos of any pre-existing damage. |
-| **Within 14 Days** | Visit your local Gu-office to register your address. | Bring passport and confirmation form. |
+---
 
-## Pros and Cons of Goshiwon Living
+## How do you check fire safety?
 
-Before booking a room, it is vital to have realistic expectations. Goshiwons are designed for sleeping and studying, not hosting social events. Here is a breakdown of what you will experience:
+This matters more than the free rice. Walk the route yourself before you pay.
 
-### The Advantages (Pros)
-* **No Long-term Commitment:** You can move out with just a 10-to-14-day notice, giving you unmatched freedom.
-* **Massive Cost Savings:** By eliminating utility bills and grocery money for staples like rice and ramen, you save hundreds of thousands of Korean Won monthly.
-* **Fully Furnished:** Rooms come with a bed, desk, chair, mini-fridge, wardrobe, and sometimes a private TV monitor.
-* **High Accessibility:** Goshiwons are heavily concentrated around major university zones in Seoul, meaning you can walk to class.
+1. Find two ways out from your floor.
+2. Open the emergency exit. It should not be locked or blocked by boxes or shoes.
+3. Look for a sprinkler or fire detector in the room and an extinguisher in the corridor.
+4. Check that the exit lights are on.
+5. Ask where people gather if there is a fire.
 
-### The Disadvantages (Cons)
-* **Extremely Tight Space:** Rooms are often between 5 to 9 square meters. If you are claustrophobic, this will be a challenge.
-* **Poor Soundproof Walls:** Most interior walls are thin gypsum board. You will hear your neighbors coughing or typing.
-* **Shared Facilities:** In cheaper options, you must share toilets, showers, and laundry machines with other residents.
-* **Strict House Rules:** Most places forbid overnight guests and maintain strict quiet hours.
+If an exit is blocked or the owner will not show it to you, choose another building. In an emergency, call **119**.
 
-## Red Flags to Avoid When Choosing a Goshiwon
+---
 
-As an international student, navigating the housing market in a foreign language can be tricky. When browsing online or visiting in person, look out for these critical red flags:
+## What should the contract say?
 
-* **Windowless Rooms (Chang-mun eom-neun bang):** The cheapest rooms (under 350,000 KRW) have no windows to the outside. Avoid these. They lack ventilation, accumulate mold, and can impact your mental health.
-* **Inadequate Fire Safety:** Ensure the facility has visible sprinklers, fire extinguishers in the corridors, escape flashlights, and a clear, unblocked emergency exit.
-* **No Air Conditioning Control:** Some budget options operate on "central cooling" (jung-ang naeng-bang), meaning the manager controls when the AC turns on. Look for rooms with individual AC units.
-* **Refusing Address Registration:** If a manager hesitates to sign your ARC address registration documents, walk away. This is illegal and will jeopardize your visa status in South Korea.
+Even a one-page form is a contract. Get a copy that shows:
 
-## Crucial Tips for Your Goshiwon Stay
+- your name, the room number and the address
+- the start date and the end date
+- the monthly price and everything it includes
+- the deposit or key money, and when it is returned
+- how many days before moving out you must give notice
+- the refund rule if you leave early
+- guest, laundry, kitchen and quiet-hour rules
 
-To survive and thrive in your new Korean micro-home, keep these practical tips in mind:
+Seoul city and the Korea Consumer Agency advise students to **sign month by month** instead of paying for several months, to read the terms before signing, and to pay by card or ask for a cash receipt. Leave a record when you give notice, such as a message with the date.
 
-1. **Download KakaoTalk:** This is the primary communication tool in Korea. Most Goshiwon owners prefer KakaoTalk messages. Use Papago (Korea's preferred translation app) for communication.
-2. **Invest in Noise-Canceling Headphones:** Since soundproofing is poor, a good pair of ANC headphones will be your best friends during exam seasons.
-3. **Be Considerate in the Kitchen:** Always wash your dishes immediately. The communal kitchen is a shared space, and keeping it clean fosters goodwill with the building manager.
-4. **Inspect the Room Before Paying:** If possible, book a temporary hostel for your first two nights in Korea and visit 2 to 3 Goshiwons in person. Photos online are often taken with wide-angle lenses and can be highly deceptive.
+---
 
-Living in a Goshiwon is a classic rite of passage for students in South Korea. While it requires adjusting to a minimalist lifestyle, the financial freedom and convenience it offers will allow you to spend more of your budget exploring the vibrant culture and beautiful landscapes of Korea.
+## Can you get money back if you leave early?
+
+Often yes. Korea's consumer dispute standard covers goshiwon. It is used when the two sides cannot agree, and an unfair "no refund" clause may not be valid.
+
+| When you cancel | What the standard says you get back |
+| :--- | :--- |
+| Before the start date | The total price minus 10% |
+| After the start date | The total price, minus the days used, minus 10% of the amount left |
+| The business is at fault, after the start date | The amount left, plus 10% of the total price |
+
+*Example:* you pay 400,000 KRW for 30 days and leave after 10 days. The days used cost about 133,000 KRW, which leaves about 267,000 KRW. Minus 10% of that, the refund is about **240,000 KRW**. A deposit is separate and is not part of this calculation.
+
+Ask for the refund in writing first. If the owner refuses, call the consumer counselling line on **1372**. The standard is a basis for settling a dispute, not an automatic payment.
+
+---
+
+## Can you use the address for your residence card?
+
+Yes, if the business gives you the right papers. Ask **before you pay**, because you must register within 90 days of arrival.
+
+Ewha Womans University lists these for students who live in a goshiwon or another registered lodging business:
+
+1. A confirmation of residence (거주숙소제공확인서) or the check-in form, showing your first day.
+2. A copy of the business registration certificate (사업자등록증).
+3. A rent receipt, or a bank record of the transfer.
+
+The address on the confirmation must match the address on the business certificate. Your own school or immigration office may ask for more, so check its list.
+
+After you are registered, report a new address **within 15 days** of moving. See the [residence card guide](/guide/arc-registration).
+
+---
+
+## How do you find and book one safely?
+
+- Book a hostel or guesthouse for your first nights, then visit two or three buildings.
+- If you must book from abroad, ask for a live video call that shows the room, the window and the exit.
+- Do not send several months of rent to hold a room.
+- Pay to an account in the business's name and keep the receipt.
+- Ask for the total for one month, including laundry, cooling and any cleaning fee.
+
+Some useful Korean questions:
+
+- **창문이 밖으로 열리나요?** Does the window open to the outside?
+- **중간에 나가면 환불은 어떻게 되나요?** What is the refund if I leave early?
+- **외국인등록용 거주확인서를 써 주시나요?** Will you give me the residence form for foreigner registration?
+
+---
+
+## On the day you move in and out
+
+**Moving in:** photograph the walls, bed, desk and bathroom, and send the photos to the manager the same day. Learn the emergency route again at night.
+
+**Moving out:** give notice in writing by the agreed day. Clean the room, return the key, take photos and ask when the deposit will arrive. Then report your new address.
+
+---
+
+## Sources & how to verify
+
+Checked on 30 December 2026. Prices differ by building, so this guide does not give an average rent.
+
+- [Consumer 24: refund when leaving a goshiwon early](https://www.consumer.go.kr/user/ftc/consumer/dmgerlifcase/115/selectDmgeRlifCaseView.do?dmgeRlifCaseSn=4580&page=1&row=25) (Korean)
+- [Seoul city: minimum room size and window rule](https://mediahub.seoul.go.kr/archives/2003579) (Korean)
+- [Seoul city: advice on goshiwon contracts](https://opengov.seoul.go.kr/mediahub/7108120) (Korean, 2015)
+- Consumer counselling: **1372**. Immigration Contact Center: **1345**
+
+**Editorial note (KR Campus):** We revise guides when policies change. If something looks outdated, [contact us](/contact) with a source link and we will review it.
