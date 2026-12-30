@@ -44,7 +44,6 @@ NEW_GUIDES = [
     ("monthly-budget-seoul", "Budget", "Monthly Student Budget in Seoul (2026)", "Seoul cost breakdown.", "Provide detailed monthly budget for Seoul students by frugal vs comfortable lifestyle."),
     ("convenience-store-korea", "Culture", "Mastering Korean Convenience Stores", "CU, GS25, Emart24 guide.", "Guide to Korean convenience stores: meals, bill pay, delivery pickup, and student hacks."),
     ("bicycle-korea", "Culture", "Cycling Rules in Korea for Students", "Bike registration and safety.", "Explain bicycle rules, Ttareungi bike share, and campus cycling in Korea."),
-    ("weather-korea", "Preparation", "Korea Seasons: What Clothes to Bring", "Climate by season.", "Explain Korea's four seasons and what students should prepare for summer humidity and winter cold."),
     ("lgbtq-student-korea", "Culture", "LGBTQ+ Student Life in Korea", "Practical context for newcomers.", "Provide practical, respectful overview of LGBTQ+ student experiences and resources in major Korean cities."),
 ]
 

@@ -31,7 +31,6 @@ GUIDE_PREP_SLUGS: frozenset[str] = frozenset(
         "cost",
         "monthly-budget-seoul",
         "monthly-budget-busan",
-        "weather-korea",
         "winter-korea-student",
         "bicycle-korea",
         "culture-shock-korea",
